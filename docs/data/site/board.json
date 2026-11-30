@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "board": {
     "latest": [
       {
-        "n": "gpt-6-astra-healthcare",
-        "name": "GPT-6 Astra Healthcare",
-        "vn": "OpenAI",
-        "val": "2026-11-24",
+        "n": "step-5",
+        "name": "Step 5",
+        "vn": "阶跃星辰",
+        "val": "2026-11-30",
         "metric": "发布日期"
       }
     ],
@@ -57,10 +57,10 @@
     ],
     "mostChannels": [
       {
-        "n": "glm-5-3",
-        "name": "GLM-5.3",
+        "n": "glm-5-3-flash",
+        "name": "GLM-5.3-Flash",
         "vn": "智谱 AI",
-        "val": 133,
+        "val": 134,
         "metric": "渠道数"
       }
     ]
@@ -68,7 +68,7 @@
   "domainLeaders": [
     {
       "tag": "Language",
-      "models": 110,
+      "models": 109,
       "n": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
       "vn": "Anthropic",
@@ -78,7 +78,7 @@
     },
     {
       "tag": "Multimodal",
-      "models": 64,
+      "models": 65,
       "n": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
       "vn": "Anthropic",
@@ -88,7 +88,7 @@
     },
     {
       "tag": "Vision",
-      "models": 62,
+      "models": 63,
       "n": "claude-fable-5-2",
       "name": "Claude Fable 5.2",
       "vn": "Anthropic",

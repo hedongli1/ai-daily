@@ -1,6 +1,15 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "timeline": [
+    {
+      "n": "step-5",
+      "name": "Step 5",
+      "vn": "阶跃星辰",
+      "rel": "2026-11-30",
+      "ctx": 1000000,
+      "in": 1,
+      "open": 0
+    },
     {
       "n": "gpt-6-2-sol-healthcare",
       "name": "GPT-6.2 Sol Healthcare",
@@ -358,7 +367,7 @@
       "vn": "阿里云",
       "rel": "2026-09-29",
       "ctx": 1048576,
-      "in": 0.299808,
+      "in": 0.075031,
       "open": 1
     },
     {
@@ -369,15 +378,6 @@
       "ctx": 1000000,
       "in": 2,
       "open": 0
-    },
-    {
-      "n": "mimo-v2-6-pro-ultraspeed",
-      "name": "MiMo-V2.6-Pro-UltraSpeed",
-      "vn": "小米",
-      "rel": "2026-09-22",
-      "ctx": 1048576,
-      "in": 4.35,
-      "open": 1
     },
     {
       "n": "solar-mini-4",
@@ -458,6 +458,15 @@
       "rel": "2026-09-22",
       "ctx": 1048576,
       "in": 1.19,
+      "open": 1
+    },
+    {
+      "n": "mimo-v2-6-pro-ultraspeed",
+      "name": "MiMo-V2.6-Pro-UltraSpeed",
+      "vn": "小米",
+      "rel": "2026-09-22",
+      "ctx": 1048576,
+      "in": 4.35,
       "open": 1
     },
     {
@@ -614,15 +623,6 @@
       "open": 1
     },
     {
-      "n": "glm-5-3-flash",
-      "name": "GLM-5.3-Flash",
-      "vn": "智谱 AI",
-      "rel": "2026-08-26",
-      "ctx": 1000000,
-      "in": 0.15,
-      "open": 1
-    },
-    {
       "n": "qwen3-8-flash",
       "name": "Qwen3.8 Flash",
       "vn": "阿里云",
@@ -630,6 +630,15 @@
       "ctx": 1000000,
       "in": 0.11875,
       "open": 0
+    },
+    {
+      "n": "glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "vn": "智谱 AI",
+      "rel": "2026-08-26",
+      "ctx": 1000000,
+      "in": 0.15,
+      "open": 1
     },
     {
       "n": "qwen3-8-27b",
@@ -1150,7 +1159,7 @@
       "vn": "阿里云",
       "rel": "2026-06-02",
       "ctx": 1000000,
-      "in": 0.276,
+      "in": 0.2208,
       "open": 0
     },
     {
@@ -2063,13 +2072,13 @@
       "open": 1
     },
     {
-      "n": "jamba-mini",
-      "name": "Jamba Mini",
-      "vn": "AI21 Labs",
-      "rel": "2026-01-08",
-      "ctx": 256000,
-      "in": 0.2,
-      "open": 1
+      "n": "qwen-flash-character",
+      "name": "Qwen Flash Character",
+      "vn": "阿里云",
+      "rel": "2026-01-13",
+      "ctx": 32768,
+      "in": 0.05,
+      "open": 0
     },
     {
       "n": "minimax-m2-1",
@@ -2234,6 +2243,15 @@
       "open": 0
     },
     {
+      "n": "qwen-mt-lite",
+      "name": "Qwen-MT Lite",
+      "vn": "阿里云",
+      "rel": "2025-11-19",
+      "ctx": 16384,
+      "in": 0.12,
+      "open": 0
+    },
+    {
       "n": "streampetr",
       "name": "streampetr",
       "vn": "英伟达",
@@ -2249,6 +2267,15 @@
       "rel": "2025-11-13",
       "ctx": 400000,
       "in": 1.25,
+      "open": 0
+    },
+    {
+      "n": "qwen-mt-flash",
+      "name": "Qwen-MT Flash",
+      "vn": "阿里云",
+      "rel": "2025-11-11",
+      "ctx": 16384,
+      "in": 0.16,
       "open": 0
     },
     {
@@ -2585,15 +2612,6 @@
       "open": 0
     },
     {
-      "n": "jamba-large",
-      "name": "Jamba Large",
-      "vn": "AI21 Labs",
-      "rel": "2025-07-03",
-      "ctx": 256000,
-      "in": 2,
-      "open": 1
-    },
-    {
       "n": "gemini-2-5-pro",
       "name": "Gemini 2.5 Pro",
       "vn": "谷歌",
@@ -2909,30 +2927,12 @@
       "open": 0
     },
     {
-      "n": "deepseek-r1-distill-qwen-1-5b",
-      "name": "DeepSeek R1 Distill Qwen 1.5B",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "ctx": 32768,
-      "in": 0,
-      "open": 0
-    },
-    {
       "n": "deepseek-r1-distill-llama-8b",
       "name": "DeepSeek R1 Distill Llama 8B",
       "vn": "阿里云",
       "rel": "2025-01-01",
       "ctx": 32768,
       "in": 0,
-      "open": 0
-    },
-    {
-      "n": "deepseek-r1-distill-llama-70b",
-      "name": "DeepSeek R1 Distill Llama 70B",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "ctx": 32768,
-      "in": 0.287,
       "open": 0
     },
     {

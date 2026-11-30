@@ -1,11 +1,35 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 112,
+  "count": 111,
   "bench": {
+    "minimax-m3": {
+      "runs": 8,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 8,
+          "avg": 0.3875,
+          "best": 0.9091
+        }
+      },
+      "rel": "2026-06-01",
+      "name": "MiniMax-M3"
+    },
+    "glm-5-3-flash": {
+      "runs": 6,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 6,
+          "avg": 0.4765,
+          "best": 0.9389
+        }
+      },
+      "rel": "2026-08-20",
+      "name": "GLM-5.3-Flash"
+    },
     "deepseek-r1": {
       "runs": 4,
       "domains": {
@@ -17,30 +41,6 @@
       },
       "rel": "2025-05-28",
       "name": "DeepSeek-R1 (May 2025)"
-    },
-    "deepseek-r1-distill-llama-70b": {
-      "runs": 3,
-      "domains": {
-        "Language": {
-          "n": 3,
-          "avg": 0.6568,
-          "best": 0.899
-        }
-      },
-      "rel": "2025-01-20",
-      "name": "DeepSeek-R1-Distill-Llama-70B"
-    },
-    "deepseek-r1-distill-qwen-1-5b": {
-      "runs": 2,
-      "domains": {
-        "Language": {
-          "n": 2,
-          "avg": 0.2749,
-          "best": 0.3359
-        }
-      },
-      "rel": "2025-01-20",
-      "name": "DeepSeek-R1-Distill-Qwen-1.5B"
     },
     "deepseek-r1-distill-qwen-14b": {
       "runs": 3,
@@ -546,18 +546,6 @@
       "rel": "2026-07-15",
       "name": "Inkling-Small"
     },
-    "glm-5-3-flash": {
-      "runs": 6,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 6,
-          "avg": 0.4765,
-          "best": 0.9389
-        }
-      },
-      "rel": "2026-08-20",
-      "name": "GLM-5.3-Flash"
-    },
     "gpt-oss-120b": {
       "runs": 4,
       "domains": {
@@ -954,6 +942,18 @@
       "rel": "2026-11-17",
       "name": "GPT-6.2 Astra"
     },
+    "gpt-6-2-sol": {
+      "runs": 12,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 12,
+          "avg": 0.7051,
+          "best": 1
+        }
+      },
+      "rel": "2026-11-17",
+      "name": "GPT-6.2 Sol"
+    },
     "gemini-2-5-flash": {
       "runs": 4,
       "domains": {
@@ -1015,11 +1015,11 @@
       "name": "Gemma 4 31B IT"
     },
     "muse-ember": {
-      "runs": 9,
+      "runs": 11,
       "domains": {
         "Language,Multimodal,Vision,Audio,Video": {
-          "n": 9,
-          "avg": 0.306,
+          "n": 11,
+          "avg": 0.3563,
           "best": 0.9889
         }
       },
@@ -1073,18 +1073,6 @@
       },
       "rel": "2026-10-12",
       "name": "Muse Wonder"
-    },
-    "minimax-m3": {
-      "runs": 8,
-      "domains": {
-        "Language,Multimodal,Vision,Video": {
-          "n": 8,
-          "avg": 0.3875,
-          "best": 0.9091
-        }
-      },
-      "rel": "2026-06-01",
-      "name": "MiniMax-M3"
     },
     "mistral-large-4": {
       "runs": 16,
