@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "count": 364,
+  "count": 339,
   "models": [
     {
       "n": "minimax-m2-5",
@@ -17,7 +17,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 43,
+      "ch": 39,
       "cap": [
         "开源",
         "推理",
@@ -40,7 +40,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 23,
+      "ch": 22,
       "cap": [
         "开源",
         "推理",
@@ -63,7 +63,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 40,
+      "ch": 37,
       "cap": [
         "开源",
         "推理",
@@ -86,7 +86,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 61,
+      "ch": 59,
       "cap": [
         "多模态",
         "视觉",
@@ -173,249 +173,6 @@
       "rel_ts": 1790640000000
     },
     {
-      "n": "deepseek-r1",
-      "name": "DeepSeek R1",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 16384,
-      "in": 0.574,
-      "oc": 2.294,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 15,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-r1-0528",
-      "name": "DeepSeek R1 0528",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-05-28",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 16384,
-      "in": 0.574,
-      "oc": 2.294,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 14,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1748390400000
-    },
-    {
-      "n": "deepseek-r1-distill-llama-8b",
-      "name": "DeepSeek R1 Distill Llama 8B",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 32768,
-      "out": 16384,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-r1-distill-qwen-14b",
-      "name": "DeepSeek R1 Distill Qwen 14B",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 32768,
-      "out": 16384,
-      "in": 0.144,
-      "oc": 0.431,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-r1-distill-qwen-32b",
-      "name": "DeepSeek R1 Distill Qwen 32B",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 32768,
-      "out": 16384,
-      "in": 0.287,
-      "oc": 0.861,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-r1-distill-qwen-7b",
-      "name": "DeepSeek R1 Distill Qwen 7B",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 32768,
-      "out": 16384,
-      "in": 0.072,
-      "oc": 0.144,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-v3",
-      "name": "DeepSeek V3",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2024-12-01",
-      "relP": "day",
-      "ctx": 65536,
-      "out": 8192,
-      "in": 0.287,
-      "oc": 1.147,
-      "cr": null,
-      "open": 0,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 13,
-      "cap": [
-        "工具调用"
-      ],
-      "rel_ts": 1733011200000
-    },
-    {
-      "n": "deepseek-v3-1",
-      "name": "DeepSeek V3.1",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 65536,
-      "in": 0.574,
-      "oc": 1.721,
-      "cr": null,
-      "open": 0,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 18,
-      "cap": [
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-v3-2-exp",
-      "name": "DeepSeek V3.2 Exp",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 65536,
-      "in": 0.287,
-      "oc": 0.431,
-      "cr": null,
-      "open": 0,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 8,
-      "cap": [
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
-    },
-    {
-      "n": "deepseek-v3-2",
-      "name": "DeepSeek V3.2",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-12-01",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 65536,
-      "in": 0.299433,
-      "oc": 0.449149,
-      "cr": null,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 30,
-      "cap": [
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1764547200000
-    },
-    {
-      "n": "deepseek-v4-flash",
-      "name": "DeepSeek V4 Flash",
-      "v": "deepseek",
-      "vn": "DeepSeek",
-      "rel": "2026-10-17",
-      "relP": "day",
-      "ctx": 1048576,
-      "out": 393216,
-      "in": 0.15,
-      "oc": 0.6,
-      "cr": 0.003,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 62,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1792195200000
-    },
-    {
       "n": "deepseek-v4-flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "v": "alibaba",
@@ -430,7 +187,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 64,
+      "ch": 62,
       "cap": [
         "开源",
         "推理",
@@ -453,7 +210,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 78,
+      "ch": 76,
       "cap": [
         "开源",
         "推理",
@@ -476,7 +233,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 99,
+      "ch": 98,
       "cap": [
         "多模态",
         "视觉",
@@ -501,7 +258,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 40,
+      "ch": 37,
       "cap": [
         "开源",
         "推理",
@@ -524,7 +281,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 44,
+      "ch": 40,
       "cap": [
         "开源",
         "推理",
@@ -547,7 +304,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 95,
+      "ch": 84,
       "cap": [
         "开源",
         "推理",
@@ -602,44 +359,21 @@
       "rel_ts": 1786665600000
     },
     {
-      "n": "moonshot-kimi-k2-thinking",
-      "name": "Moonshot Kimi K2 Thinking",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-11-06",
-      "relP": "day",
-      "ctx": 262144,
-      "out": 16384,
-      "in": 0.574,
-      "oc": 2.294,
-      "cr": null,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1762387200000
-    },
-    {
-      "n": "moonshot-kimi-k2-5",
-      "name": "Moonshot Kimi K2.5",
+      "n": "kimi-k2-5",
+      "name": "Kimi K2.5",
       "v": "alibaba",
       "vn": "阿里云",
       "rel": "2026-01-27",
       "relP": "day",
       "ctx": 262144,
-      "out": 32768,
+      "out": 98304,
       "in": 0.574,
       "oc": 3.011,
       "cr": 0.1148,
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 1,
+      "ch": 36,
       "cap": [
         "多模态",
         "视觉",
@@ -651,21 +385,21 @@
       "rel_ts": 1769472000000
     },
     {
-      "n": "moonshot-kimi-k2-6",
-      "name": "Moonshot Kimi K2.6",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2026-04-21",
+      "n": "kimi-k2-6",
+      "name": "Kimi K2.6",
+      "v": "moonshotai",
+      "vn": "月之暗面",
+      "rel": "2026-04-20",
       "relP": "day",
       "ctx": 262144,
-      "out": 16384,
-      "in": 0.929,
-      "oc": 3.858,
-      "cr": 0.1858,
+      "out": 262144,
+      "in": 0.9711,
+      "oc": 4.0337,
+      "cr": 0.1643,
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 1,
+      "ch": 65,
       "cap": [
         "多模态",
         "视觉",
@@ -674,7 +408,7 @@
         "推理",
         "工具调用"
       ],
-      "rel_ts": 1776729600000
+      "rel_ts": 1776643200000
     },
     {
       "n": "kimi-k3",
@@ -691,7 +425,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 103,
+      "ch": 98,
       "cap": [
         "多模态",
         "视觉",
@@ -754,32 +488,6 @@
       "rel_ts": 1792713600000
     },
     {
-      "n": "kimi-k2-5",
-      "name": "kimi/kimi-k2.5",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2026-01-27",
-      "relP": "day",
-      "ctx": 262144,
-      "out": 262144,
-      "in": 0.6,
-      "oc": 3,
-      "cr": 0.1,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 41,
-      "cap": [
-        "多模态",
-        "视觉",
-        "视频理解",
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1769472000000
-    },
-    {
       "n": "kimi-k3-1-pro-highspeed",
       "name": "Kimi K3.1 Pro Highspeed",
       "v": "moonshotai",
@@ -804,28 +512,6 @@
         "工具调用"
       ],
       "rel_ts": 1792713600000
-    },
-    {
-      "n": "moonshot-kimi-k2-instruct",
-      "name": "Moonshot Kimi K2 Instruct",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 8192,
-      "in": 0.574,
-      "oc": 2.294,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "开源",
-        "工具调用"
-      ],
-      "rel_ts": 1735689600000
     },
     {
       "n": "qwen-deep-research",
@@ -911,34 +597,13 @@
       "rel_ts": 1737763200000
     },
     {
-      "n": "qwen-math-turbo",
-      "name": "Qwen Math Turbo",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2024-09-19",
-      "relP": "day",
-      "ctx": 4096,
-      "out": 3072,
-      "in": 0.287,
-      "oc": 0.861,
-      "cr": null,
-      "open": 0,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "工具调用"
-      ],
-      "rel_ts": 1726704000000
-    },
-    {
       "n": "qwen-max",
       "name": "Qwen Max",
       "v": "alibaba",
       "vn": "阿里云",
       "rel": "2024-04-03",
       "relP": "day",
-      "ctx": 131072,
+      "ctx": 32768,
       "out": 8192,
       "in": 0.345,
       "oc": 1.377,
@@ -954,11 +619,11 @@
     },
     {
       "n": "qwen-mt-plus",
-      "name": "Qwen-MT Plus",
+      "name": "Qwen MT Plus",
       "v": "alibaba",
       "vn": "阿里云",
-      "rel": "2025-01-01",
-      "relP": "month",
+      "rel": "2025-07-24",
+      "relP": "day",
       "ctx": 16384,
       "out": 8192,
       "in": 0.259,
@@ -969,7 +634,7 @@
       "tool": 0,
       "ch": 4,
       "cap": [],
-      "rel_ts": 1735689600000
+      "rel_ts": 1753315200000
     },
     {
       "n": "qwen-plus",
@@ -1105,31 +770,6 @@
       "rel_ts": 1757894400000
     },
     {
-      "n": "qwen3-vl-30b-a3b",
-      "name": "Qwen3-VL 30B-A3B",
-      "v": "alibaba",
-      "vn": "阿里云",
-      "rel": "2025-04-01",
-      "relP": "month",
-      "ctx": 131072,
-      "out": 32768,
-      "in": 0.108,
-      "oc": 0.431,
-      "cr": null,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 3,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1743465600000
-    },
-    {
       "n": "qwen3-vl-plus",
       "name": "Qwen3-VL Plus",
       "v": "alibaba",
@@ -1169,7 +809,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 20,
+      "ch": 19,
       "cap": [
         "多模态",
         "视觉",
@@ -1237,7 +877,7 @@
       "name": "Qwen3.5 397B-A17B",
       "v": "alibaba",
       "vn": "阿里云",
-      "rel": "2026-02-16",
+      "rel": "2026-02-15",
       "relP": "day",
       "ctx": 262144,
       "out": 65536,
@@ -1247,7 +887,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 31,
+      "ch": 30,
       "cap": [
         "多模态",
         "视觉",
@@ -1256,7 +896,7 @@
         "推理",
         "工具调用"
       ],
-      "rel_ts": 1771200000000
+      "rel_ts": 1771113600000
     },
     {
       "n": "qwen3-5-flash",
@@ -1323,7 +963,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 25,
+      "ch": 22,
       "cap": [
         "多模态",
         "视觉",
@@ -1450,7 +1090,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 33,
+      "ch": 32,
       "cap": [
         "推理",
         "工具调用"
@@ -1584,25 +1224,49 @@
       "rel_ts": 1794787200000
     },
     {
+      "n": "deepseek-r1-0528",
+      "name": "siliconflow/deepseek-r1-0528",
+      "v": "alibaba",
+      "vn": "阿里云",
+      "rel": "2025-05-28",
+      "relP": "day",
+      "ctx": 163840,
+      "out": 32768,
+      "in": 0.5,
+      "oc": 2.18,
+      "cr": null,
+      "open": 1,
+      "rsn": 1,
+      "tool": 1,
+      "ch": 12,
+      "cap": [
+        "开源",
+        "推理",
+        "工具调用"
+      ],
+      "rel_ts": 1748390400000
+    },
+    {
       "n": "deepseek-v3-0324",
       "name": "siliconflow/deepseek-v3-0324",
       "v": "alibaba",
       "vn": "阿里云",
-      "rel": "2024-12-26",
+      "rel": "2025-03-24",
       "relP": "day",
       "ctx": 163840,
       "out": 163840,
       "in": 0.25,
       "oc": 1,
       "cr": null,
-      "open": 0,
+      "open": 1,
       "rsn": 0,
       "tool": 1,
-      "ch": 9,
+      "ch": 8,
       "cap": [
+        "开源",
         "工具调用"
       ],
-      "rel_ts": 1735171200000
+      "rel_ts": 1742774400000
     },
     {
       "n": "deepseek-v3-1-terminus",
@@ -1619,12 +1283,35 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 9,
+      "ch": 7,
       "cap": [
         "推理",
         "工具调用"
       ],
       "rel_ts": 1759104000000
+    },
+    {
+      "n": "deepseek-v3-2",
+      "name": "siliconflow/deepseek-v3.2",
+      "v": "alibaba",
+      "vn": "阿里云",
+      "rel": "2025-12-01",
+      "relP": "day",
+      "ctx": 163840,
+      "out": 65536,
+      "in": 0.27,
+      "oc": 0.42,
+      "cr": null,
+      "open": 1,
+      "rsn": 1,
+      "tool": 1,
+      "ch": 28,
+      "cap": [
+        "开源",
+        "推理",
+        "工具调用"
+      ],
+      "rel_ts": 1764547200000
     },
     {
       "n": "step-3-7-flash",
@@ -1852,6 +1539,31 @@
       "rel_ts": 1763510400000
     },
     {
+      "n": "qwen3-vl-30b-a3b",
+      "name": "Qwen3-VL 30B-A3B",
+      "v": "alibaba",
+      "vn": "阿里云",
+      "rel": "2025-04-01",
+      "relP": "month",
+      "ctx": 131072,
+      "out": 32768,
+      "in": 0.2,
+      "oc": 0.8,
+      "cr": null,
+      "open": 1,
+      "rsn": 1,
+      "tool": 1,
+      "ch": 2,
+      "cap": [
+        "多模态",
+        "视觉",
+        "开源",
+        "推理",
+        "工具调用"
+      ],
+      "rel_ts": 1743465600000
+    },
+    {
       "n": "claude-fable-5",
       "name": "Claude Fable 5",
       "v": "anthropic",
@@ -1866,7 +1578,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 56,
+      "ch": 54,
       "cap": [
         "多模态",
         "视觉",
@@ -1938,7 +1650,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 53,
+      "ch": 52,
       "cap": [
         "多模态",
         "视觉",
@@ -1962,7 +1674,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 51,
+      "ch": 50,
       "cap": [
         "多模态",
         "视觉",
@@ -1986,7 +1698,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 34,
+      "ch": 33,
       "cap": [
         "多模态",
         "视觉",
@@ -2058,7 +1770,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 56,
+      "ch": 54,
       "cap": [
         "多模态",
         "视觉",
@@ -2082,7 +1794,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 53,
+      "ch": 52,
       "cap": [
         "多模态",
         "视觉",
@@ -2116,30 +1828,6 @@
       "rel_ts": 1790035200000
     },
     {
-      "n": "claude-sonnet-4-5",
-      "name": "Claude Sonnet 4.5 (latest)",
-      "v": "anthropic",
-      "vn": "Anthropic",
-      "rel": "2025-09-29",
-      "relP": "day",
-      "ctx": 200000,
-      "out": 64000,
-      "in": 3,
-      "oc": 15,
-      "cr": 0.3,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 34,
-      "cap": [
-        "多模态",
-        "视觉",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1759104000000
-    },
-    {
       "n": "claude-sonnet-4-6",
       "name": "Claude Sonnet 4.6",
       "v": "anthropic",
@@ -2154,7 +1842,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 55,
+      "ch": 54,
       "cap": [
         "多模态",
         "视觉",
@@ -2178,7 +1866,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 56,
+      "ch": 55,
       "cap": [
         "多模态",
         "视觉",
@@ -2442,7 +2130,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 74,
+      "ch": 71,
       "cap": [
         "开源",
         "推理",
@@ -2465,7 +2153,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 72,
+      "ch": 70,
       "cap": [
         "多模态",
         "视觉",
@@ -2847,7 +2535,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 15,
+      "ch": 13,
       "cap": [
         "多模态",
         "视觉",
@@ -2855,6 +2543,30 @@
         "工具调用"
       ],
       "rel_ts": 1754352000000
+    },
+    {
+      "n": "claude-sonnet-4-5",
+      "name": "Claude Sonnet 4.5 (latest)",
+      "v": "databricks",
+      "vn": "Databricks",
+      "rel": "2025-09-29",
+      "relP": "day",
+      "ctx": 200000,
+      "out": 64000,
+      "in": 3,
+      "oc": 15,
+      "cr": 0.3,
+      "open": 0,
+      "rsn": 1,
+      "tool": 1,
+      "ch": 29,
+      "cap": [
+        "多模态",
+        "视觉",
+        "推理",
+        "工具调用"
+      ],
+      "rel_ts": 1759104000000
     },
     {
       "n": "gemini-3-1-flash-lite",
@@ -2897,7 +2609,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 38,
+      "ch": 37,
       "cap": [
         "多模态",
         "视觉",
@@ -3103,7 +2815,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 36,
+      "ch": 35,
       "cap": [
         "多模态",
         "视觉",
@@ -3127,7 +2839,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 33,
+      "ch": 32,
       "cap": [
         "多模态",
         "视觉",
@@ -3151,7 +2863,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 36,
+      "ch": 32,
       "cap": [
         "多模态",
         "视觉",
@@ -3175,7 +2887,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 33,
+      "ch": 31,
       "cap": [
         "多模态",
         "视觉",
@@ -3199,7 +2911,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 49,
+      "ch": 45,
       "cap": [
         "多模态",
         "视觉",
@@ -3223,7 +2935,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 40,
+      "ch": 38,
       "cap": [
         "多模态",
         "视觉",
@@ -3247,7 +2959,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 35,
+      "ch": 34,
       "cap": [
         "多模态",
         "视觉",
@@ -3271,7 +2983,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 56,
+      "ch": 53,
       "cap": [
         "多模态",
         "视觉",
@@ -3319,7 +3031,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 58,
+      "ch": 56,
       "cap": [
         "多模态",
         "视觉",
@@ -3343,7 +3055,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 61,
+      "ch": 59,
       "cap": [
         "多模态",
         "视觉",
@@ -3367,7 +3079,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 55,
+      "ch": 53,
       "cap": [
         "多模态",
         "视觉",
@@ -3391,7 +3103,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 36,
+      "ch": 34,
       "cap": [
         "多模态",
         "视觉",
@@ -3559,7 +3271,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 40,
+      "ch": 36,
       "cap": [
         "开源",
         "推理",
@@ -3630,7 +3342,7 @@
       "open": 1,
       "rsn": 0,
       "tool": 1,
-      "ch": 9,
+      "ch": 7,
       "cap": [
         "多模态",
         "视觉",
@@ -3654,7 +3366,7 @@
       "open": 1,
       "rsn": 0,
       "tool": 1,
-      "ch": 15,
+      "ch": 13,
       "cap": [
         "开源",
         "工具调用"
@@ -3676,7 +3388,7 @@
       "open": 1,
       "rsn": 0,
       "tool": 1,
-      "ch": 32,
+      "ch": 29,
       "cap": [
         "开源",
         "工具调用"
@@ -3784,6 +3496,31 @@
       "rel_ts": 1794873600000
     },
     {
+      "n": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "v": "deepseek",
+      "vn": "DeepSeek",
+      "rel": "2026-10-17",
+      "relP": "day",
+      "ctx": 1048576,
+      "out": 393216,
+      "in": 0.15,
+      "oc": 0.6,
+      "cr": 0.003,
+      "open": 1,
+      "rsn": 1,
+      "tool": 1,
+      "ch": 57,
+      "cap": [
+        "多模态",
+        "视觉",
+        "开源",
+        "推理",
+        "工具调用"
+      ],
+      "rel_ts": 1792195200000
+    },
+    {
       "n": "deepseek-v4-flash-vision-exp",
       "name": "DeepSeek V4 Flash Vision Exp",
       "v": "deepseek",
@@ -3877,7 +3614,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 30,
+      "ch": 23,
       "cap": [
         "多模态",
         "视觉",
@@ -3926,7 +3663,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 22,
+      "ch": 16,
       "cap": [
         "多模态",
         "视觉",
@@ -3973,7 +3710,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 29,
+      "ch": 23,
       "cap": [
         "多模态",
         "视觉",
@@ -4044,7 +3781,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 0,
-      "ch": 10,
+      "ch": 9,
       "cap": [
         "多模态",
         "视觉",
@@ -4366,7 +4103,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 29,
+      "ch": 28,
       "cap": [
         "多模态",
         "视觉",
@@ -4391,7 +4128,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 40,
+      "ch": 38,
       "cap": [
         "多模态",
         "视觉",
@@ -4622,7 +4359,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 16,
+      "ch": 15,
       "cap": [
         "多模态",
         "视觉",
@@ -5236,32 +4973,6 @@
       "rel_ts": 1752537600000
     },
     {
-      "n": "kimi-k2-6",
-      "name": "Kimi K2.6",
-      "v": "moonshotai",
-      "vn": "月之暗面",
-      "rel": "2026-04-20",
-      "relP": "day",
-      "ctx": 262144,
-      "out": 262144,
-      "in": 0.9711,
-      "oc": 4.0337,
-      "cr": 0.1643,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 67,
-      "cap": [
-        "多模态",
-        "视觉",
-        "视频理解",
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1776643200000
-    },
-    {
       "n": "kimi-k2-7-code",
       "name": "Kimi K2.7 Code",
       "v": "moonshotai",
@@ -5276,7 +4987,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 57,
+      "ch": 53,
       "cap": [
         "多模态",
         "视觉",
@@ -5488,32 +5199,6 @@
       "rel_ts": 1768435200000
     },
     {
-      "n": "diffusiongemma-26b-a4b-it",
-      "name": "DiffusionGemma 26B A4B IT",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2026-06-09",
-      "relP": "day",
-      "ctx": 250000,
-      "out": 32768,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 2,
-      "cap": [
-        "多模态",
-        "视觉",
-        "视频理解",
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1780963200000
-    },
-    {
       "n": "gemma-3-4b-it",
       "name": "Gemma 3 4B IT",
       "v": "nvidia",
@@ -5559,102 +5244,6 @@
         "开源"
       ],
       "rel_ts": 1715644800000
-    },
-    {
-      "n": "llama-3-2-11b-vision-instruct",
-      "name": "Llama 3.2 11b Vision Instruct",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2024-09-25",
-      "relP": "day",
-      "ctx": 128000,
-      "out": 4096,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 4,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源",
-        "工具调用"
-      ],
-      "rel_ts": 1727222400000
-    },
-    {
-      "n": "llama-3-2-90b-vision-instruct",
-      "name": "Llama-3.2-90B-Vision-Instruct",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2024-09-25",
-      "relP": "day",
-      "ctx": 128000,
-      "out": 8192,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 2,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源",
-        "工具调用"
-      ],
-      "rel_ts": 1727222400000
-    },
-    {
-      "n": "llama-guard-4-12b",
-      "name": "Llama Guard 4 12B",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2025-04-29",
-      "relP": "day",
-      "ctx": 163840,
-      "out": 16384,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 6,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源"
-      ],
-      "rel_ts": 1745884800000
-    },
-    {
-      "n": "muse-glimmer-30b",
-      "name": "Muse Glimmer 30B",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2026-08-10",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 131072,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 17,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源",
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1786320000000
     },
     {
       "n": "active-speaker-detection",
@@ -5729,31 +5318,6 @@
       "rel_ts": 1764547200000
     },
     {
-      "n": "cosmos-transfer2-5-2b",
-      "name": "cosmos-transfer2.5-2b",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2026-02-26",
-      "relP": "day",
-      "ctx": 0,
-      "out": 4096,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 1,
-      "cap": [
-        "多模态",
-        "视觉",
-        "视频理解",
-        "视频生成",
-        "开源"
-      ],
-      "rel_ts": 1772064000000
-    },
-    {
       "n": "llama-3-1-nemotron-safety-guard-8b-v3",
       "name": "llama-3.1-nemotron-safety-guard-8b-v3",
       "v": "nvidia",
@@ -5773,52 +5337,6 @@
         "开源"
       ],
       "rel_ts": 1761609600000
-    },
-    {
-      "n": "llama-nemotron-embed-vl-1b-v2",
-      "name": "llama-nemotron-embed-vl-1b-v2",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2025-12-18",
-      "relP": "day",
-      "ctx": 8192,
-      "out": 2048,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 1,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源"
-      ],
-      "rel_ts": 1766016000000
-    },
-    {
-      "n": "llama-nemotron-rerank-vl-1b-v2",
-      "name": "llama-nemotron-rerank-vl-1b-v2",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2025-12-18",
-      "relP": "day",
-      "ctx": 10240,
-      "out": 4096,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 1,
-      "cap": [
-        "多模态",
-        "视觉",
-        "开源"
-      ],
-      "rel_ts": 1766016000000
     },
     {
       "n": "magpie-tts-zeroshot",
@@ -5909,7 +5427,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 0,
-      "ch": 4,
+      "ch": 3,
       "cap": [
         "多模态",
         "视觉",
@@ -5966,30 +5484,6 @@
         "工具调用"
       ],
       "rel_ts": 1792022400000
-    },
-    {
-      "n": "nemotron-voicechat",
-      "name": "nemotron-voicechat",
-      "v": "nvidia",
-      "vn": "英伟达",
-      "rel": "2026-03-16",
-      "relP": "day",
-      "ctx": 128000,
-      "out": 8192,
-      "in": 0,
-      "oc": 0,
-      "cr": null,
-      "open": 1,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "多模态",
-        "音频理解",
-        "开源",
-        "工具调用"
-      ],
-      "rel_ts": 1773619200000
     },
     {
       "n": "sparsedrive",
@@ -6122,7 +5616,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 4,
+      "ch": 3,
       "cap": [
         "开源",
         "推理",
@@ -6238,7 +5732,7 @@
       "open": 0,
       "rsn": 0,
       "tool": 1,
-      "ch": 31,
+      "ch": 30,
       "cap": [
         "多模态",
         "视觉",
@@ -6261,7 +5755,7 @@
       "open": 0,
       "rsn": 0,
       "tool": 1,
-      "ch": 29,
+      "ch": 28,
       "cap": [
         "多模态",
         "视觉",
@@ -6639,7 +6133,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 19,
+      "ch": 18,
       "cap": [
         "多模态",
         "视觉",
@@ -6663,7 +6157,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 8,
+      "ch": 7,
       "cap": [
         "多模态",
         "视觉",
@@ -6852,7 +6346,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 3,
+      "ch": 1,
       "cap": [
         "开源",
         "推理",
@@ -7065,7 +6559,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 11,
+      "ch": 9,
       "cap": [
         "开源",
         "推理",
@@ -7111,7 +6605,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 6,
+      "ch": 9,
       "cap": [
         "多模态",
         "视觉",
@@ -7317,7 +6811,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 18,
+      "ch": 16,
       "cap": [
         "开源",
         "推理",
@@ -7340,7 +6834,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 36,
+      "ch": 35,
       "cap": [
         "多模态",
         "视觉",
@@ -7392,7 +6886,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 12,
+      "ch": 6,
       "cap": [
         "开源",
         "推理",
@@ -7509,7 +7003,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 21,
+      "ch": 20,
       "cap": [
         "开源",
         "推理",
@@ -7619,7 +7113,7 @@
       "rel": "2026-11-05",
       "relP": "day",
       "ctx": 1048576,
-      "out": 131072,
+      "out": 262144,
       "in": 0.3,
       "oc": 1,
       "cr": 0.03,
@@ -7635,27 +7129,6 @@
         "工具调用"
       ],
       "rel_ts": 1793836800000
-    },
-    {
-      "n": "solar-mini",
-      "name": "solar-mini",
-      "v": "upstage",
-      "vn": "Upstage",
-      "rel": "2024-06-12",
-      "relP": "day",
-      "ctx": 32768,
-      "out": 4096,
-      "in": 0.15,
-      "oc": 0.15,
-      "cr": null,
-      "open": 0,
-      "rsn": 0,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "工具调用"
-      ],
-      "rel_ts": 1718150400000
     },
     {
       "n": "solar-mini-4",
@@ -7678,50 +7151,6 @@
         "工具调用"
       ],
       "rel_ts": 1790035200000
-    },
-    {
-      "n": "solar-pro2",
-      "name": "solar-pro2",
-      "v": "upstage",
-      "vn": "Upstage",
-      "rel": "2025-05-20",
-      "relP": "day",
-      "ctx": 65536,
-      "out": 8192,
-      "in": 0.25,
-      "oc": 0.25,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1747699200000
-    },
-    {
-      "n": "solar-pro3",
-      "name": "solar-pro3",
-      "v": "upstage",
-      "vn": "Upstage",
-      "rel": "2026-01-26",
-      "relP": "day",
-      "ctx": 131072,
-      "out": 8192,
-      "in": 0.25,
-      "oc": 0.25,
-      "cr": null,
-      "open": 0,
-      "rsn": 1,
-      "tool": 1,
-      "ch": 1,
-      "cap": [
-        "推理",
-        "工具调用"
-      ],
-      "rel_ts": 1769385600000
     },
     {
       "n": "solar-pro-4",
@@ -8295,7 +7724,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 18,
+      "ch": 17,
       "cap": [
         "开源",
         "推理",
@@ -8318,7 +7747,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 17,
+      "ch": 16,
       "cap": [
         "开源",
         "推理",
@@ -8363,7 +7792,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 16,
+      "ch": 14,
       "cap": [
         "多模态",
         "视觉",
@@ -8389,7 +7818,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 27,
+      "ch": 26,
       "cap": [
         "开源",
         "推理",
@@ -8412,7 +7841,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 16,
+      "ch": 14,
       "cap": [
         "多模态",
         "视觉",
@@ -8464,7 +7893,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 33,
+      "ch": 31,
       "cap": [
         "开源",
         "推理",
@@ -8487,7 +7916,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 23,
+      "ch": 22,
       "cap": [
         "开源",
         "推理",

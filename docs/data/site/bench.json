@@ -4,7 +4,7 @@
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 111,
+  "count": 107,
   "bench": {
     "minimax-m3": {
       "runs": 8,
@@ -29,66 +29,6 @@
       },
       "rel": "2026-08-20",
       "name": "GLM-5.3-Flash"
-    },
-    "deepseek-r1": {
-      "runs": 4,
-      "domains": {
-        "Language": {
-          "n": 4,
-          "avg": 0.5984,
-          "best": 0.9664
-        }
-      },
-      "rel": "2025-05-28",
-      "name": "DeepSeek-R1 (May 2025)"
-    },
-    "deepseek-r1-distill-qwen-14b": {
-      "runs": 3,
-      "domains": {
-        "Language": {
-          "n": 3,
-          "avg": 0.6079,
-          "best": 0.8712
-        }
-      },
-      "rel": "2025-01-20",
-      "name": "DeepSeek-R1-Distill-Qwen-14B"
-    },
-    "deepseek-r1-distill-qwen-32b": {
-      "runs": 2,
-      "domains": {
-        "Language": {
-          "n": 2,
-          "avg": 0.5985,
-          "best": 0.6414
-        }
-      },
-      "rel": "2025-01-20",
-      "name": "DeepSeek-R1-Distill-Qwen-32B"
-    },
-    "deepseek-v3": {
-      "runs": 5,
-      "domains": {
-        "Language": {
-          "n": 5,
-          "avg": 0.2779,
-          "best": 0.6485
-        }
-      },
-      "rel": "2024-12-26",
-      "name": "DeepSeek-V3"
-    },
-    "deepseek-v3-2": {
-      "runs": 6,
-      "domains": {
-        "(未标注)": {
-          "n": 6,
-          "avg": 0.5259,
-          "best": 0.8782
-        }
-      },
-      "rel": "2025-12-01",
-      "name": "DeepSeek-V3.2"
     },
     "deepseek-v4-flash-0731": {
       "runs": 7,
@@ -174,6 +114,30 @@
       "rel": "2026-08-14",
       "name": "GLM-5.3"
     },
+    "kimi-k2-5": {
+      "runs": 6,
+      "domains": {
+        "Language": {
+          "n": 6,
+          "avg": 0.5333,
+          "best": 0.922
+        }
+      },
+      "rel": "2026-01-27",
+      "name": "Kimi K2.5"
+    },
+    "kimi-k2-6": {
+      "runs": 14,
+      "domains": {
+        "Language": {
+          "n": 14,
+          "avg": 0.4278,
+          "best": 0.9611
+        }
+      },
+      "rel": "2026-04-20",
+      "name": "Kimi K2.6"
+    },
     "kimi-k3": {
       "runs": 17,
       "domains": {
@@ -197,18 +161,6 @@
       },
       "rel": "2026-10-23",
       "name": "Kimi K3.1 Pro"
-    },
-    "kimi-k2-5": {
-      "runs": 6,
-      "domains": {
-        "Language": {
-          "n": 6,
-          "avg": 0.5333,
-          "best": 0.922
-        }
-      },
-      "rel": "2026-01-27",
-      "name": "Kimi K2.5"
     },
     "qwen-plus": {
       "runs": 5,
@@ -329,6 +281,18 @@
       },
       "rel": "2026-11-16",
       "name": "Qwen4-Max"
+    },
+    "deepseek-v3-2": {
+      "runs": 6,
+      "domains": {
+        "(未标注)": {
+          "n": 6,
+          "avg": 0.5259,
+          "best": 0.8782
+        }
+      },
+      "rel": "2025-12-01",
+      "name": "DeepSeek-V3.2"
     },
     "claude-fable-5": {
       "runs": 22,
@@ -462,18 +426,6 @@
       "rel": "2026-09-22",
       "name": "Claude Opus 5.5"
     },
-    "claude-sonnet-4-5": {
-      "runs": 26,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 26,
-          "avg": 0.3531,
-          "best": 0.9773
-        }
-      },
-      "rel": "2025-09-29",
-      "name": "Claude Sonnet 4.5"
-    },
     "claude-sonnet-4-6": {
       "runs": 20,
       "domains": {
@@ -569,6 +521,18 @@
       },
       "rel": "2025-08-05",
       "name": "Claude Opus 4.1"
+    },
+    "claude-sonnet-4-5": {
+      "runs": 26,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 26,
+          "avg": 0.3531,
+          "best": 0.9773
+        }
+      },
+      "rel": "2025-09-29",
+      "name": "Claude Sonnet 4.5"
     },
     "gemini-3-1-flash-lite": {
       "runs": 9,
@@ -1097,18 +1061,6 @@
       },
       "rel": "2024-02-26",
       "name": "Mistral Large"
-    },
-    "kimi-k2-6": {
-      "runs": 14,
-      "domains": {
-        "Language": {
-          "n": 14,
-          "avg": 0.4278,
-          "best": 0.9611
-        }
-      },
-      "rel": "2026-04-20",
-      "name": "Kimi K2.6"
     },
     "kimi-k2-7-code": {
       "runs": 6,
