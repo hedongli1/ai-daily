@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "count": 343,
+  "date": "2026-12-03",
+  "count": 340,
   "models": [
     {
       "n": "minimax-m2-5",
@@ -2158,7 +2158,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 2,
+      "ch": 1,
       "cap": [
         "多模态",
         "视觉",
@@ -5111,7 +5111,7 @@
       "open": 1,
       "rsn": 1,
       "tool": 1,
-      "ch": 8,
+      "ch": 10,
       "cap": [
         "开源",
         "推理",
@@ -5788,29 +5788,6 @@
       "rel_ts": 1789516800000
     },
     {
-      "n": "chatgpt-image-latest",
-      "name": "chatgpt-image-latest",
-      "v": "openai",
-      "vn": "OpenAI",
-      "rel": "2025-12-16",
-      "relP": "day",
-      "ctx": 0,
-      "out": 0,
-      "in": 5,
-      "oc": 10,
-      "cr": 1.25,
-      "open": 0,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 1,
-      "cap": [
-        "多模态",
-        "视觉",
-        "图像生成"
-      ],
-      "rel_ts": 1765843200000
-    },
-    {
       "n": "gpt-4-1",
       "name": "GPT-4.1",
       "v": "openai",
@@ -6141,52 +6118,6 @@
         "工具调用"
       ],
       "rel_ts": 1786060800000
-    },
-    {
-      "n": "gpt-image-1-mini",
-      "name": "gpt-image-1-mini",
-      "v": "openai",
-      "vn": "OpenAI",
-      "rel": "2025-09-26",
-      "relP": "day",
-      "ctx": 0,
-      "out": 0,
-      "in": null,
-      "oc": null,
-      "cr": null,
-      "open": 0,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 4,
-      "cap": [
-        "多模态",
-        "视觉",
-        "图像生成"
-      ],
-      "rel_ts": 1758844800000
-    },
-    {
-      "n": "gpt-image-1-5",
-      "name": "gpt-image-1.5",
-      "v": "openai",
-      "vn": "OpenAI",
-      "rel": "2025-11-25",
-      "relP": "day",
-      "ctx": 0,
-      "out": 0,
-      "in": 5,
-      "oc": 10,
-      "cr": 1.25,
-      "open": 0,
-      "rsn": 0,
-      "tool": 0,
-      "ch": 5,
-      "cap": [
-        "多模态",
-        "视觉",
-        "图像生成"
-      ],
-      "rel_ts": 1764028800000
     },
     {
       "n": "gpt-image-2",
@@ -6809,7 +6740,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 13,
+      "ch": 20,
       "cap": [
         "多模态",
         "视觉",
