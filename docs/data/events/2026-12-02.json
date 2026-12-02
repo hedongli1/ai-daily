@@ -1,0 +1,752 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "mode": "diff",
+  "baselineDate": "2026-12-01",
+  "counts": {
+    "new": 6,
+    "retired": 2,
+    "price": 8,
+    "context": 10,
+    "news": 17,
+    "facts": 26,
+    "newsAttached": 0
+  },
+  "degraded": [
+    "Anthropic(failed)"
+  ],
+  "sources": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "deepmind",
+      "label": "Google DeepMind",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "status": "failed",
+      "count": 0
+    },
+    {
+      "id": "googleblog",
+      "label": "Google Blog · AI",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "deepseek-ai",
+      "label": "DeepSeek",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "id": "QwenLM",
+      "label": "Qwen",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "meta-llama",
+      "label": "Meta Llama",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "mistralai",
+      "label": "Mistral AI",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "id": "zai-org",
+      "label": "智谱 AI",
+      "status": "ok",
+      "count": 2
+    }
+  ],
+  "events": [
+    {
+      "type": "price",
+      "key": "google/Gemini 2.5 Pro",
+      "vendor": "google",
+      "vendorName": "谷歌",
+      "name": "Gemini 2.5 Pro",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 1.25,
+          "outCost": 10
+        },
+        "after": {
+          "in": 0.75,
+          "outCost": 3.75
+        }
+      },
+      "text": "输入 $1.25 → $0.75 · 输出 $10 → $3.75",
+      "href": "/models/gemini-2-5-pro/",
+      "evidence": [
+        {
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "source": "Google DeepMind"
+        },
+        {
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "source": "Google DeepMind"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "key": "google/Gemini 4 Argon",
+      "vendor": "google",
+      "vendorName": "谷歌",
+      "name": "Gemini 4 Argon",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 2,
+          "outCost": 10
+        },
+        "after": {
+          "in": 4,
+          "outCost": 20
+        }
+      },
+      "text": "输入 $2 → $4 · 输出 $10 → $20",
+      "href": "/models/gemini-4-argon/"
+    },
+    {
+      "type": "price",
+      "key": "openai/GPT-5.6 Sol",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-5.6 Sol",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 4,
+          "outCost": 20
+        },
+        "after": {
+          "in": 5,
+          "outCost": 30
+        }
+      },
+      "text": "输入 $4 → $5 · 输出 $20 → $30",
+      "href": "/models/gpt-5-6-sol/",
+      "evidence": [
+        {
+          "title": "OpenAI and AWS expand partnership at re:Invent",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "key": "google/Gemini 4 Carbon",
+      "vendor": "google",
+      "vendorName": "谷歌",
+      "name": "Gemini 4 Carbon",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 2,
+          "outCost": 10
+        },
+        "after": {
+          "in": 4,
+          "outCost": 20
+        }
+      },
+      "text": "输入 $2 → $4 · 输出 $10 → $20",
+      "href": "/models/gemini-4-carbon/"
+    },
+    {
+      "type": "price",
+      "key": "databricks/Gemma 3 12B IT",
+      "vendor": "databricks",
+      "vendorName": "Databricks",
+      "name": "Gemma 3 12B IT",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 0,
+          "outCost": 0
+        },
+        "after": {
+          "in": 0.15,
+          "outCost": 0.5
+        }
+      },
+      "text": "输入 免费 → $0.15 · 输出 免费 → $0.5",
+      "href": "/models/gemma-3-12b-it/"
+    },
+    {
+      "type": "price",
+      "key": "zhipuai/GLM-5.4",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5.4",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 1.19773,
+          "outCost": 4.192057
+        },
+        "after": {
+          "in": 1.19516,
+          "outCost": 4.18306
+        }
+      },
+      "text": "输入 $1.2 → $1.2 · 输出 $4.19 → $4.18",
+      "href": "/models/glm-5-4/"
+    },
+    {
+      "type": "price",
+      "key": "openai/GPT-5.6",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-5.6",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 4,
+          "outCost": 20
+        },
+        "after": {
+          "in": 5,
+          "outCost": 30
+        }
+      },
+      "text": "输入 $4 → $5 · 输出 $20 → $30",
+      "href": "/models/gpt-5-6/"
+    },
+    {
+      "type": "price",
+      "key": "openai/Daybreak Blue",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Daybreak Blue",
+      "date": "2026-12-02",
+      "facts": {
+        "before": {
+          "in": 4,
+          "outCost": 20
+        },
+        "after": {
+          "in": 5,
+          "outCost": 30
+        }
+      },
+      "text": "输入 $4 → $5 · 输出 $20 → $30",
+      "href": "/models/daybreak-blue/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-4.6",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-4.6",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 204800,
+        "after": 202752
+      },
+      "text": "上下文 205K → 203K",
+      "href": "/models/glm-4-6/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-4.6V",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-4.6V",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 128000,
+        "after": 131072
+      },
+      "text": "上下文 128K → 131K",
+      "href": "/models/glm-4-6v/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-4.7",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-4.7",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 204800,
+        "after": 202752
+      },
+      "text": "上下文 205K → 203K",
+      "href": "/models/glm-4-7/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-5",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 204800,
+        "after": 202752
+      },
+      "text": "上下文 205K → 203K",
+      "href": "/models/glm-5/"
+    },
+    {
+      "type": "context",
+      "key": "zai/GLM-5-Turbo",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5-Turbo",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 200000,
+        "after": 202752
+      },
+      "text": "上下文 200K → 203K",
+      "href": "/models/glm-5-turbo/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-5.1",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5.1",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 200000,
+        "after": 202752
+      },
+      "text": "上下文 200K → 203K",
+      "href": "/models/glm-5-1/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-5V-Turbo",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5V-Turbo",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 200000,
+        "after": 202752
+      },
+      "text": "上下文 200K → 203K",
+      "href": "/models/glm-5v-turbo/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-4.7-Flash",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-4.7-Flash",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 200000,
+        "after": 202752
+      },
+      "text": "上下文 200K → 203K",
+      "href": "/models/glm-4-7-flash/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-4.6V-Flash",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-4.6V-Flash",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 128000,
+        "after": 131072
+      },
+      "text": "上下文 128K → 131K",
+      "href": "/models/glm-4-6v-flash/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-4.7-FlashX",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-4.7-FlashX",
+      "date": "2026-12-02",
+      "facts": {
+        "before": 200000,
+        "after": 202752
+      },
+      "text": "上下文 200K → 203K",
+      "href": "/models/glm-4-7-flashx/"
+    },
+    {
+      "type": "retired",
+      "key": "nvidia/Gemma 3 4B IT",
+      "vendor": "nvidia",
+      "vendorName": "英伟达",
+      "name": "Gemma 3 4B IT",
+      "date": "2026-12-02",
+      "facts": {},
+      "text": "已从 英伟达 下架",
+      "href": "/vendors/nvidia/"
+    },
+    {
+      "type": "retired",
+      "key": "nvidia/Cosmos Reason2 8B",
+      "vendor": "nvidia",
+      "vendorName": "英伟达",
+      "name": "Cosmos Reason2 8B",
+      "date": "2026-12-02",
+      "facts": {},
+      "text": "已从 英伟达 下架",
+      "href": "/vendors/nvidia/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "date": "2026-12-02",
+      "facts": {},
+      "text": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "href": "https://github.com/deepseek-ai/DeepInfer/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-02",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "morph/Ergo 1.0",
+      "vendor": "morph",
+      "vendorName": "Morph",
+      "name": "Ergo 1.0",
+      "date": "2026-12-01",
+      "facts": {
+        "ctx": 1048576,
+        "in": 1,
+        "outCost": 3,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "Ergo 1.0 · 开源 · 1M 上下文 · 输入 $1/M · 支持推理",
+      "href": "/models/ergo-1-0/",
+      "shared": 8
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "OpenAI and AWS expand partnership at re:Invent",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "OpenAI and AWS expand partnership at re:Invent",
+      "href": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "href": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "href": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "dsh-libreoffice-kit · An internal component used by DeepSeek Harness",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "dsh-libreoffice-kit · An internal component used by DeepSeek Harness",
+      "href": "https://github.com/deepseek-ai/dsh-libreoffice-kit/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-python · Python client library for Mistral AI platform",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "client-python · Python client library for Mistral AI platform",
+      "href": "https://github.com/mistralai/client-python/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-ts ·  TS Client library for Mistral AI platform ",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "client-ts ·  TS Client library for Mistral AI platform ",
+      "href": "https://github.com/mistralai/client-ts/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-01",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Netomi unlocks the agentic web for the enterprise",
+      "date": "2026-11-30",
+      "facts": {},
+      "text": "Netomi unlocks the agentic web for the enterprise",
+      "href": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "People must remain in control of the future",
+      "date": "2026-11-30",
+      "facts": {},
+      "text": "People must remain in control of the future",
+      "href": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "date": "2026-11-30",
+      "facts": {},
+      "text": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "href": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "How agents are reshaping software engineering",
+      "date": "2026-11-30",
+      "facts": {},
+      "text": "How agents are reshaping software engineering",
+      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "We're rolling out a new model training control for Search Services History.",
+      "date": "2026-11-30",
+      "facts": {},
+      "text": "We're rolling out a new model training control for Search Services History.",
+      "href": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "cookbook · 仓库更新",
+      "date": "2026-11-30",
+      "facts": {},
+      "text": "cookbook · 仓库更新",
+      "href": "https://github.com/mistralai/cookbook/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "nvidia/Nemotron 3.5 Bolt E4B",
+      "vendor": "nvidia",
+      "vendorName": "英伟达",
+      "name": "Nemotron 3.5 Bolt E4B",
+      "date": "2026-10-23",
+      "facts": {
+        "ctx": 65536,
+        "in": 0,
+        "outCost": 0,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "Nemotron 3.5 Bolt E4B · 开源 · 66K 上下文 · 输入 免费/M · 支持推理",
+      "href": "/models/nemotron-3-5-bolt-e4b/",
+      "shared": 1
+    },
+    {
+      "type": "new",
+      "key": "nvidia/Riva Translate 4B Instruct v2",
+      "vendor": "nvidia",
+      "vendorName": "英伟达",
+      "name": "Riva Translate 4B Instruct v2",
+      "date": "2026-07-27",
+      "facts": {
+        "ctx": 8192,
+        "in": 0,
+        "outCost": 0,
+        "open": true,
+        "reasoning": false
+      },
+      "text": "Riva Translate 4B Instruct v2 · 开源 · 8K 上下文 · 输入 免费/M",
+      "href": "/models/riva-translate-4b-instruct-v2/",
+      "shared": 1
+    },
+    {
+      "type": "new",
+      "key": "nvidia/Ising Calibration 1.5 31B",
+      "vendor": "nvidia",
+      "vendorName": "英伟达",
+      "name": "Ising Calibration 1.5 31B",
+      "date": "2026-07-20",
+      "facts": {
+        "ctx": 262144,
+        "in": 0,
+        "outCost": 0,
+        "open": true,
+        "reasoning": false
+      },
+      "text": "Ising Calibration 1.5 31B · 开源 · 262K 上下文 · 输入 免费/M",
+      "href": "/models/ising-calibration-1-5-31b/",
+      "shared": 1
+    },
+    {
+      "type": "new",
+      "key": "alibaba/Qwen3.5 Omni Flash",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "Qwen3.5 Omni Flash",
+      "date": "2026-03-30",
+      "facts": {
+        "ctx": 262144,
+        "in": 0.4,
+        "outCost": 2.2,
+        "open": false,
+        "reasoning": false
+      },
+      "text": "Qwen3.5 Omni Flash · 闭源 · 262K 上下文 · 输入 $0.4/M",
+      "href": "/models/qwen3-5-omni-flash/",
+      "shared": 4
+    },
+    {
+      "type": "new",
+      "key": "alibaba/Qwen3.5 Omni Plus",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "Qwen3.5 Omni Plus",
+      "date": "2026-03-30",
+      "facts": {
+        "ctx": 262144,
+        "in": 1.4,
+        "outCost": 8.3,
+        "open": false,
+        "reasoning": false
+      },
+      "text": "Qwen3.5 Omni Plus · 闭源 · 262K 上下文 · 输入 $1.4/M",
+      "href": "/models/qwen3-5-omni-plus/",
+      "shared": 4
+    }
+  ]
+}

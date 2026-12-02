@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -139,11 +139,11 @@
       "name": "Kimi K2.6"
     },
     "kimi-k3": {
-      "runs": 17,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 17,
-          "avg": 0.5346,
+          "n": 16,
+          "avg": 0.5339,
           "best": 0.9722
         }
       },
@@ -235,11 +235,11 @@
       "name": "Qwen3.7 Flash"
     },
     "qwen3-7-max": {
-      "runs": 10,
+      "runs": 11,
       "domains": {
         "Language": {
-          "n": 10,
-          "avg": 0.5127,
+          "n": 11,
+          "avg": 0.4762,
           "best": 0.9556
         }
       },
@@ -907,11 +907,11 @@
       "name": "GPT-6.2 Astra"
     },
     "gpt-6-2-sol": {
-      "runs": 12,
+      "runs": 13,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 12,
-          "avg": 0.7051,
+          "n": 13,
+          "avg": 0.7029,
           "best": 1
         }
       },
@@ -1219,11 +1219,11 @@
       "name": "Inkling"
     },
     "inkling-2-mini": {
-      "runs": 4,
+      "runs": 7,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 4,
-          "avg": 0.5683,
+          "n": 7,
+          "avg": 0.4223,
           "best": 0.925
         }
       },
