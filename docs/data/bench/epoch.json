@@ -4,7 +4,7 @@
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 237,
+  "count": 238,
   "models": [
     {
       "model": "GPT-5.2",
@@ -2751,6 +2751,18 @@
           "n": 2,
           "avg": 0.197,
           "best": 0.29
+        }
+      }
+    },
+    {
+      "model": "Qwen 3.8 27B",
+      "release": "2026-08-14",
+      "nRuns": 1,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 1,
+          "avg": 0.15,
+          "best": 0.15
         }
       }
     },

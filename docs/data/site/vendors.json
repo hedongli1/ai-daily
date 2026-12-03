@@ -66,20 +66,20 @@
       "country": "intl"
     },
     {
-      "id": "zhipuai",
-      "name": "智谱 AI",
-      "n": 21,
-      "cheapest": 0,
-      "latest": "2026-11-23",
-      "country": "cn"
-    },
-    {
       "id": "cohere",
       "name": "Cohere",
       "n": 16,
       "cheapest": 0,
       "latest": "2026-09-09",
       "country": "intl"
+    },
+    {
+      "id": "zhipuai",
+      "name": "智谱 AI",
+      "n": 21,
+      "cheapest": 0,
+      "latest": "2026-11-23",
+      "country": "cn"
     },
     {
       "id": "volcengine",
@@ -178,14 +178,6 @@
       "country": "cn"
     },
     {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "n": 4,
-      "cheapest": 1,
-      "latest": "2025-02-01",
-      "country": "intl"
-    },
-    {
       "id": "deepseek",
       "name": "DeepSeek",
       "n": 4,
@@ -210,12 +202,12 @@
       "country": "intl"
     },
     {
-      "id": "xiaomi",
-      "name": "小米",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
-      "country": "cn"
+      "id": "perplexity",
+      "name": "Perplexity",
+      "n": 4,
+      "cheapest": 1,
+      "latest": "2025-02-01",
+      "country": "intl"
     },
     {
       "id": "vispark",
@@ -234,12 +226,12 @@
       "country": "intl"
     },
     {
-      "id": "cerebras",
-      "name": "Cerebras",
-      "n": 2,
-      "cheapest": 0.35,
-      "latest": "2026-08-14",
-      "country": "intl"
+      "id": "xiaomi",
+      "name": "小米",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
+      "country": "cn"
     },
     {
       "id": "longcat",
@@ -255,6 +247,14 @@
       "n": 2,
       "cheapest": 0.1,
       "latest": "2026-09-22",
+      "country": "intl"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "n": 2,
+      "cheapest": 0.35,
+      "latest": "2026-08-14",
       "country": "intl"
     }
   ]

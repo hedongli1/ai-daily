@@ -894,6 +894,18 @@
       "rel": "2026-11-12",
       "name": "Gemini 4 Hydrogen"
     },
+    "gemini-4-neon": {
+      "runs": 14,
+      "domains": {
+        "Language,Multimodal,Vision,Audio,Video": {
+          "n": 14,
+          "avg": 0.7411,
+          "best": 1
+        }
+      },
+      "rel": "2026-11-18",
+      "name": "Gemini 4 Neon"
+    },
     "gpt-6-2-astra": {
       "runs": 14,
       "domains": {
@@ -953,18 +965,6 @@
       },
       "rel": "2026-07-21",
       "name": "Gemini 3.6 Flash"
-    },
-    "gemini-4-neon": {
-      "runs": 14,
-      "domains": {
-        "Language,Multimodal,Vision,Audio,Video": {
-          "n": 14,
-          "avg": 0.7411,
-          "best": 1
-        }
-      },
-      "rel": "2026-11-18",
-      "name": "Gemini 4 Neon"
     },
     "gemma-4-31b-it": {
       "runs": 3,
