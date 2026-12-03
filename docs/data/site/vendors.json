@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "vendors": [
     {
       "id": "databricks",
@@ -138,19 +138,19 @@
       "country": "cn"
     },
     {
-      "id": "meta",
-      "name": "Meta",
-      "n": 7,
-      "cheapest": 0.1,
-      "latest": "2026-11-09",
-      "country": "intl"
-    },
-    {
       "id": "sarvam",
       "name": "Sarvam AI",
       "n": 3,
       "cheapest": 0.10638298,
       "latest": "2026-10-17",
+      "country": "intl"
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "n": 7,
+      "cheapest": 0.1,
+      "latest": "2026-11-09",
       "country": "intl"
     },
     {
@@ -186,11 +186,11 @@
       "country": "cn"
     },
     {
-      "id": "inception",
-      "name": "Inception",
+      "id": "perplexity",
+      "name": "Perplexity",
       "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
+      "cheapest": 1,
+      "latest": "2025-02-01",
       "country": "intl"
     },
     {
@@ -202,11 +202,11 @@
       "country": "intl"
     },
     {
-      "id": "perplexity",
-      "name": "Perplexity",
+      "id": "inception",
+      "name": "Inception",
       "n": 4,
-      "cheapest": 1,
-      "latest": "2025-02-01",
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
       "country": "intl"
     },
     {
@@ -218,20 +218,20 @@
       "country": "intl"
     },
     {
-      "id": "poolside",
-      "name": "Poolside",
-      "n": 3,
-      "cheapest": 0,
-      "latest": "2026-07-21",
-      "country": "intl"
-    },
-    {
       "id": "xiaomi",
       "name": "小米",
       "n": 3,
       "cheapest": 0.14,
       "latest": "2026-09-22",
       "country": "cn"
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "n": 3,
+      "cheapest": 0,
+      "latest": "2026-07-21",
+      "country": "intl"
     },
     {
       "id": "longcat",
@@ -242,19 +242,19 @@
       "country": "cn"
     },
     {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 2,
-      "cheapest": 0.1,
-      "latest": "2026-09-22",
-      "country": "intl"
-    },
-    {
       "id": "cerebras",
       "name": "Cerebras",
       "n": 2,
       "cheapest": 0.35,
       "latest": "2026-08-14",
+      "country": "intl"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 2,
+      "cheapest": 0.1,
+      "latest": "2026-09-22",
       "country": "intl"
     }
   ]
