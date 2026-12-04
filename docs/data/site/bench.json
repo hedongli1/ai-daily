@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 107,
+  "count": 108,
   "bench": {
     "minimax-m3": {
       "runs": 8,
@@ -29,6 +29,18 @@
       },
       "rel": "2026-08-20",
       "name": "GLM-5.3-Flash"
+    },
+    "glm-5-4": {
+      "runs": 7,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 7,
+          "avg": 0.5713,
+          "best": 0.9722
+        }
+      },
+      "rel": "2026-11-23",
+      "name": "GLM-5.4"
     },
     "deepseek-v4-flash-0731": {
       "runs": 7,
@@ -319,11 +331,11 @@
       "name": "Claude Fable 5.1"
     },
     "claude-fable-5-2": {
-      "runs": 13,
+      "runs": 14,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 13,
-          "avg": 0.7494,
+          "n": 14,
+          "avg": 0.6979,
           "best": 1
         }
       },

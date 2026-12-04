@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 239,
+  "count": 240,
   "models": [
     {
       "model": "GPT-5.2",
@@ -463,6 +463,18 @@
       }
     },
     {
+      "model": "Claude Fable 5.2",
+      "release": "2026-11-09",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 14,
+          "avg": 0.6979,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "GPT-6.2 Astra",
       "release": "2026-11-17",
       "nRuns": 14,
@@ -650,18 +662,6 @@
         "Language,Multimodal,Vision,Video": {
           "n": 13,
           "avg": 0.4798,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Claude Fable 5.2",
-      "release": "2026-11-09",
-      "nRuns": 13,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 13,
-          "avg": 0.7494,
           "best": 1
         }
       }
@@ -1071,6 +1071,18 @@
           "n": 8,
           "avg": 0.2651,
           "best": 0.5133
+        }
+      }
+    },
+    {
+      "model": "GLM-5.4",
+      "release": "2026-11-23",
+      "nRuns": 7,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 7,
+          "avg": 0.5713,
+          "best": 0.9722
         }
       }
     },

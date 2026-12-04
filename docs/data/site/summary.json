@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "mode": "diff",
-  "baselineDate": "2026-12-03",
+  "baselineDate": "2026-12-04",
   "counts": {
-    "new": 0,
+    "new": 5,
     "retired": 0,
-    "price": 0,
+    "price": 2,
     "context": 0,
-    "news": 21,
-    "facts": 0,
+    "news": 14,
+    "facts": 7,
     "newsAttached": 0
   },
   "degraded": [
@@ -49,13 +49,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "id": "meta-llama",
@@ -78,8 +78,8 @@
   ],
   "totals": {
     "originVendors": 32,
-    "originModels": 621,
-    "channels": 287,
-    "allEntries": 9810
+    "originModels": 638,
+    "channels": 288,
+    "allEntries": 9852
   }
 }
