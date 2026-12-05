@@ -7,7 +7,7 @@
     "retired": 0,
     "price": 2,
     "context": 0,
-    "news": 14,
+    "news": 15,
     "facts": 7,
     "newsAttached": 0
   },
@@ -49,13 +49,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 5
+      "count": 2
     },
     {
       "id": "meta-llama",
@@ -73,13 +73,13 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 2
+      "count": 1
     }
   ],
   "totals": {
     "originVendors": 32,
     "originModels": 638,
     "channels": 288,
-    "allEntries": 9852
+    "allEntries": 9874
   }
 }

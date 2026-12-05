@@ -79,22 +79,22 @@
     {
       "tag": "Multimodal",
       "models": 66,
-      "n": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "vn": "谷歌",
-      "avg": 0.7411,
+      "n": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "vn": "OpenAI",
+      "avg": 0.7415,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Vision",
       "models": 64,
-      "n": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "vn": "谷歌",
-      "avg": 0.7411,
+      "n": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "vn": "OpenAI",
+      "avg": 0.7415,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Video",
@@ -102,9 +102,9 @@
       "n": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vn": "谷歌",
-      "avg": 0.7411,
+      "avg": 0.7412,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Audio",
@@ -112,9 +112,9 @@
       "n": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vn": "谷歌",
-      "avg": 0.7411,
+      "avg": 0.7412,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Speech",

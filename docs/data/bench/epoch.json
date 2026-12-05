@@ -79,6 +79,18 @@
       }
     },
     {
+      "model": "GPT-5.5",
+      "release": "2026-04-23",
+      "nRuns": 27,
+      "domains": {
+        "Multimodal,Language,Vision": {
+          "n": 27,
+          "avg": 0.5024,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "o4-mini",
       "release": "2025-04-16",
       "nRuns": 27,
@@ -87,18 +99,6 @@
           "n": 27,
           "avg": 0.3205,
           "best": 0.9783
-        }
-      }
-    },
-    {
-      "model": "GPT-5.5",
-      "release": "2026-04-23",
-      "nRuns": 26,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 26,
-          "avg": 0.5087,
-          "best": 1
         }
       }
     },
@@ -139,6 +139,30 @@
       }
     },
     {
+      "model": "Claude Fable 5",
+      "release": "2026-06-09",
+      "nRuns": 23,
+      "domains": {
+        "Language,Multimodal": {
+          "n": 23,
+          "avg": 0.6734,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "GPT-5.6 Sol",
+      "release": "2026-07-09",
+      "nRuns": 23,
+      "domains": {
+        "Multimodal,Language,Vision": {
+          "n": 23,
+          "avg": 0.5794,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "o3-mini",
       "release": "2025-01-31",
       "nRuns": 23,
@@ -151,14 +175,26 @@
       }
     },
     {
-      "model": "Claude Fable 5",
-      "release": "2026-06-09",
+      "model": "GPT-6 Astra",
+      "release": "2026-09-03",
       "nRuns": 22,
       "domains": {
-        "Language,Multimodal": {
+        "Multimodal,Language,Vision": {
           "n": 22,
-          "avg": 0.6889,
+          "avg": 0.7257,
           "best": 1
+        }
+      }
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "release": "2026-05-28",
+      "nRuns": 22,
+      "domains": {
+        "Language": {
+          "n": 22,
+          "avg": 0.5507,
+          "best": 0.9833
         }
       }
     },
@@ -171,18 +207,6 @@
           "n": 22,
           "avg": 0.3279,
           "best": 0.8778
-        }
-      }
-    },
-    {
-      "model": "GPT-5.6 Sol",
-      "release": "2026-07-09",
-      "nRuns": 22,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 22,
-          "avg": 0.5906,
-          "best": 1
         }
       }
     },
@@ -223,18 +247,6 @@
       }
     },
     {
-      "model": "GPT-6 Astra",
-      "release": "2026-09-03",
-      "nRuns": 21,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 21,
-          "avg": 0.7276,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Claude Opus 4.7",
       "release": "2026-04-16",
       "nRuns": 21,
@@ -255,18 +267,6 @@
           "n": 21,
           "avg": 0.436,
           "best": 0.9186
-        }
-      }
-    },
-    {
-      "model": "Claude Opus 4.8",
-      "release": "2026-05-28",
-      "nRuns": 21,
-      "domains": {
-        "Language": {
-          "n": 21,
-          "avg": 0.5645,
-          "best": 0.9833
         }
       }
     },
@@ -331,6 +331,42 @@
       }
     },
     {
+      "model": "Claude Opus 5",
+      "release": "2026-07-24",
+      "nRuns": 18,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 18,
+          "avg": 0.6592,
+          "best": 0.9889
+        }
+      }
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "release": "2026-09-22",
+      "nRuns": 17,
+      "domains": {
+        "Language": {
+          "n": 17,
+          "avg": 0.6416,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Mistral Large 4",
+      "release": "2026-10-06",
+      "nRuns": 17,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 17,
+          "avg": 0.4309,
+          "best": 0.9944
+        }
+      }
+    },
+    {
       "model": "Gemini 3.6 Flash",
       "release": "2026-07-21",
       "nRuns": 17,
@@ -339,18 +375,6 @@
           "n": 17,
           "avg": 0.5327,
           "best": 0.9417
-        }
-      }
-    },
-    {
-      "model": "Claude Opus 5",
-      "release": "2026-07-24",
-      "nRuns": 17,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 17,
-          "avg": 0.6728,
-          "best": 0.9889
         }
       }
     },
@@ -391,30 +415,6 @@
       }
     },
     {
-      "model": "Claude Opus 5.5",
-      "release": "2026-09-22",
-      "nRuns": 16,
-      "domains": {
-        "Language": {
-          "n": 16,
-          "avg": 0.6442,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Mistral Large 4",
-      "release": "2026-10-06",
-      "nRuns": 16,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 16,
-          "avg": 0.4454,
-          "best": 0.9944
-        }
-      }
-    },
-    {
       "model": "Kimi K3",
       "release": "2026-07-16",
       "nRuns": 16,
@@ -441,11 +441,11 @@
     {
       "model": "Gemini 4 Neon",
       "release": "2026-11-18",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Language,Multimodal,Vision,Audio,Video": {
-          "n": 14,
-          "avg": 0.7411,
+          "n": 15,
+          "avg": 0.7412,
           "best": 1
         }
       }
@@ -453,11 +453,11 @@
     {
       "model": "Gemini 4 Argon",
       "release": "2026-10-13",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.5765,
+          "n": 15,
+          "avg": 0.5736,
           "best": 1
         }
       }
@@ -465,11 +465,11 @@
     {
       "model": "Claude Fable 5.2",
       "release": "2026-11-09",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.6979,
+          "n": 15,
+          "avg": 0.6978,
           "best": 1
         }
       }
@@ -477,11 +477,11 @@
     {
       "model": "GPT-6.2 Astra",
       "release": "2026-11-17",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Language,Vision,Multimodal": {
-          "n": 14,
-          "avg": 0.7319,
+          "n": 15,
+          "avg": 0.7415,
           "best": 1
         }
       }
@@ -489,11 +489,11 @@
     {
       "model": "GPT-6 Sol",
       "release": "2026-09-22",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 14,
-          "avg": 0.526,
+          "n": 15,
+          "avg": 0.522,
           "best": 1
         }
       }
@@ -501,11 +501,11 @@
     {
       "model": "Claude Fable 5.1",
       "release": "2026-09-01",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.539,
+          "n": 15,
+          "avg": 0.5361,
           "best": 1
         }
       }
@@ -513,11 +513,11 @@
     {
       "model": "GPT-6.1 Sol",
       "release": "2026-09-29",
-      "nRuns": 14,
+      "nRuns": 15,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 14,
-          "avg": 0.6302,
+          "n": 15,
+          "avg": 0.6314,
           "best": 1
         }
       }
@@ -525,12 +525,84 @@
     {
       "model": "Grok 4.6",
       "release": "2026-08-12",
+      "nRuns": 15,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 15,
+          "avg": 0.5456,
+          "best": 0.9917
+        }
+      }
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "release": "2026-11-17",
       "nRuns": 14,
       "domains": {
         "Language,Multimodal,Vision": {
           "n": 14,
-          "avg": 0.5654,
-          "best": 0.9917
+          "avg": 0.6928,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Qwen4-Max",
+      "release": "2026-11-16",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 14,
+          "avg": 0.4306,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Gemini 4 Hydrogen",
+      "release": "2026-11-12",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision,Audio,Video": {
+          "n": 14,
+          "avg": 0.5673,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "release": "2026-11-10",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 14,
+          "avg": 0.6613,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "release": "2026-10-23",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 14,
+          "avg": 0.4694,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "release": "2026-10-26",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 14,
+          "avg": 0.672,
+          "best": 1
         }
       }
     },
@@ -607,66 +679,6 @@
       }
     },
     {
-      "model": "GPT-6.2 Sol",
-      "release": "2026-11-17",
-      "nRuns": 13,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 13,
-          "avg": 0.7029,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Qwen4-Max",
-      "release": "2026-11-16",
-      "nRuns": 13,
-      "domains": {
-        "Language,Multimodal,Vision,Video": {
-          "n": 13,
-          "avg": 0.4418,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Gemini 4 Hydrogen",
-      "release": "2026-11-12",
-      "nRuns": 13,
-      "domains": {
-        "Language,Multimodal,Vision,Audio,Video": {
-          "n": 13,
-          "avg": 0.5692,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Gemini 4 Carbon",
-      "release": "2026-11-10",
-      "nRuns": 13,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 13,
-          "avg": 0.6711,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Kimi K3.1 Pro",
-      "release": "2026-10-23",
-      "nRuns": 13,
-      "domains": {
-        "Language,Multimodal,Vision,Video": {
-          "n": 13,
-          "avg": 0.4798,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Claude Sonnet 5.5",
       "release": "2026-09-28",
       "nRuns": 13,
@@ -679,14 +691,14 @@
       }
     },
     {
-      "model": "GPT-6.1 Terra",
-      "release": "2026-10-26",
+      "model": "Claude Haiku 5.5",
+      "release": "2026-10-07",
       "nRuns": 13,
       "domains": {
-        "Language,Multimodal,Vision": {
+        "Language,Vision": {
           "n": 13,
-          "avg": 0.6739,
-          "best": 1
+          "avg": 0.5749,
+          "best": 0.9889
         }
       }
     },
@@ -715,6 +727,18 @@
       }
     },
     {
+      "model": "Muse Ember",
+      "release": "2026-11-09",
+      "nRuns": 12,
+      "domains": {
+        "Language,Multimodal,Vision,Audio,Video": {
+          "n": 12,
+          "avg": 0.3432,
+          "best": 0.9889
+        }
+      }
+    },
+    {
       "model": "GPT-6 Luna",
       "release": "2026-09-22",
       "nRuns": 12,
@@ -722,18 +746,6 @@
         "Multimodal,Language,Vision": {
           "n": 12,
           "avg": 0.3997,
-          "best": 0.9889
-        }
-      }
-    },
-    {
-      "model": "Claude Haiku 5.5",
-      "release": "2026-10-07",
-      "nRuns": 12,
-      "domains": {
-        "Language,Vision": {
-          "n": 12,
-          "avg": 0.5918,
           "best": 0.9889
         }
       }
@@ -747,18 +759,6 @@
           "n": 12,
           "avg": 0.389,
           "best": 0.9333
-        }
-      }
-    },
-    {
-      "model": "Muse Ember",
-      "release": "2026-11-09",
-      "nRuns": 11,
-      "domains": {
-        "Language,Multimodal,Vision,Audio,Video": {
-          "n": 11,
-          "avg": 0.3563,
-          "best": 0.9889
         }
       }
     },
@@ -1015,6 +1015,18 @@
       }
     },
     {
+      "model": "Muse Wonder",
+      "release": "2026-10-12",
+      "nRuns": 8,
+      "domains": {
+        "Language,Vision,Video,Multimodal": {
+          "n": 8,
+          "avg": 0.5752,
+          "best": 0.9944
+        }
+      }
+    },
+    {
       "model": "MiniMax-M3",
       "release": "2026-06-01",
       "nRuns": 8,
@@ -1087,6 +1099,18 @@
       }
     },
     {
+      "model": "Amazon Ergo",
+      "release": "2026-12-01",
+      "nRuns": 7,
+      "domains": {
+        "Language": {
+          "n": 7,
+          "avg": 0.6144,
+          "best": 0.9722
+        }
+      }
+    },
+    {
       "model": "Inkling 2 Mini",
       "release": "2026-11-20",
       "nRuns": 7,
@@ -1106,18 +1130,6 @@
         "Language,Multimodal,Vision": {
           "n": 7,
           "avg": 0.6396,
-          "best": 0.9944
-        }
-      }
-    },
-    {
-      "model": "Muse Wonder",
-      "release": "2026-10-12",
-      "nRuns": 7,
-      "domains": {
-        "Language,Vision,Video,Multimodal": {
-          "n": 7,
-          "avg": 0.6206,
           "best": 0.9944
         }
       }
@@ -1311,18 +1323,6 @@
           "n": 7,
           "avg": 0.3198,
           "best": 0.8875
-        }
-      }
-    },
-    {
-      "model": "Amazon Ergo",
-      "release": "2026-12-01",
-      "nRuns": 6,
-      "domains": {
-        "Language": {
-          "n": 6,
-          "avg": 0.6502,
-          "best": 0.9722
         }
       }
     },

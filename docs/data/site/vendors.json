@@ -66,6 +66,14 @@
       "country": "intl"
     },
     {
+      "id": "cohere",
+      "name": "Cohere",
+      "n": 16,
+      "cheapest": 0,
+      "latest": "2026-09-09",
+      "country": "intl"
+    },
+    {
       "id": "zhipuai",
       "name": "智谱 AI",
       "n": 21,
@@ -80,14 +88,6 @@
       "cheapest": 0.02969,
       "latest": "2026-10-17",
       "country": "cn"
-    },
-    {
-      "id": "cohere",
-      "name": "Cohere",
-      "n": 16,
-      "cheapest": 0,
-      "latest": "2026-09-09",
-      "country": "intl"
     },
     {
       "id": "anthropic",
@@ -106,19 +106,19 @@
       "country": "intl"
     },
     {
-      "id": "xai",
-      "name": "xAI",
-      "n": 10,
-      "cheapest": 1.25,
-      "latest": "2026-10-01",
-      "country": "intl"
-    },
-    {
       "id": "arcee",
       "name": "Arcee AI",
       "n": 3,
       "cheapest": 0.14,
       "latest": "2026-08-13",
+      "country": "intl"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "n": 10,
+      "cheapest": 1.25,
+      "latest": "2026-10-01",
       "country": "intl"
     },
     {
@@ -178,27 +178,19 @@
       "country": "cn"
     },
     {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
-    },
-    {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "n": 4,
-      "cheapest": 0.15,
-      "latest": "2026-10-17",
-      "country": "cn"
-    },
-    {
       "id": "perplexity",
       "name": "Perplexity",
       "n": 4,
       "cheapest": 1,
       "latest": "2025-02-01",
+      "country": "intl"
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
       "country": "intl"
     },
     {
@@ -210,12 +202,12 @@
       "country": "intl"
     },
     {
-      "id": "poolside",
-      "name": "Poolside",
-      "n": 3,
-      "cheapest": 0,
-      "latest": "2026-07-21",
-      "country": "intl"
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "n": 4,
+      "cheapest": 0.15,
+      "latest": "2026-10-17",
+      "country": "cn"
     },
     {
       "id": "vispark",
@@ -223,6 +215,14 @@
       "n": 3,
       "cheapest": 1.05,
       "latest": "2024-05-15",
+      "country": "intl"
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "n": 3,
+      "cheapest": 0,
+      "latest": "2026-07-21",
       "country": "intl"
     },
     {

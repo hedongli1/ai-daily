@@ -8,7 +8,7 @@
     "retired": 0,
     "price": 2,
     "context": 0,
-    "news": 14,
+    "news": 15,
     "facts": 7,
     "newsAttached": 0
   },
@@ -50,13 +50,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 5
+      "count": 2
     },
     {
       "id": "meta-llama",
@@ -74,7 +74,7 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 2
+      "count": 1
     }
   ],
   "events": [
@@ -119,6 +119,19 @@
       "href": "/models/inkling-2-small/"
     },
     {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-05",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
       "type": "new",
       "key": "morph/Qwen4 35B-A3B",
       "vendor": "morph",
@@ -134,7 +147,7 @@
       },
       "text": "Qwen4 35B-A3B · 开源 · 1M 上下文 · 输入 $0.06/M · 支持推理",
       "href": "/models/qwen4-35b-a3b/",
-      "shared": 5
+      "shared": 11
     },
     {
       "type": "news",
@@ -152,14 +165,14 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Sierra completes 3 months of work in 2 days with Codex",
       "date": "2026-12-04",
       "facts": {},
-      "text": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
-      "href": "https://github.com/deepseek-ai/DeepJIT/releases",
-      "source": "DeepSeek",
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "href": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI",
       "external": true
     },
     {
@@ -178,14 +191,14 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "vendor": "meta",
+      "vendorName": "Meta Llama",
+      "name": "PurpleLlama · Set of tools to assess and improve LLM security.",
       "date": "2026-12-04",
       "facts": {},
-      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
+      "text": "PurpleLlama · Set of tools to assess and improve LLM security.",
+      "href": "https://github.com/meta-llama/PurpleLlama/releases",
+      "source": "Meta Llama",
       "external": true
     },
     {
@@ -243,7 +256,7 @@
       },
       "text": "MiniMax-M4 · 闭源 · 1M 上下文 · 输入 $0.75/M · 支持推理",
       "href": "/models/minimax-m4/",
-      "shared": 16
+      "shared": 17
     },
     {
       "type": "news",
