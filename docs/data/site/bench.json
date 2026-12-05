@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -17,6 +17,18 @@
       },
       "rel": "2026-06-01",
       "name": "MiniMax-M3"
+    },
+    "glm-5-3": {
+      "runs": 7,
+      "domains": {
+        "Language": {
+          "n": 7,
+          "avg": 0.5587,
+          "best": 0.9111
+        }
+      },
+      "rel": "2026-08-14",
+      "name": "GLM-5.3"
     },
     "glm-5-3-flash": {
       "runs": 6,
@@ -113,18 +125,6 @@
       },
       "rel": "2026-06-16",
       "name": "GLM-5.2"
-    },
-    "glm-5-3": {
-      "runs": 7,
-      "domains": {
-        "Language": {
-          "n": 7,
-          "avg": 0.5587,
-          "best": 0.9111
-        }
-      },
-      "rel": "2026-08-14",
-      "name": "GLM-5.3"
     },
     "kimi-k2-5": {
       "runs": 6,
