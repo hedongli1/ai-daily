@@ -1,147 +1,287 @@
 {
  "query": "开源大模型",
  "order": "pubdate",
- "fetchedAt": "2026-12-05T18:31:18.692Z",
+ "fetchedAt": "2026-12-06T01:50:36.700Z",
  "rows": [
+  {
+   "title": "科技早报 12.6 | 阿里以Apache 2.0开源Qwen4-35B-A3B：35B总参数、3B激活，AI 编程工具值得关注",
+   "up": "",
+   "play": 8,
+   "pub": "2026/12/6",
+   "bvid": "BV1baCKzoEZN"
+  },
+  {
+   "title": "DSH超长对话老爆窗失忆？试试这个开源压缩插件：0秒预热+无损翻旧账，还能快一半！",
+   "up": "",
+   "play": 157,
+   "pub": "2026/12/6",
+   "bvid": "BV1zPCwz8EuP"
+  },
+  {
+   "title": "MOPD多教师在线蒸馏开源实现",
+   "up": "",
+   "play": 80,
+   "pub": "2026/12/6",
+   "bvid": "BV1D71vz2Eqi"
+  },
+  {
+   "title": "神秘新模型Black Falcon（ 据说阿里 Wan 4.0 的马甲）对比SD 2.5 竞技场胜率已经60%+",
+   "up": "",
+   "play": 214,
+   "pub": "2026/12/5",
+   "bvid": "BV1vECKziEf3"
+  },
   {
    "title": "2026 开源游戏开发大赛参赛作品《VIGIL》",
    "up": "",
-   "play": 11,
+   "play": 31,
    "pub": "2026/12/5",
    "bvid": "BV1awCNzbE6T"
   },
   {
    "title": "Qwen4-35B-A3B UD-Q4_K_XL·512K｜体验过最快的本地部署大模型，这下真的Token自由了",
    "up": "",
-   "play": 12,
+   "play": 134,
    "pub": "2026/12/5",
    "bvid": "BV1pkCPzGEsb"
   },
   {
    "title": "OKF：给AI和人类共读的开源知识格式",
    "up": "",
-   "play": 1,
+   "play": 21,
    "pub": "2026/12/5",
    "bvid": "BV1c1CPz3Ete"
   },
   {
    "title": "【AI 日报 2026-12-05】通义开源Qwen4-35B-A3B；系列首个开源权重",
    "up": "",
-   "play": 8,
+   "play": 20,
    "pub": "2026/12/5",
    "bvid": "BV1xDCczgEU7"
   },
   {
    "title": "Qwen4 35B本地模型实测：它真的是当前最强开源AI吗？ | Bijan Bowen",
    "up": "",
-   "play": 198,
+   "play": 484,
    "pub": "2026/12/5",
    "bvid": "BV1ejk8zwECp"
   },
   {
+   "title": "订齐四家AI会员却累成“传话筒”？我写了个开源MCP，让本地主审和云端Agent自己接力提PR",
+   "up": "",
+   "play": 133,
+   "pub": "2026/12/5",
+   "bvid": "BV1xaCwz3Ejp"
+  },
+  {
    "title": "记忆的问题，其实是注意力的问题：@theseus-whale/dsh-continuity的记忆原理 - 根在原文不丢，但Cue会在模型思考之前先算出来",
    "up": "",
-   "play": 229,
+   "play": 527,
    "pub": "2026/12/5",
    "bvid": "BV1e5CwzXEFH"
   },
   {
    "title": "插件甩给大模型，造一座太空城（附blender插件与免费贴图工具）",
    "up": "",
-   "play": 83,
+   "play": 138,
    "pub": "2026/12/5",
    "bvid": "BV1zyCwzAEPJ"
   },
   {
    "title": "5万星！大模型装进你家显卡",
    "up": "",
-   "play": 9,
+   "play": 13,
    "pub": "2026/12/5",
    "bvid": "BV1PjCAz3Esz"
   },
   {
    "title": "54G压到5.9G！刚开源的新狠货，8G显存断网跑千问27B 昨天一堆人吐槽 1-bit 大模型只有 2B 参数没法当主力——其实最近刚用 Apache 2.0",
    "up": "",
-   "play": 109,
+   "play": 178,
    "pub": "2026/12/5",
    "bvid": "BV1NVCAz5Eh9"
   },
   {
    "title": "【day28】大肥鱼github每日推荐：Cherry Studio｜全平台开源AI桌面工作台，统管大模型与本地知识库",
    "up": "",
-   "play": 163,
+   "play": 395,
    "pub": "2026/12/5",
    "bvid": "BV1xVCAzVEp3"
   },
   {
    "title": "Qwen4-35B-A3B本地部署指南：甜点级开源模型之王！",
    "up": "",
-   "play": 4002,
+   "play": 7140,
    "pub": "2026/12/5",
    "bvid": "BV1FWCAziE63"
   },
   {
    "title": "别再让 AI 只读 README 纸上谈兵！用 Antigravity + Colab CLI 配一台云端真机，0.45 算力点实测 5 大开源模型",
    "up": "",
-   "play": 57,
+   "play": 152,
    "pub": "2026/12/5",
    "bvid": "BV15ykvzEEqD"
   },
   {
    "title": "AI 工程怎么做：Mistral 谈开源大模型进企业 1080P",
    "up": "",
-   "play": 5,
+   "play": 6,
    "pub": "2026/12/5",
    "bvid": "BV1c2yHz4ExT"
   },
   {
    "title": "12月5日科技晚报|特斯拉 FSD 正式入华，马斯克：人形机器人 2027 年四季度前后量产  五角大楼六成词元跑在中国开源模型上",
    "up": "",
-   "play": 258,
+   "play": 329,
    "pub": "2026/12/5",
    "bvid": "BV1sJkYzoEcv"
   },
   {
    "title": "再见了 所有的H3 加速Lora | 原生int8 模型10-15步也能打！",
    "up": "",
-   "play": 780,
+   "play": 1543,
    "pub": "2026/12/5",
    "bvid": "BV1PHkYzxEkh"
   },
   {
    "title": "千问 4 35B Mac 实测｜36 GB 的模型，跑起来占多少内存？",
    "up": "",
-   "play": 32,
+   "play": 40,
    "pub": "2026/12/5",
    "bvid": "BV1R6kYzGERn"
   },
   {
    "title": "千问4开源、MiniMax 发 M4：国产模型这次真站起来了？｜鲸闻联播第45天",
    "up": "",
-   "play": 660,
+   "play": 705,
    "pub": "2026/12/5",
    "bvid": "BV1eskezGEEJ"
   },
   {
    "title": "Qwen4-35B-A3B 开源：16G 显存能跑百万上下文",
    "up": "",
-   "play": 921,
+   "play": 1029,
    "pub": "2026/12/5",
    "bvid": "BV1BVkezSEJA"
   },
   {
    "title": "AI加速抗癌新药的研发！谷歌震撼发布开源医疗大模型！",
    "up": "",
-   "play": 140,
+   "play": 142,
    "pub": "2026/12/5",
    "bvid": "BV1G2kYzuE5p"
   },
   {
    "title": "Strata 0.2.28 必升版本，彻底解决模型下载问题，增加Qwen4量化档位",
    "up": "",
-   "play": 4901,
+   "play": 5552,
    "pub": "2026/12/5",
    "bvid": "BV1wtkYzHEJq"
+  },
+  {
+   "title": "千问开源多模态模型，叫35B却有约56B参数",
+   "up": "",
+   "play": 42,
+   "pub": "2026/12/5",
+   "bvid": "BV1PpkYzREPy"
+  },
+  {
+   "title": "本周开源必看11个：Qwen4来了，浏览器里8秒开出Linux",
+   "up": "",
+   "play": 1030,
+   "pub": "2026/12/5",
+   "bvid": "BV13bkez6EH9"
+  },
+  {
+   "title": "艾伦研究所 Molmo 3：能看懂三维空间，开源权重可下载 | softwareBuy 科技速报第 70 期",
+   "up": "",
+   "play": 109,
+   "pub": "2026/12/5",
+   "bvid": "BV1ZakYzmEig"
+  },
+  {
+   "title": "1770亿参数模型跑进iPhone：内存只有12G，百万上下文每秒10个词元",
+   "up": "",
+   "play": 385,
+   "pub": "2026/12/5",
+   "bvid": "BV1fekYzjEtw"
+  },
+  {
+   "title": "换芯片就降智？DeepSeek开源适配昇腾芯片的模型给国产AI打了个样！",
+   "up": "",
+   "play": 157,
+   "pub": "2026/12/5",
+   "bvid": "BV1eEkazBE8B"
+  },
+  {
+   "title": "MiniMax M4登顶开源榜！英伟达查出重大缺陷，千问4实测省94%成本",
+   "up": "",
+   "play": 132,
+   "pub": "2026/12/5",
+   "bvid": "BV1pKkezxEsi"
+  },
+  {
+   "title": "开源双目VSLAM TigerCub",
+   "up": "",
+   "play": 110,
+   "pub": "2026/12/5",
+   "bvid": "BV1MXkYzNEXS"
+  },
+  {
+   "title": "【深度】DeepSeek开源国产卡，英伟达反而更被动",
+   "up": "",
+   "play": 4715,
+   "pub": "2026/12/5",
+   "bvid": "BV1SXkYzPESQ"
+  },
+  {
+   "title": "【新加坡国立大学】大语言模型 | 2023 | 深挖大模型原理，通晓前沿AI内核",
+   "up": "",
+   "play": 416,
+   "pub": "2026/12/5",
+   "bvid": "BV1411iz7EdG"
+  },
+  {
+   "title": "DeepSeek harness正式开源一天就拿下50k的star",
+   "up": "",
+   "play": 116,
+   "pub": "2026/12/5",
+   "bvid": "BV1jYkhzgEQH"
+  },
+  {
+   "title": "2.74万亿参数卖轻量价：MiniMax M4 是开源新王还是刷榜？",
+   "up": "",
+   "play": 306,
+   "pub": "2026/12/5",
+   "bvid": "BV1Fskhz1EhH"
+  },
+  {
+   "title": "李浩源：存储，周期，硅谷，伯克利，GPU，Agent，机器人，云计算，大数据，开源，A16Z",
+   "up": "",
+   "play": 1891,
+   "pub": "2026/12/5",
+   "bvid": "BV1Pokhz9E6y"
+  },
+  {
+   "title": "网传DeepSeek不再无条件开源?官方解释来了",
+   "up": "",
+   "play": 1540,
+   "pub": "2026/12/5",
+   "bvid": "BV1SSkhztEYT"
+  },
+  {
+   "title": "开源大模型 Zero：我把自己搭的本地 AI 底座全放出来了",
+   "up": "",
+   "play": 124,
+   "pub": "2026/12/5",
+   "bvid": "BV1Q1khzcE34"
+  },
+  {
+   "title": "Qwen4 35B A3B有多猛？吊打Qwen3.8 27B和Inkling2 Mini",
+   "up": "",
+   "play": 609,
+   "pub": "2026/12/5",
+   "bvid": "BV1KXkhz4Eo4"
   }
  ]
 }
