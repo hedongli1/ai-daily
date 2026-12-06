@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "vendors": [
     {
       "id": "databricks",
@@ -66,14 +66,6 @@
       "country": "intl"
     },
     {
-      "id": "cohere",
-      "name": "Cohere",
-      "n": 16,
-      "cheapest": 0,
-      "latest": "2026-09-09",
-      "country": "intl"
-    },
-    {
       "id": "volcengine",
       "name": "字节跳动",
       "n": 10,
@@ -88,6 +80,14 @@
       "cheapest": 0,
       "latest": "2026-11-23",
       "country": "cn"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "n": 16,
+      "cheapest": 0,
+      "latest": "2026-09-09",
+      "country": "intl"
     },
     {
       "id": "anthropic",
@@ -178,22 +178,6 @@
       "country": "cn"
     },
     {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "n": 4,
-      "cheapest": 0.15,
-      "latest": "2026-10-17",
-      "country": "cn"
-    },
-    {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
-    },
-    {
       "id": "sakana",
       "name": "Sakana AI",
       "n": 3,
@@ -208,6 +192,22 @@
       "cheapest": 1,
       "latest": "2025-02-01",
       "country": "intl"
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
+      "country": "intl"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "n": 4,
+      "cheapest": 0.15,
+      "latest": "2026-10-17",
+      "country": "cn"
     },
     {
       "id": "xiaomi",
@@ -234,6 +234,14 @@
       "country": "intl"
     },
     {
+      "id": "longcat",
+      "name": "美团 LongCat",
+      "n": 2,
+      "cheapest": 0.3,
+      "latest": "2026-11-02",
+      "country": "cn"
+    },
+    {
       "id": "upstage",
       "name": "Upstage",
       "n": 2,
@@ -248,14 +256,6 @@
       "cheapest": 0.35,
       "latest": "2026-08-14",
       "country": "intl"
-    },
-    {
-      "id": "longcat",
-      "name": "美团 LongCat",
-      "n": 2,
-      "cheapest": 0.3,
-      "latest": "2026-11-02",
-      "country": "cn"
     }
   ]
 }
