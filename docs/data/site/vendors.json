@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "vendors": [
     {
       "id": "databricks",
@@ -12,7 +12,7 @@
     {
       "id": "alibaba",
       "name": "阿里云",
-      "n": 52,
+      "n": 53,
       "cheapest": 0.022,
       "latest": "2026-12-04",
       "country": "cn"
@@ -66,20 +66,20 @@
       "country": "intl"
     },
     {
-      "id": "volcengine",
-      "name": "字节跳动",
-      "n": 10,
-      "cheapest": 0.02969,
-      "latest": "2026-10-17",
-      "country": "cn"
-    },
-    {
       "id": "cohere",
       "name": "Cohere",
       "n": 16,
       "cheapest": 0,
       "latest": "2026-09-09",
       "country": "intl"
+    },
+    {
+      "id": "volcengine",
+      "name": "字节跳动",
+      "n": 10,
+      "cheapest": 0.02969,
+      "latest": "2026-10-17",
+      "country": "cn"
     },
     {
       "id": "zhipuai",
@@ -106,19 +106,19 @@
       "country": "intl"
     },
     {
+      "id": "arcee",
+      "name": "Arcee AI",
+      "n": 2,
+      "cheapest": 0.14,
+      "latest": "2026-07-31",
+      "country": "intl"
+    },
+    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
-      "country": "intl"
-    },
-    {
-      "id": "arcee",
-      "name": "Arcee AI",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-08-13",
       "country": "intl"
     },
     {
@@ -178,11 +178,11 @@
       "country": "cn"
     },
     {
-      "id": "perplexity",
-      "name": "Perplexity",
+      "id": "inception",
+      "name": "Inception",
       "n": 4,
-      "cheapest": 1,
-      "latest": "2025-02-01",
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
       "country": "intl"
     },
     {
@@ -194,20 +194,20 @@
       "country": "intl"
     },
     {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
-    },
-    {
       "id": "deepseek",
       "name": "DeepSeek",
       "n": 4,
       "cheapest": 0.15,
       "latest": "2026-10-17",
       "country": "cn"
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "n": 4,
+      "cheapest": 1,
+      "latest": "2025-02-01",
+      "country": "intl"
     },
     {
       "id": "xiaomi",
@@ -242,20 +242,20 @@
       "country": "intl"
     },
     {
-      "id": "longcat",
-      "name": "美团 LongCat",
-      "n": 2,
-      "cheapest": 0.3,
-      "latest": "2026-11-02",
-      "country": "cn"
-    },
-    {
       "id": "cerebras",
       "name": "Cerebras",
       "n": 2,
       "cheapest": 0.35,
       "latest": "2026-08-14",
       "country": "intl"
+    },
+    {
+      "id": "longcat",
+      "name": "美团 LongCat",
+      "n": 2,
+      "cheapest": 0.3,
+      "latest": "2026-11-02",
+      "country": "cn"
     }
   ]
 }

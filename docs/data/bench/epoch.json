@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -967,6 +967,18 @@
       }
     },
     {
+      "model": "GLM-5.4",
+      "release": "2026-11-23",
+      "nRuns": 8,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 8,
+          "avg": 0.5486,
+          "best": 0.9722
+        }
+      }
+    },
+    {
       "model": "Grok 4.5",
       "release": "2026-07-08",
       "nRuns": 8,
@@ -1083,18 +1095,6 @@
           "n": 8,
           "avg": 0.2651,
           "best": 0.5133
-        }
-      }
-    },
-    {
-      "model": "GLM-5.4",
-      "release": "2026-11-23",
-      "nRuns": 7,
-      "domains": {
-        "Language,Multimodal,Vision,Video": {
-          "n": 7,
-          "avg": 0.5713,
-          "best": 0.9722
         }
       }
     },

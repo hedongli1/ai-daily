@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -43,11 +43,11 @@
       "name": "GLM-5.3-Flash"
     },
     "glm-5-4": {
-      "runs": 7,
+      "runs": 8,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 7,
-          "avg": 0.5713,
+          "n": 8,
+          "avg": 0.5486,
           "best": 0.9722
         }
       },
@@ -306,6 +306,18 @@
       "rel": "2025-12-01",
       "name": "DeepSeek-V3.2"
     },
+    "deepseek-v4-pro-0813": {
+      "runs": 8,
+      "domains": {
+        "Language": {
+          "n": 8,
+          "avg": 0.5711,
+          "best": 0.9861
+        }
+      },
+      "rel": "2026-08-13",
+      "name": "DeepSeek V4 Pro 0813"
+    },
     "claude-fable-5": {
       "runs": 23,
       "domains": {
@@ -473,18 +485,6 @@
       },
       "rel": "2026-09-28",
       "name": "Claude Sonnet 5.5"
-    },
-    "deepseek-v4-pro-0813": {
-      "runs": 8,
-      "domains": {
-        "Language": {
-          "n": 8,
-          "avg": 0.5711,
-          "best": 0.9861
-        }
-      },
-      "rel": "2026-08-13",
-      "name": "DeepSeek V4 Pro 0813"
     },
     "deepseek-v4-1-flash-1017": {
       "runs": 7,

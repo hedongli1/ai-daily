@@ -1,8 +1,48 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "mode": "diff",
-  "baselineDate": "2026-12-06",
+  "baselineDate": "2026-12-07",
   "events": [
+    {
+      "type": "price",
+      "key": "alibaba/Qwen4 Max",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "Qwen4 Max",
+      "date": "2026-12-08",
+      "facts": {
+        "before": {
+          "in": 1.5,
+          "outCost": 4.5
+        },
+        "after": {
+          "in": 1.413,
+          "outCost": 4.24
+        }
+      },
+      "text": "输入 $1.5 → $1.41 · 输出 $4.5 → $4.24",
+      "href": "/models/qwen4-max/",
+      "evidence": [
+        {
+          "title": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+          "url": "https://github.com/QwenLM/qwen-code/releases",
+          "source": "Qwen"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "date": "2026-12-07",
+      "facts": {},
+      "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
     {
       "type": "news",
       "key": null,
@@ -21,8 +61,21 @@
       "key": null,
       "vendor": "mistral",
       "vendorName": "Mistral AI",
+      "name": "cli · 仓库更新",
+      "date": "2026-12-07",
+      "facts": {},
+      "text": "cli · 仓库更新",
+      "href": "https://github.com/mistralai/cli/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
       "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "facts": {},
       "text": "mistral-common · Official inference library for pre-processing of Mistral models",
       "href": "https://github.com/mistralai/mistral-common/releases",
@@ -35,7 +88,7 @@
       "vendor": "mistral",
       "vendorName": "Mistral AI",
       "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "facts": {},
       "text": "llm-d-router-public · Inference scheduler for llm-d",
       "href": "https://github.com/mistralai/llm-d-router-public/releases",
@@ -45,27 +98,27 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "date": "2026-12-05",
+      "vendor": "zhipu",
+      "vendorName": "智谱 AI",
+      "name": "ZCode · Z.ai's coding agent harness. Powerful, intelligent, extensible.",
+      "date": "2026-12-07",
       "facts": {},
-      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "href": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
+      "text": "ZCode · Z.ai's coding agent harness. Powerful, intelligent, extensible.",
+      "href": "https://github.com/zai-org/ZCode/releases",
+      "source": "智谱 AI",
       "external": true
     },
     {
       "type": "news",
       "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "date": "2026-12-05",
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "date": "2026-12-06",
       "facts": {},
-      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
-      "source": "DeepSeek",
+      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "href": "https://github.com/QwenLM/open-computer-use/releases",
+      "source": "Qwen",
       "external": true
     }
   ]
