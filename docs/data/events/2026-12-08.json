@@ -4,12 +4,12 @@
   "mode": "diff",
   "baselineDate": "2026-12-07",
   "counts": {
-    "new": 0,
+    "new": 1,
     "retired": 0,
-    "price": 1,
-    "context": 0,
+    "price": 2,
+    "context": 5,
     "news": 7,
-    "facts": 1,
+    "facts": 8,
     "newsAttached": 0
   },
   "degraded": [
@@ -50,7 +50,7 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 7
+      "count": 10
     },
     {
       "id": "QwenLM",
@@ -106,6 +106,109 @@
       ]
     },
     {
+      "type": "price",
+      "key": "thinkingmachines/Qwen3.5 4B",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Qwen3.5 4B",
+      "date": "2026-12-08",
+      "facts": {
+        "before": {
+          "in": 0.33,
+          "outCost": 1.005
+        },
+        "after": {
+          "in": 0.1,
+          "outCost": 0.5
+        }
+      },
+      "text": "输入 $0.33 → $0.1 · 输出 $1.0 → $0.5",
+      "href": "/models/qwen3-5-4b/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/Seed 2.1 Pro",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed 2.1 Pro",
+      "date": "2026-12-08",
+      "facts": {
+        "before": 256000,
+        "after": 262144
+      },
+      "text": "上下文 256K → 262K",
+      "href": "/models/seed-2-1-pro/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/Seed Character",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed Character",
+      "date": "2026-12-08",
+      "facts": {
+        "before": 128000,
+        "after": 131072
+      },
+      "text": "上下文 128K → 131K",
+      "href": "/models/seed-character/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/Seed Evolving",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed Evolving",
+      "date": "2026-12-08",
+      "facts": {
+        "before": 1024000,
+        "after": 1048576
+      },
+      "text": "上下文 1.02M → 1.05M",
+      "href": "/models/seed-evolving/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/Seed 2.1 Lite",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed 2.1 Lite",
+      "date": "2026-12-08",
+      "facts": {
+        "before": 1024000,
+        "after": 1048576
+      },
+      "text": "上下文 1.02M → 1.05M",
+      "href": "/models/seed-2-1-lite/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/DeepSeek V4.1 Flash 1017 Economy",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "DeepSeek V4.1 Flash 1017 Economy",
+      "date": "2026-12-08",
+      "facts": {
+        "before": 1000000,
+        "after": 1048576
+      },
+      "text": "上下文 1M → 1.05M",
+      "href": "/models/deepseek-v4-1-flash-1017-economy/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
       "type": "news",
       "key": null,
       "vendor": "google",
@@ -116,19 +219,6 @@
       "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "href": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "date": "2026-12-07",
-      "facts": {},
-      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
       "external": true
     },
     {
@@ -195,6 +285,24 @@
       "href": "https://github.com/QwenLM/open-computer-use/releases",
       "source": "Qwen",
       "external": true
+    },
+    {
+      "type": "new",
+      "key": "upstage/Solar Mini 4.5",
+      "vendor": "upstage",
+      "vendorName": "Upstage",
+      "name": "Solar Mini 4.5",
+      "date": "2026-12-03",
+      "facts": {
+        "ctx": 524288,
+        "in": 0.1,
+        "outCost": 0.4,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "Solar Mini 4.5 · 闭源 · 524K 上下文 · 输入 $0.1/M · 支持推理",
+      "href": "/models/solar-mini-4-5/",
+      "shared": 3
     }
   ]
 }
