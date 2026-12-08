@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -343,11 +343,11 @@
       "name": "Claude Fable 5.1"
     },
     "claude-fable-5-2": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 15,
-          "avg": 0.6978,
+          "n": 16,
+          "avg": 0.716,
           "best": 1
         }
       },
@@ -799,11 +799,11 @@
       "name": "GPT-6.1 Sol"
     },
     "gpt-6-1-terra": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.672,
+          "n": 15,
+          "avg": 0.6282,
           "best": 1
         }
       },
@@ -1235,7 +1235,7 @@
       "domains": {
         "Language,Multimodal,Vision": {
           "n": 7,
-          "avg": 0.4223,
+          "avg": 0.4262,
           "best": 0.925
         }
       },

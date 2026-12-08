@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "mode": "diff",
-  "baselineDate": "2026-12-07",
+  "baselineDate": "2026-12-08",
   "counts": {
-    "new": 1,
+    "new": 0,
     "retired": 0,
     "price": 2,
     "context": 5,
-    "news": 7,
-    "facts": 8,
+    "news": 15,
+    "facts": 7,
     "newsAttached": 0
   },
   "degraded": [
@@ -50,13 +50,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 10
+      "count": 6
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "id": "meta-llama",
@@ -80,120 +80,203 @@
   "events": [
     {
       "type": "price",
-      "key": "alibaba/Qwen4 Max",
+      "key": "alibaba/Qwen3.7 Plus",
       "vendor": "alibaba",
       "vendorName": "阿里云",
-      "name": "Qwen4 Max",
-      "date": "2026-12-08",
+      "name": "Qwen3.7 Plus",
+      "date": "2026-12-09",
       "facts": {
         "before": {
-          "in": 1.5,
-          "outCost": 4.5
+          "in": 0.4,
+          "outCost": 1.6
         },
         "after": {
-          "in": 1.413,
-          "outCost": 4.24
+          "in": 0.276,
+          "outCost": 1.101
         }
       },
-      "text": "输入 $1.5 → $1.41 · 输出 $4.5 → $4.24",
-      "href": "/models/qwen4-max/",
+      "text": "输入 $0.4 → $0.28 · 输出 $1.6 → $1.1",
+      "href": "/models/qwen3-7-plus/",
       "evidence": [
         {
           "title": "qwen-code · An open-source AI coding agent that lives in your terminal.",
           "url": "https://github.com/QwenLM/qwen-code/releases",
+          "source": "Qwen"
+        },
+        {
+          "title": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
+          "url": "https://github.com/QwenLM/Qwen-MM-Plugins/releases",
           "source": "Qwen"
         }
       ]
     },
     {
       "type": "price",
-      "key": "thinkingmachines/Qwen3.5 4B",
-      "vendor": "thinkingmachines",
-      "vendorName": "Thinking Machines",
-      "name": "Qwen3.5 4B",
-      "date": "2026-12-08",
+      "key": "alibaba/Qwen3.8 Flash",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "Qwen3.8 Flash",
+      "date": "2026-12-09",
       "facts": {
         "before": {
-          "in": 0.33,
-          "outCost": 1.005
+          "in": 0.15,
+          "outCost": 0.47
         },
         "after": {
-          "in": 0.1,
-          "outCost": 0.5
+          "in": 0.113,
+          "outCost": 0.382
         }
       },
-      "text": "输入 $0.33 → $0.1 · 输出 $1.0 → $0.5",
-      "href": "/models/qwen3-5-4b/"
+      "text": "输入 $0.15 → $0.11 · 输出 $0.47 → $0.38",
+      "href": "/models/qwen3-8-flash/"
     },
     {
       "type": "context",
-      "key": "volcengine/Seed 2.1 Pro",
+      "key": "volcengine/Seed 2.0 Lite",
       "vendor": "volcengine",
       "vendorName": "字节跳动",
-      "name": "Seed 2.1 Pro",
-      "date": "2026-12-08",
+      "name": "Seed 2.0 Lite",
+      "date": "2026-12-09",
       "facts": {
         "before": 256000,
         "after": 262144
       },
       "text": "上下文 256K → 262K",
-      "href": "/models/seed-2-1-pro/"
+      "href": "/models/seed-2-0-lite/"
     },
     {
       "type": "context",
-      "key": "volcengine/Seed Character",
+      "key": "volcengine/Seed 2.0 Mini",
       "vendor": "volcengine",
       "vendorName": "字节跳动",
-      "name": "Seed Character",
-      "date": "2026-12-08",
+      "name": "Seed 2.0 Mini",
+      "date": "2026-12-09",
       "facts": {
-        "before": 128000,
-        "after": 131072
+        "before": 256000,
+        "after": 262144
       },
-      "text": "上下文 128K → 131K",
-      "href": "/models/seed-character/"
+      "text": "上下文 256K → 262K",
+      "href": "/models/seed-2-0-mini/"
     },
     {
       "type": "context",
-      "key": "volcengine/Seed Evolving",
+      "key": "volcengine/GLM-5.4",
       "vendor": "volcengine",
       "vendorName": "字节跳动",
-      "name": "Seed Evolving",
-      "date": "2026-12-08",
-      "facts": {
-        "before": 1024000,
-        "after": 1048576
-      },
-      "text": "上下文 1.02M → 1.05M",
-      "href": "/models/seed-evolving/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/Seed 2.1 Lite",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "Seed 2.1 Lite",
-      "date": "2026-12-08",
-      "facts": {
-        "before": 1024000,
-        "after": 1048576
-      },
-      "text": "上下文 1.02M → 1.05M",
-      "href": "/models/seed-2-1-lite/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/DeepSeek V4.1 Flash 1017 Economy",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "DeepSeek V4.1 Flash 1017 Economy",
-      "date": "2026-12-08",
+      "name": "GLM-5.4",
+      "date": "2026-12-09",
       "facts": {
         "before": 1000000,
         "after": 1048576
       },
       "text": "上下文 1M → 1.05M",
-      "href": "/models/deepseek-v4-1-flash-1017-economy/"
+      "href": "/models/glm-5-4/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/Seed 2.1 Turbo",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed 2.1 Turbo",
+      "date": "2026-12-09",
+      "facts": {
+        "before": 256000,
+        "after": 262144
+      },
+      "text": "上下文 256K → 262K",
+      "href": "/models/seed-2-1-turbo/"
+    },
+    {
+      "type": "context",
+      "key": "volcengine/Seed 2.0 Pro",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed 2.0 Pro",
+      "date": "2026-12-09",
+      "facts": {
+        "before": 256000,
+        "after": 262144
+      },
+      "text": "上下文 256K → 262K",
+      "href": "/models/seed-2-0-pro/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Scaling a coordinated response to critical vulnerabilities",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "Scaling a coordinated response to critical vulnerabilities",
+      "href": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "href": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Millennium expands access to OpenAI models and expertise",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "Millennium expands access to OpenAI models and expertise",
+      "href": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Nano Banana 3 brings precise creative control to your images",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "Nano Banana 3 brings precise creative control to your images",
+      "href": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "href": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "href": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google Blog · AI",
+      "external": true
     },
     {
       "type": "news",
@@ -211,14 +294,27 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "date": "2026-12-07",
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
+      "date": "2026-12-08",
       "facts": {},
-      "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google Blog · AI",
+      "text": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
+      "href": "https://github.com/QwenLM/Qwen-MM-Plugins/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "meta",
+      "vendorName": "Meta Llama",
+      "name": "PurpleLlama · Set of tools to assess and improve LLM security.",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "PurpleLlama · Set of tools to assess and improve LLM security.",
+      "href": "https://github.com/meta-llama/PurpleLlama/releases",
+      "source": "Meta Llama",
       "external": true
     },
     {
@@ -227,11 +323,37 @@
       "vendor": "mistral",
       "vendorName": "Mistral AI",
       "name": "cli · 仓库更新",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "facts": {},
       "text": "cli · 仓库更新",
       "href": "https://github.com/mistralai/cli/releases",
       "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "zhipu",
+      "vendorName": "智谱 AI",
+      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "date": "2026-12-08",
+      "facts": {},
+      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "href": "https://github.com/zai-org/zcode-plugins/releases",
+      "source": "智谱 AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "date": "2026-12-07",
+      "facts": {},
+      "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google Blog · AI",
       "external": true
     },
     {
@@ -272,37 +394,6 @@
       "href": "https://github.com/zai-org/ZCode/releases",
       "source": "智谱 AI",
       "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "date": "2026-12-06",
-      "facts": {},
-      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "href": "https://github.com/QwenLM/open-computer-use/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "new",
-      "key": "upstage/Solar Mini 4.5",
-      "vendor": "upstage",
-      "vendorName": "Upstage",
-      "name": "Solar Mini 4.5",
-      "date": "2026-12-03",
-      "facts": {
-        "ctx": 524288,
-        "in": 0.1,
-        "outCost": 0.4,
-        "open": false,
-        "reasoning": true
-      },
-      "text": "Solar Mini 4.5 · 闭源 · 524K 上下文 · 输入 $0.1/M · 支持推理",
-      "href": "/models/solar-mini-4-5/",
-      "shared": 3
     }
   ]
 }
