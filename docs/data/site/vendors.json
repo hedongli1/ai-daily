@@ -66,6 +66,14 @@
       "country": "intl"
     },
     {
+      "id": "zhipuai",
+      "name": "智谱 AI",
+      "n": 21,
+      "cheapest": 0,
+      "latest": "2026-11-23",
+      "country": "cn"
+    },
+    {
       "id": "cohere",
       "name": "Cohere",
       "n": 16,
@@ -79,14 +87,6 @@
       "n": 10,
       "cheapest": 0.02969,
       "latest": "2026-10-17",
-      "country": "cn"
-    },
-    {
-      "id": "zhipuai",
-      "name": "智谱 AI",
-      "n": 21,
-      "cheapest": 0,
-      "latest": "2026-11-23",
       "country": "cn"
     },
     {
@@ -138,6 +138,14 @@
       "country": "cn"
     },
     {
+      "id": "meta",
+      "name": "Meta",
+      "n": 8,
+      "cheapest": 0.07,
+      "latest": "2026-12-08",
+      "country": "intl"
+    },
+    {
       "id": "sarvam",
       "name": "Sarvam AI",
       "n": 3,
@@ -146,12 +154,12 @@
       "country": "intl"
     },
     {
-      "id": "meta",
-      "name": "Meta",
-      "n": 7,
-      "cheapest": 0.1,
-      "latest": "2026-11-09",
-      "country": "intl"
+      "id": "moonshotai",
+      "name": "月之暗面",
+      "n": 6,
+      "cheapest": 0.9711,
+      "latest": "2026-10-23",
+      "country": "cn"
     },
     {
       "id": "sensenova",
@@ -159,14 +167,6 @@
       "n": 1,
       "cheapest": 0,
       "latest": "2026-08-11",
-      "country": "cn"
-    },
-    {
-      "id": "moonshotai",
-      "name": "月之暗面",
-      "n": 6,
-      "cheapest": 0.9711,
-      "latest": "2026-10-23",
       "country": "cn"
     },
     {
@@ -210,20 +210,20 @@
       "country": "intl"
     },
     {
-      "id": "poolside",
-      "name": "Poolside",
-      "n": 3,
-      "cheapest": 0,
-      "latest": "2026-07-21",
-      "country": "intl"
-    },
-    {
       "id": "xiaomi",
       "name": "小米",
       "n": 3,
       "cheapest": 0.14,
       "latest": "2026-09-22",
       "country": "cn"
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "n": 3,
+      "cheapest": 0,
+      "latest": "2026-07-21",
+      "country": "intl"
     },
     {
       "id": "upstage",

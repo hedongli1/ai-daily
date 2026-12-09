@@ -128,6 +128,44 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "meta/Muse Ember 1.1",
+      "vendor": "meta",
+      "vendorName": "Meta",
+      "name": "Muse Ember 1.1",
+      "date": "2026-12-08",
+      "facts": {
+        "ctx": 1048576,
+        "in": 0.07,
+        "outCost": 0.35,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "Muse Ember 1.1 · 闭源 · 1M 上下文 · 输入 $0.07/M · 支持推理",
+      "href": "/models/muse-ember-1-1/",
+      "shared": 7,
+      "evidence": [
+        {
+          "title": "PurpleLlama · Set of tools to assess and improve LLM security.",
+          "url": "https://github.com/meta-llama/PurpleLlama/releases",
+          "source": "Meta Llama"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "openai",
       "vendorName": "OpenAI",
       "name": "Scaling a coordinated response to critical vulnerabilities",
@@ -208,19 +246,6 @@
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
-      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "date": "2026-12-08",
-      "facts": {},
-      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
       "name": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
       "date": "2026-12-08",
       "facts": {},
@@ -253,19 +278,6 @@
       "text": "cli · 仓库更新",
       "href": "https://github.com/mistralai/cli/releases",
       "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "zhipu",
-      "vendorName": "智谱 AI",
-      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
-      "date": "2026-12-08",
-      "facts": {},
-      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
-      "href": "https://github.com/zai-org/zcode-plugins/releases",
-      "source": "智谱 AI",
       "external": true
     },
     {
