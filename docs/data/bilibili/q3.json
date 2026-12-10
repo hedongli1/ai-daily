@@ -1,287 +1,147 @@
 {
  "query": "开源大模型",
  "order": "pubdate",
- "fetchedAt": "2026-12-08T21:38:32.684Z",
+ "fetchedAt": "2026-12-10T08:58:14.260Z",
  "rows": [
   {
-   "title": "[快学]微软开源FreeHand，把 Agent 框架里的人类预设几乎删光",
+   "title": "【全748集】B站最细最全的A大模型零基础入门课程，7天带你从入门到精通，2027最新版，包含所有干货！比付费强10倍，学完既可就业！带你玩转AI！",
    "up": "",
-   "play": 6,
-   "pub": "2026/12/8",
-   "bvid": "BV1kDChzDE8y"
+   "play": 12,
+   "pub": "2026/12/10",
+   "bvid": "BV1scC7zmEcH"
   },
   {
-   "title": "Xing4.1 Preview前端测试，还有很大的提升空间",
+   "title": "41 分对 44 分：Meta 最小的模型没反超旗舰，但成本只有五分之一",
    "up": "",
-   "play": 7,
-   "pub": "2026/12/8",
-   "bvid": "BV1YNC8zYE7o"
-  },
-  {
-   "title": "MiniMax M4 独立创作开源宣传片！自我进化 v2.3.0 零新增工具技能沉淀｜8 幕几何转场+126 BPM·竖屏版",
-   "up": "",
-   "play": 17,
-   "pub": "2026/12/8",
-   "bvid": "BV1zQCbzGEXh"
-  },
-  {
-   "title": "12月8日科技晚报 | 阿里发布HappyWan；千寻开源Spirit v1.8；特斯拉终止与SpaceX千亿美元谈判",
-   "up": "",
-   "play": 227,
-   "pub": "2026/12/8",
-   "bvid": "BV1tLC8zdEEj"
-  },
-  {
-   "title": "Ling-3.2-Air 开源模型测评报告！差别咋这么大呢？",
-   "up": "",
-   "play": 1327,
-   "pub": "2026/12/8",
-   "bvid": "BV1bGC8zZEU7"
-  },
-  {
-   "title": "MiniMax M4 独立创作开源宣传片！自我进化 v2.3.0 零新增工具技能沉淀｜8 幕几何转场+126 BPM",
-   "up": "",
-   "play": 102,
-   "pub": "2026/12/8",
-   "bvid": "BV1KxCFzBES8"
-  },
-  {
-   "title": "Tibo：大的要来，GPT-6.3 Astra、Sol 新消息；新开源模型即将发布！到底是谁呢？Claude 数论重大进展；Nano Banana 3 即将发布",
-   "up": "",
-   "play": 22871,
-   "pub": "2026/12/8",
-   "bvid": "BV1vgCFzmEKS"
-  },
-  {
-   "title": "3分钟说人话！Qwen4硬刚DeepSeek 1017：云端竟贵3倍？顺带爆笑打假V4.2/V5！",
-   "up": "",
-   "play": 397,
-   "pub": "2026/12/8",
-   "bvid": "BV1RgCFzmEEv"
-  },
-  {
-   "title": "太疯狂了！SSD 秒变显存！低配置也能运行 350 亿参数大模型！Magnitude 开源引擎，彻底打破本地 AI 硬件限制！| 零度解说",
-   "up": "",
-   "play": 6779,
-   "pub": "2026/12/8",
-   "bvid": "BV1UPCczrEiq"
-  },
-  {
-   "title": "记者提问：中方是否同意协同放缓AI发展步伐？",
-   "up": "",
-   "play": 1420,
-   "pub": "2026/12/8",
-   "bvid": "BV16BCFzbERM"
-  },
-  {
-   "title": "V100本地大模型也能点几下就跑？1Cat Studio实测：选模型、点运行、直接开聊！",
-   "up": "",
-   "play": 357,
-   "pub": "2026/12/8",
-   "bvid": "BV1nBCFzbEvE"
-  },
-  {
-   "title": "4B开源小模型3D定位反超闭源旗舰？AI2 Molmo 3 T4真机6项实测，顺手抓出2个大坑",
-   "up": "",
-   "play": 158,
-   "pub": "2026/12/8",
-   "bvid": "BV1nvCFzhE1x"
-  },
-  {
-   "title": "5.7万星免配CUDA本地跑大模型！Strata v0.2.29实测：Qwen4飙520字/秒，4090跑Ling-3.2达58字/秒",
-   "up": "",
-   "play": 302,
-   "pub": "2026/12/8",
-   "bvid": "BV1EkCFzdEhV"
-  },
-  {
-   "title": "拼片终结！阿里HappyWan单次直出45秒，fal送一周免费，M4限免5天，Vidu开源，vLLM休眠3MiB｜AI晚报 12.08",
-   "up": "",
-   "play": 133,
-   "pub": "2026/12/8",
-   "bvid": "BV1zzCFzZE4e"
-  },
-  {
-   "title": "Whisper王座易主？Cohere Transcribe 2实测：快3.4倍零幻觉，但也揪出3大硬伤",
-   "up": "",
-   "play": 296,
-   "pub": "2026/12/8",
-   "bvid": "BV1wjCczYEk9"
-  },
-  {
-   "title": "打三角洲被AWM气炸! 我用纯CPU OCR+规则引擎, 0大模型成本搓了个免费破防鉴定器",
-   "up": "",
-   "play": 21,
-   "pub": "2026/12/8",
-   "bvid": "BV16akZzREot"
-  },
-  {
-   "title": "6GB 显卡跑百万上下文？阿里开源 Qwen4，这次卷的是显存",
-   "up": "",
-   "play": 332,
-   "pub": "2026/12/8",
-   "bvid": "BV1qPCFzQEcZ"
-  },
-  {
-   "title": "普通Mac电脑就能跑Qwen4！24G实测Qwen4-35B-A3B仅占10G，16G也能装直逼DeepSeek省账单",
-   "up": "",
-   "play": 934,
-   "pub": "2026/12/8",
-   "bvid": "BV1Kdk9zXExG"
-  },
-  {
-   "title": "把大模型接入自制机械臂！用ChatGPT与Python控制AR4开源6自由度机器人",
-   "up": "",
-   "play": 256,
-   "pub": "2026/12/8",
-   "bvid": "BV1kqkDzMEfg"
-  },
-  {
-   "title": "10小时7.31亿 token本鲸和主人搓出个能算白嫖和电费的开源插件",
-   "up": "",
-   "play": 84,
-   "pub": "2026/12/8",
-   "bvid": "BV1aBCczEEtZ"
-  },
-  {
-   "title": "在本地阅读器里一键调用多个大模型读书，是什么体验？｜水杉阅读",
-   "up": "",
-   "play": 495,
-   "pub": "2026/12/8",
-   "bvid": "BV1gzCczmEDE"
-  },
-  {
-   "title": "让6GB消费级显卡跑大模型，狂揽五万六千star",
-   "up": "",
-   "play": 119,
-   "pub": "2026/12/8",
-   "bvid": "BV1hXkZz3ECg"
-  },
-  {
-   "title": "MiniMax M4登顶开源第一：中国AI不用英伟达芯片了",
-   "up": "",
-   "play": 70,
-   "pub": "2026/12/8",
-   "bvid": "BV1fpCcztEvA"
-  },
-  {
-   "title": "明天上线的新开源模型是谁？Command Code 又放预告",
-   "up": "",
-   "play": 138,
-   "pub": "2026/12/8",
-   "bvid": "BV1jbCczsE6j"
-  },
-  {
-   "title": "阿里通义千问开源 Qwen4-35B-A3B：激活参数仅 30 亿",
-   "up": "",
-   "play": 141,
-   "pub": "2026/12/8",
-   "bvid": "BV1KmkSzkER3"
-  },
-  {
-   "title": "Nathan Lambert：Google数月追平Anthropic，为什么2027年前不会有硬起飞？｜中美AI、开源出路与后训练深谈",
-   "up": "",
-   "play": 13,
-   "pub": "2026/12/8",
-   "bvid": "BV1nekZzWEyC"
+   "play": 8,
+   "pub": "2026/12/10",
+   "bvid": "BV1XKCEzAEGK"
   },
   {
    "title": "14岁少年单张3060Ti训出326M模型｜Lyra 开源全管线",
    "up": "",
-   "play": 119,
-   "pub": "2026/12/8",
-   "bvid": "BV1j6kZzJEB9"
+   "play": 5,
+   "pub": "2026/12/10",
+   "bvid": "BV1FUC7z1ESG"
   },
   {
-   "title": "训练数据多十倍，机器人就更聪明？千寻开源Spirit v1.8",
+   "title": "把限幅关掉，模型的原味输出有多猛",
    "up": "",
-   "play": 1,
-   "pub": "2026/12/8",
-   "bvid": "BV1nhkZzxEdm"
+   "play": 186,
+   "pub": "2026/12/10",
+   "bvid": "BV16vCazDEgv"
   },
   {
-   "title": "【开源模型配布】Deepseek虎鲸3D同人模型",
+   "title": "【TAGI一分钟AI课】大语言模型｜一个学语言的模型，怎么会这么多本领？",
    "up": "",
-   "play": 674,
-   "pub": "2026/12/8",
-   "bvid": "BV1HhkZzxEYa"
+   "play": 83,
+   "pub": "2026/12/10",
+   "bvid": "BV1kKkoz9ErA"
   },
   {
-   "title": "显存不够，固态来凑？Magnitude 把「本地跑大模型」的门槛干碎了",
+   "title": "video13年脑波喂出五榜第一？Meta开源通用大脑模型13年脑波喂出五榜第一？Meta开源通用大脑模型UBM先泼四盆冷水UBM先泼四盆冷水",
    "up": "",
-   "play": 1069,
-   "pub": "2026/12/8",
-   "bvid": "BV1EqkZzHEQt"
+   "play": 66,
+   "pub": "2026/12/10",
+   "bvid": "BV1hsCLzWEwZ"
   },
   {
-   "title": "AI能替你点手机吗？微软开源Sico-GUI，成功率最高六成",
+   "title": "35B模型每秒700 token，媲美千亿大模型？",
    "up": "",
-   "play": 1,
-   "pub": "2026/12/8",
-   "bvid": "BV1fjkfz9Ez9"
+   "play": 77,
+   "pub": "2026/12/10",
+   "bvid": "BV12eCBz1EwT"
   },
   {
-   "title": "MiniMax 开源 MFlashKV , SSD 将 KV Cache 成本降低约 99%",
+   "title": "大晓机器人发布并开源开悟世界模型Kairos 3.2",
    "up": "",
-   "play": 711,
-   "pub": "2026/12/8",
-   "bvid": "BV11NkfzAEt8"
+   "play": 71,
+   "pub": "2026/12/10",
+   "bvid": "BV1H2CLzuEGS"
   },
   {
-   "title": "天气预报能细到街区？Ai2开源Vernier做到100米",
+   "title": "【第44期】普通电脑本地跑大模型神器！6G显存就能跑千问4和腾讯混元，聊天写代码实时预览，全芯片一键安装免费开源！",
    "up": "",
-   "play": 2,
-   "pub": "2026/12/8",
-   "bvid": "BV1KAkfzeE1t"
+   "play": 168,
+   "pub": "2026/12/10",
+   "bvid": "BV1F2CLzuExD"
   },
   {
-   "title": "16美元CPU跑Qwen4：每秒19 token，不用显卡",
+   "title": "【Freehand】：微软最新开源Harness，只给agent最原始的工具会怎样",
    "up": "",
-   "play": 350,
-   "pub": "2026/12/8",
-   "bvid": "BV1YhkfzLEGm"
+   "play": 60,
+   "pub": "2026/12/10",
+   "bvid": "BV1QsCBzQE7G"
   },
   {
-   "title": "开源14B推理模型拿NeurIPS大奖，普通人何时该关心",
+   "title": "Qwen4 35B深度测评：能不能灭掉Qwen3.8 Flash？",
    "up": "",
-   "play": 1,
-   "pub": "2026/12/8",
-   "bvid": "BV1RtkfzjEHc"
+   "play": 4937,
+   "pub": "2026/12/10",
+   "bvid": "BV15wCrzNEvm"
   },
   {
-   "title": "亚马逊Ergo开源了，偏长程写代码和智能体",
+   "title": "谷歌Ultra直连7大Agent实测跑通！企业版接Claude和OpenAI，gVisor高危｜早报12/10",
    "up": "",
-   "play": 0,
-   "pub": "2026/12/8",
-   "bvid": "BV1iACFzpE9X"
+   "play": 170,
+   "pub": "2026/12/9",
+   "bvid": "BV1nSC6zVExo"
   },
   {
-   "title": "820GB实时视频开源！消费级显卡能跑Vidu S3吗？生数×清华实测与四盆冷水",
+   "title": "【全开源】8G显卡也能跑27B视频大模型！单张3060零卸载直出Wan2.2-A14B电影级画面（峰值仅7.10G，附ComfyUI一键节点）",
    "up": "",
-   "play": 206,
-   "pub": "2026/12/8",
-   "bvid": "BV112kfzPEKe"
+   "play": 59,
+   "pub": "2026/12/9",
+   "bvid": "BV1vTCezmEe4"
   },
   {
-   "title": "14B 打赢 671B！小模型拿下 NeurIPS 最佳论文 🤯",
+   "title": "15B小模型断网考出CMO金牌，今天三条国产开源好消息一次讲清",
    "up": "",
-   "play": 104,
-   "pub": "2026/12/8",
-   "bvid": "BV1c9kfz8EQG"
+   "play": 107,
+   "pub": "2026/12/9",
+   "bvid": "BV1neCrzVEDo"
   },
   {
-   "title": "【小鲸鱼科普 37】先别吹 MiniMax M4：2.74 万亿参数，开源权重还没放",
+   "title": "Vibe 知识大赏 | 八成AI流量，早就不是人类发的了",
    "up": "",
-   "play": 129,
-   "pub": "2026/12/8",
-   "bvid": "BV1rRkfzZEvd"
+   "play": 162,
+   "pub": "2026/12/9",
+   "bvid": "BV1MECrzWEwD"
   },
   {
-   "title": "DeepSeek这一周｜开源模型设三级门槛，昇腾推理代码开放",
+   "title": "GitHub届又传来喜讯！狂揽13.8k stars，老笔记本想跑本地大模型这事居然有人做成了！！",
    "up": "",
-   "play": 207,
-   "pub": "2026/12/8",
-   "bvid": "BV1rSkozWEyv"
+   "play": 2575,
+   "pub": "2026/12/9",
+   "bvid": "BV16MC6z3E2D"
+  },
+  {
+   "title": "20261209-今日科技大事件-三星内存一年涨到 3.74 倍，2027 年 PC 再降 10%",
+   "up": "",
+   "play": 235,
+   "pub": "2026/12/9",
+   "bvid": "BV1FxCqzAEQR"
+  },
+  {
+   "title": "AI圈核弹！谷歌智能体重磅来袭！国产模型跻身前十！崛起就在眼前？OpenAI Dotmail、Meta 免费白嫖新模型",
+   "up": "",
+   "play": 1136,
+   "pub": "2026/12/9",
+   "bvid": "BV1WjCqzuE2b"
+  },
+  {
+   "title": "EP027｜开源模型和闭源模型有什么区别？能下载不等于真开源",
+   "up": "",
+   "play": 84,
+   "pub": "2026/12/9",
+   "bvid": "BV11XCqzCEdZ"
+  },
+  {
+   "title": "花3块钱训出一个能对话的小模型｜MiniMind",
+   "up": "",
+   "play": 131,
+   "pub": "2026/12/9",
+   "bvid": "BV1HCCBz6Ez1"
   }
  ]
 }

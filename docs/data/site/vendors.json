@@ -66,12 +66,12 @@
       "country": "intl"
     },
     {
-      "id": "cohere",
-      "name": "Cohere",
-      "n": 16,
+      "id": "zhipuai",
+      "name": "智谱 AI",
+      "n": 21,
       "cheapest": 0,
-      "latest": "2026-09-09",
-      "country": "intl"
+      "latest": "2026-11-23",
+      "country": "cn"
     },
     {
       "id": "volcengine",
@@ -82,12 +82,12 @@
       "country": "cn"
     },
     {
-      "id": "zhipuai",
-      "name": "智谱 AI",
-      "n": 21,
+      "id": "cohere",
+      "name": "Cohere",
+      "n": 16,
       "cheapest": 0,
-      "latest": "2026-11-23",
-      "country": "cn"
+      "latest": "2026-09-09",
+      "country": "intl"
     },
     {
       "id": "anthropic",
@@ -106,19 +106,19 @@
       "country": "intl"
     },
     {
-      "id": "arcee",
-      "name": "Arcee AI",
-      "n": 2,
-      "cheapest": 0.14,
-      "latest": "2026-07-31",
-      "country": "intl"
-    },
-    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
+      "country": "intl"
+    },
+    {
+      "id": "arcee",
+      "name": "Arcee AI",
+      "n": 2,
+      "cheapest": 0.14,
+      "latest": "2026-07-31",
       "country": "intl"
     },
     {
@@ -178,6 +178,14 @@
       "country": "cn"
     },
     {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "n": 4,
+      "cheapest": 0.15,
+      "latest": "2026-10-17",
+      "country": "cn"
+    },
+    {
       "id": "sakana",
       "name": "Sakana AI",
       "n": 3,
@@ -202,22 +210,6 @@
       "country": "intl"
     },
     {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "n": 4,
-      "cheapest": 0.15,
-      "latest": "2026-10-17",
-      "country": "cn"
-    },
-    {
-      "id": "vispark",
-      "name": "Vispark",
-      "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
-      "country": "intl"
-    },
-    {
       "id": "xiaomi",
       "name": "小米",
       "n": 3,
@@ -239,6 +231,14 @@
       "n": 3,
       "cheapest": 0,
       "latest": "2026-07-21",
+      "country": "intl"
+    },
+    {
+      "id": "vispark",
+      "name": "Vispark",
+      "n": 3,
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
       "country": "intl"
     },
     {
