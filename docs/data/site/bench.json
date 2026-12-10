@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -931,11 +931,11 @@
       "name": "GPT-6.2 Astra"
     },
     "gpt-6-2-sol": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.6928,
+          "n": 15,
+          "avg": 0.6544,
           "best": 1
         }
       },

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T04:58:06.552Z",
+ "generated": "2026-12-10T00:27:22.064Z",
  "source": "B站搜索（公开结果，按最新排序）",
  "queries": [
   "大模型",
@@ -8,9 +8,9 @@
   "大模型评测",
   "AI新模型"
  ],
- "count": 122,
- "hotCount": 17,
- "dropped": 15,
+ "count": 139,
+ "hotCount": 22,
+ "dropped": 18,
  "videos": [
   {
    "title": "Tibo：大的要来，GPT-6.3 Astra、Sol 新消息；新开源模型即将发布！到底是谁呢？Claude 数论重大进展；Nano Banana 3 即将发布",
@@ -29,6 +29,26 @@
     "GPT/OpenAI",
     "Claude/Opus",
     "开源"
+   ],
+   "hot": true,
+   "likes": null
+  },
+  {
+   "title": "4GB 显卡就能跑！Qwen4-35B-A3B 多模态 AI 大模型一键本地部署｜350亿参数，100万上下文，支持 MTP 加速",
+   "up": "",
+   "play": 26704,
+   "pub": "2026/12/5",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1fxkbzKE7X",
+   "url": "https://www.bilibili.com/video/BV1fxkbzKE7X/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "Qwen",
+    "多模态",
+    "硬件跑模型"
    ],
    "hot": true,
    "likes": null
@@ -107,6 +127,43 @@
    "likes": null
   },
   {
+   "title": "OpenUn-Qwen4-35B-A3B,联网检索,拒绝率0%,图片理解,视频理解,8G显存可用,角色扮演,大语言模型,角色卡,接口API调用",
+   "up": "",
+   "play": 2579,
+   "pub": "2026/12/9",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1WkCBzgEPn",
+   "url": "https://www.bilibili.com/video/BV1WkCBzgEPn/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "Qwen"
+   ],
+   "hot": true,
+   "likes": null
+  },
+  {
+   "title": "蚂蚁百灵开源Ling-3.2-flash：560B多模态MoE，智能指数30提到33",
+   "up": "",
+   "play": 2385,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV168kdzEE4J",
+   "url": "https://www.bilibili.com/video/BV168kdzEE4J/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "开源",
+    "多模态"
+   ],
+   "hot": true,
+   "likes": null
+  },
+  {
    "title": "Qwen4-35B-A3B 能力终极测试，176道题两台机器同时测试6个小时，推荐能力保留最好的16g量化版IQ3_XXS 保留能力96.7% 。",
    "up": "",
    "play": 2384,
@@ -126,21 +183,37 @@
    "likes": null
   },
   {
-   "title": "蚂蚁百灵开源Ling-3.2-flash：560B多模态MoE，智能指数30提到33",
+   "title": "4GB 显卡就能跑！Inkling 2 Mini 多模态 AI 大模型一键本地部署｜264 亿参数，100 万上下文，Strata 最新版",
    "up": "",
-   "play": 2313,
-   "pub": "2026/12/7",
+   "play": 2293,
+   "pub": "2026/12/4",
    "date": null,
    "dateApprox": true,
-   "bvid": "BV168kdzEE4J",
-   "url": "https://www.bilibili.com/video/BV168kdzEE4J/",
+   "bvid": "BV1fjkszdEHh",
+   "url": "https://www.bilibili.com/video/BV1fjkszdEHh/",
    "queries": [
     "多模态大模型"
    ],
    "topics": [
-    "开源",
-    "多模态"
+    "多模态",
+    "硬件跑模型"
    ],
+   "hot": true,
+   "likes": null
+  },
+  {
+   "title": "【新加坡国立大学】大语言模型 | 2023 | 深挖大模型原理，通晓前沿AI内核",
+   "up": "",
+   "play": 1691,
+   "pub": "2026/12/5",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1411iz7EdG",
+   "url": "https://www.bilibili.com/video/BV1411iz7EdG/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [],
    "hot": true,
    "likes": null
   },
@@ -193,6 +266,45 @@
    "topics": [
     "开源",
     "评测"
+   ],
+   "hot": true,
+   "likes": null
+  },
+  {
+   "title": "Java 程序员AI进阶LangChain4J 全套实战，整合 DeepSeek·多模态、流式输出、记忆缓存，面试加分拿AI岗位！！！【码士集团】",
+   "up": "",
+   "play": 1288,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1ogkXzeEmv",
+   "url": "https://www.bilibili.com/video/BV1ogkXzeEmv/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "DeepSeek",
+    "多模态",
+    "教程"
+   ],
+   "hot": true,
+   "likes": null
+  },
+  {
+   "title": "【2027最新】全网最最全最详细的【多模态大模型】零基础入门保姆级教程！一口气吃透SAM、CLIP、BLIP、对比学习、DALLE2、BERT等！AI/大模型",
+   "up": "",
+   "play": 1213,
+   "pub": "2026/12/8",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1hvCczEED7",
+   "url": "https://www.bilibili.com/video/BV1hvCczEED7/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态",
+    "教程"
    ],
    "hot": true,
    "likes": null
@@ -290,26 +402,6 @@
    "likes": null
   },
   {
-   "title": "Java 程序员AI进阶LangChain4J 全套实战，整合 DeepSeek·多模态、流式输出、记忆缓存，面试加分拿AI岗位！！！【码士集团】",
-   "up": "",
-   "play": 1086,
-   "pub": "2026/12/7",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1ogkXzeEmv",
-   "url": "https://www.bilibili.com/video/BV1ogkXzeEmv/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "DeepSeek",
-    "多模态",
-    "教程"
-   ],
-   "hot": true,
-   "likes": null
-  },
-  {
    "title": "显存不够，固态来凑？Magnitude 把「本地跑大模型」的门槛干碎了",
    "up": "",
    "play": 1069,
@@ -399,6 +491,42 @@
    "likes": null
   },
   {
+   "title": "【VLM 多模态】Grounding DINO | 2、文本输入的 2类组织方式 &amp; 文本特征提取",
+   "up": "",
+   "play": 762,
+   "pub": "2026/12/6",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV12ZCTzZE5G",
+   "url": "https://www.bilibili.com/video/BV12ZCTzZE5G/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "60分钟彻底理解多模态深度学习！ViT、CLIP、视觉语言模型、U-Net、VAE、GAN等13种架构的关键思想一口气讲明白",
+   "up": "",
+   "play": 737,
+   "pub": "2026/12/5",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1EXkazLEJ2",
+   "url": "https://www.bilibili.com/video/BV1EXkazLEJ2/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "MiniMax M4 写小说实测：真人盲评 62%，三个新模型里最高，但离「比较好」还差 3 个点",
    "up": "",
    "play": 720,
@@ -413,6 +541,27 @@
    ],
    "topics": [
     "评测"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "4GB显卡就能跑！Qwen4-35B-A3B 多模态部署教程，350亿参数 + 100万上下文，识图 + MTP加速，新手照着做少走99%弯路！",
+   "up": "",
+   "play": 715,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1Q5kUzLErG",
+   "url": "https://www.bilibili.com/video/BV1Q5kUzLErG/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "Qwen",
+    "多模态",
+    "教程",
+    "硬件跑模型"
    ],
    "hot": false,
    "likes": null
@@ -455,22 +604,19 @@
    "likes": null
   },
   {
-   "title": "4GB显卡就能跑！Qwen4-35B-A3B 多模态部署教程，350亿参数 + 100万上下文，识图 + MTP加速，新手照着做少走99%弯路！",
+   "title": "【多模态大模型】不愧是2026最好出论文创新点方向，原理推导+论文精读+代码复现，全篇通俗易懂！看完轻松搞定论文创新点！附完整数据集！AI/多模态大模型/论文",
    "up": "",
-   "play": 610,
-   "pub": "2026/12/7",
+   "play": 648,
+   "pub": "2026/12/4",
    "date": null,
    "dateApprox": true,
-   "bvid": "BV1Q5kUzLErG",
-   "url": "https://www.bilibili.com/video/BV1Q5kUzLErG/",
+   "bvid": "BV1fEkszsEg4",
+   "url": "https://www.bilibili.com/video/BV1fEkszsEg4/",
    "queries": [
     "多模态大模型"
    ],
    "topics": [
-    "Qwen",
-    "多模态",
-    "教程",
-    "硬件跑模型"
+    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -492,6 +638,24 @@
     "评测",
     "多模态",
     "教程"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "从零学大模型简历项目：十四个项目逐个拆、按岗位搭配、面试追问怎么答｜RAG项目｜微调项目｜岗位匹配-码士集团AI大模型",
+   "up": "",
+   "play": 561,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1eQkDzZEo2",
+   "url": "https://www.bilibili.com/video/BV1eQkDzZEo2/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "RAG"
    ],
    "hot": false,
    "likes": null
@@ -586,6 +750,24 @@
    "likes": null
   },
   {
+   "title": "MiniMax-M4：计算约束下的模型智能扩展：以硬件感知的稀疏MoE架构、原生多模态训练和可扩展多专家强化学习协同设计，可以在计算约束下获得持续增长的通用与代",
+   "up": "",
+   "play": 360,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1Nfk9zDENW",
+   "url": "https://www.bilibili.com/video/BV1Nfk9zDENW/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "【大兔子】布鲁可超越版 毁灭博士评测：腰部设计太垃😖！",
    "up": "",
    "play": 360,
@@ -622,24 +804,6 @@
    "likes": null
   },
   {
-   "title": "MiniMax-M4：计算约束下的模型智能扩展：以硬件感知的稀疏MoE架构、原生多模态训练和可扩展多专家强化学习协同设计，可以在计算约束下获得持续增长的通用与代",
-   "up": "",
-   "play": 353,
-   "pub": "2026/12/7",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1Nfk9zDENW",
-   "url": "https://www.bilibili.com/video/BV1Nfk9zDENW/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "多模态"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
    "title": "16美元CPU跑Qwen4：每秒19 token，不用显卡",
    "up": "",
    "play": 350,
@@ -654,6 +818,25 @@
    "topics": [
     "Qwen",
     "硬件跑模型"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "AAAI/高光谱大模型新方向｜HyperGPT：让多模态大模型真正理解高光谱图像！",
+   "up": "",
+   "play": 341,
+   "pub": "2026/12/5",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1MBkszkEdn",
+   "url": "https://www.bilibili.com/video/BV1MBkszkEdn/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "GPT/OpenAI",
+    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -690,24 +873,6 @@
     "Qwen",
     "开源",
     "硬件跑模型"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
-   "title": "从零学大模型简历项目：十四个项目逐个拆、按岗位搭配、面试追问怎么答｜RAG项目｜微调项目｜岗位匹配-码士集团AI大模型",
-   "up": "",
-   "play": 323,
-   "pub": "2026/12/7",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1eQkDzZEo2",
-   "url": "https://www.bilibili.com/video/BV1eQkDzZEo2/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "RAG"
    ],
    "hot": false,
    "likes": null
@@ -967,6 +1132,45 @@
    "likes": null
   },
   {
+   "title": "【升级】基于LangGraph智能体与多模态大模型的个人健康管理系统｜RAG知识检索+自然语言生成图表+Web/小程序",
+   "up": "",
+   "play": 235,
+   "pub": "2026/12/6",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1CPCMz9Ezw",
+   "url": "https://www.bilibili.com/video/BV1CPCMz9Ezw/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "Agent",
+    "多模态",
+    "RAG"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "【2027最新】手把手带你搭建Agent智能体，从概念到多模态落地，全程干货！一次性搞懂AI Agent搭建全流程！",
+   "up": "",
+   "play": 228,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1AZkQzCECk",
+   "url": "https://www.bilibili.com/video/BV1AZkQzCECk/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "Agent",
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "12月8日科技晚报 | 阿里发布HappyWan；千寻开源Spirit v1.8；特斯拉终止与SpaceX千亿美元谈判",
    "up": "",
    "play": 227,
@@ -980,25 +1184,6 @@
    ],
    "topics": [
     "开源"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
-   "title": "【2027最新】手把手带你搭建Agent智能体，从概念到多模态落地，全程干货！一次性搞懂AI Agent搭建全流程！",
-   "up": "",
-   "play": 211,
-   "pub": "2026/12/7",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1AZkQzCECk",
-   "url": "https://www.bilibili.com/video/BV1AZkQzCECk/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "Agent",
-    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -1059,6 +1244,42 @@
    "likes": null
   },
   {
+   "title": "荣耀magic7标准版推送多模态大模型#荣耀手机 #安卓手机 #本地大模型",
+   "up": "",
+   "play": 202,
+   "pub": "2026/12/6",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV18MCNzsE4o",
+   "url": "https://www.bilibili.com/video/BV18MCNzsE4o/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "小样本+多模态科研思路｜二区 SCI 怎么入手？",
+   "up": "",
+   "play": 201,
+   "pub": "2026/12/7",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1RGkDzsE5M",
+   "url": "https://www.bilibili.com/video/BV1RGkDzsE5M/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "同一个模型，三档思考强度差多少？MiniMax-M4 实测",
    "up": "",
    "play": 201,
@@ -1077,27 +1298,9 @@
    "likes": null
   },
   {
-   "title": "小样本+多模态科研思路｜二区 SCI 怎么入手？",
-   "up": "",
-   "play": 194,
-   "pub": "2026/12/7",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1RGkDzsE5M",
-   "url": "https://www.bilibili.com/video/BV1RGkDzsE5M/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "多模态"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
    "title": "【全42P】显存不够也能微调：Qwen3-VL 多模态微调，从数据到推理全流程｜大模型微调｜码士集团 AI大模型",
    "up": "",
-   "play": 180,
+   "play": 182,
    "pub": "2026/12/6",
    "date": null,
    "dateApprox": true,
@@ -1135,7 +1338,7 @@
   {
    "title": "实测三个大模型，合成口播视频",
    "up": "",
-   "play": 154,
+   "play": 157,
    "pub": "2026/12/7",
    "date": null,
    "dateApprox": true,
@@ -1224,6 +1427,22 @@
    "likes": null
   },
   {
+   "title": "SpatialDarwin论文解读：大模型空间推理差，真是因为看不清吗？",
+   "up": "",
+   "play": 149,
+   "pub": "2026/12/6",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1VKCTzvETE",
+   "url": "https://www.bilibili.com/video/BV1VKCTzvETE/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "一次直出45秒新模型测试",
    "up": "",
    "play": 145,
@@ -1297,6 +1516,24 @@
    "likes": null
   },
   {
+   "title": "多模态是什么：一张图进模型，要先切成一千多个小方块",
+   "up": "",
+   "play": 137,
+   "pub": "2026/12/8",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1d8CczXEPx",
+   "url": "https://www.bilibili.com/video/BV1d8CczXEPx/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "让Claude当导演：用新模型Happy Wan拍出角色全程一致的AI短片",
    "up": "",
    "play": 137,
@@ -1315,24 +1552,6 @@
    "likes": null
   },
   {
-   "title": "多模态是什么：一张图进模型，要先切成一千多个小方块",
-   "up": "",
-   "play": 134,
-   "pub": "2026/12/8",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1d8CczXEPx",
-   "url": "https://www.bilibili.com/video/BV1d8CczXEPx/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "多模态"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
    "title": "拼片终结！阿里HappyWan单次直出45秒，fal送一周免费，M4限免5天，Vidu开源，vLLM休眠3MiB｜AI晚报 12.08",
    "up": "",
    "play": 133,
@@ -1346,6 +1565,25 @@
    ],
    "topics": [
     "开源"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "千问开源多模态模型，叫35B却有约56B参数",
+   "up": "",
+   "play": 130,
+   "pub": "2026/12/5",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1PpkYzREPy",
+   "url": "https://www.bilibili.com/video/BV1PpkYzREPy/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "开源",
+    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -1381,6 +1619,24 @@
     "AI新模型"
    ],
    "topics": [],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "实测体验我想说:这次新模型牛大了！",
+   "up": "",
+   "play": 126,
+   "pub": "2026/12/9",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV11QCvziEyV",
+   "url": "https://www.bilibili.com/video/BV11QCvziEyV/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "评测"
+   ],
    "hot": false,
    "likes": null
   },
@@ -1459,6 +1715,26 @@
    "likes": null
   },
   {
+   "title": "【2027版】高校大模型通用教程！上交大《动手学大模型智能体》最新版视频教程，原著大佬亲讲，比追剧还爽！（LoRA微调/Agent开发/多模态/提示工程）",
+   "up": "",
+   "play": 118,
+   "pub": "2026/12/8",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1JvkZzXEXU",
+   "url": "https://www.bilibili.com/video/BV1JvkZzXEXU/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "Agent",
+    "多模态",
+    "教程"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "新模型wan4测试",
    "up": "",
    "play": 115,
@@ -1491,6 +1767,24 @@
    "topics": [
     "Qwen",
     "硬件跑模型"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "实测Nano Banana 3：修图零漂移，画图表却撒谎98.9倍",
+   "up": "",
+   "play": 108,
+   "pub": "2026/12/9",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1fxCvzWEib",
+   "url": "https://www.bilibili.com/video/BV1fxCvzWEib/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "评测"
    ],
    "hot": false,
    "likes": null
@@ -1549,26 +1843,6 @@
    "likes": null
   },
   {
-   "title": "【2027版】高校大模型通用教程！上交大《动手学大模型智能体》最新版视频教程，原著大佬亲讲，比追剧还爽！（LoRA微调/Agent开发/多模态/提示工程）",
-   "up": "",
-   "play": 89,
-   "pub": "2026/12/8",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1JvkZzXEXU",
-   "url": "https://www.bilibili.com/video/BV1JvkZzXEXU/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "Agent",
-    "多模态",
-    "教程"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
    "title": "10小时7.31亿 token本鲸和主人搓出个能算白嫖和电费的开源插件",
    "up": "",
    "play": 84,
@@ -1587,25 +1861,9 @@
    "likes": null
   },
   {
-   "title": "平民可以考虑的大模型PG～下赛季升紫热门",
-   "up": "",
-   "play": 77,
-   "pub": "2026/12/9",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1uACvzgE2w",
-   "url": "https://www.bilibili.com/video/BV1uACvzgE2w/",
-   "queries": [
-    "大模型"
-   ],
-   "topics": [],
-   "hot": false,
-   "likes": null
-  },
-  {
    "title": "CRUD 写到 35 岁慌了？千问 3VL 多模态 SFT+LoRA 微调全实战，单卡跑通工业级 AI 项目",
    "up": "",
-   "play": 77,
+   "play": 78,
    "pub": "2026/12/6",
    "date": null,
    "dateApprox": true,
@@ -1618,6 +1876,22 @@
     "多模态",
     "教程"
    ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "平民可以考虑的大模型PG～下赛季升紫热门",
+   "up": "",
+   "play": 77,
+   "pub": "2026/12/9",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1uACvzgE2w",
+   "url": "https://www.bilibili.com/video/BV1uACvzgE2w/",
+   "queries": [
+    "大模型"
+   ],
+   "topics": [],
    "hot": false,
    "likes": null
   },
@@ -1660,7 +1934,7 @@
   {
    "title": "【2027最新版】这可能是B站唯一将多模态大模型从入门到精通讲明白的教程，手把手带你从入门到代码实战微调，存下吧，比啃书好太多了！",
    "up": "",
-   "play": 51,
+   "play": 63,
    "pub": "2026/12/8",
    "date": null,
    "dateApprox": true,
@@ -1672,6 +1946,42 @@
    "topics": [
     "多模态",
     "教程"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "自动化学报：基于图结构信息增强的多模态大模型场景图推理方法",
+   "up": "",
+   "play": 48,
+   "pub": "2026/12/9",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1yykszqESa",
+   "url": "https://www.bilibili.com/video/BV1yykszqESa/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "【青椒帮推】北京邮电大学多模态大模型方向",
+   "up": "",
+   "play": 45,
+   "pub": "2026/12/8",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1b5C8z4E9D",
+   "url": "https://www.bilibili.com/video/BV1b5C8z4E9D/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -1690,24 +2000,6 @@
    ],
    "topics": [
     "评测"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
-   "title": "【青椒帮推】北京邮电大学多模态大模型方向",
-   "up": "",
-   "play": 39,
-   "pub": "2026/12/8",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1b5C8z4E9D",
-   "url": "https://www.bilibili.com/video/BV1b5C8z4E9D/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -1797,6 +2089,40 @@
    "likes": null
   },
   {
+   "title": "MiniMax M4实测：2.74万亿参数，百万token上下文，速度与价格如何",
+   "up": "",
+   "play": 19,
+   "pub": "2026/12/6",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV183CTzcECg",
+   "url": "https://www.bilibili.com/video/BV183CTzcECg/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "评测"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
+   "title": "大模型是怎么“看懂”一张图片的?",
+   "up": "",
+   "play": 17,
+   "pub": "2026/12/8",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1AKkoz9EyF",
+   "url": "https://www.bilibili.com/video/BV1AKkoz9EyF/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "MiniMax M4 独立创作开源宣传片！自我进化 v2.3.0 零新增工具技能沉淀｜8 幕几何转场+126 BPM·竖屏版",
    "up": "",
    "play": 17,
@@ -1811,22 +2137,6 @@
    "topics": [
     "开源"
    ],
-   "hot": false,
-   "likes": null
-  },
-  {
-   "title": "大模型是怎么“看懂”一张图片的?",
-   "up": "",
-   "play": 15,
-   "pub": "2026/12/8",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1AKkoz9EyF",
-   "url": "https://www.bilibili.com/video/BV1AKkoz9EyF/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [],
    "hot": false,
    "likes": null
   },
@@ -1883,6 +2193,24 @@
    "likes": null
   },
   {
+   "title": "一、医学多模态大模型的实现",
+   "up": "",
+   "play": 8,
+   "pub": "2026/12/8",
+   "date": null,
+   "dateApprox": true,
+   "bvid": "BV1xSkSz3ECm",
+   "url": "https://www.bilibili.com/video/BV1xSkSz3ECm/",
+   "queries": [
+    "多模态大模型"
+   ],
+   "topics": [
+    "多模态"
+   ],
+   "hot": false,
+   "likes": null
+  },
+  {
    "title": "Xing4.1 Preview前端测试，还有很大的提升空间",
    "up": "",
    "play": 7,
@@ -1915,24 +2243,6 @@
    "topics": [
     "Agent",
     "开源"
-   ],
-   "hot": false,
-   "likes": null
-  },
-  {
-   "title": "一、医学多模态大模型的实现",
-   "up": "",
-   "play": 5,
-   "pub": "2026/12/8",
-   "date": null,
-   "dateApprox": true,
-   "bvid": "BV1xSkSz3ECm",
-   "url": "https://www.bilibili.com/video/BV1xSkSz3ECm/",
-   "queries": [
-    "多模态大模型"
-   ],
-   "topics": [
-    "多模态"
    ],
    "hot": false,
    "likes": null
@@ -2303,6 +2613,44 @@
    "BV1myCYzYESZ",
    "BV1osCYzjEZx"
   ],
+  "多模态大模型": [
+   "BV1fxkbzKE7X",
+   "BV1WkCBzgEPn",
+   "BV168kdzEE4J",
+   "BV1fjkszdEHh",
+   "BV1411iz7EdG",
+   "BV1ogkXzeEmv",
+   "BV1hvCczEED7",
+   "BV12ZCTzZE5G",
+   "BV1EXkazLEJ2",
+   "BV1Q5kUzLErG",
+   "BV1fEkszsEg4",
+   "BV1eQkDzZEo2",
+   "BV1Nfk9zDENW",
+   "BV1MBkszkEdn",
+   "BV1CPCMz9Ezw",
+   "BV1AZkQzCECk",
+   "BV18MCNzsE4o",
+   "BV1RGkDzsE5M",
+   "BV1f9CKzkE6e",
+   "BV1fgkRzGETG",
+   "BV1VKCTzvETE",
+   "BV1d8CczXEPx",
+   "BV1PpkYzREPy",
+   "BV11QCvziEyV",
+   "BV1eNkZzVExW",
+   "BV1PuCgzFE48",
+   "BV1JvkZzXEXU",
+   "BV1fxCvzWEib",
+   "BV135C3zyEpj",
+   "BV1YSkZzVEyj",
+   "BV1yykszqESa",
+   "BV1b5C8z4E9D",
+   "BV1oNkDzFEd5",
+   "BV183CTzcECg",
+   "BV1AKkoz9EyF",
+   "BV1xSkSz3ECm"
+  ],
   "大模型评测": [
    "BV1zZkfzdE7g",
    "BV1nGkozSEeS",
@@ -2322,27 +2670,6 @@
    "BV1tokyzcE3s",
    "BV1YMkZz3EMH",
    "BV1LCC8zqEvd"
-  ],
-  "多模态大模型": [
-   "BV168kdzEE4J",
-   "BV1ogkXzeEmv",
-   "BV1Q5kUzLErG",
-   "BV1Nfk9zDENW",
-   "BV1eQkDzZEo2",
-   "BV1AZkQzCECk",
-   "BV1RGkDzsE5M",
-   "BV1f9CKzkE6e",
-   "BV1fgkRzGETG",
-   "BV1d8CczXEPx",
-   "BV1eNkZzVExW",
-   "BV1PuCgzFE48",
-   "BV1JvkZzXEXU",
-   "BV135C3zyEpj",
-   "BV1YSkZzVEyj",
-   "BV1b5C8z4E9D",
-   "BV1oNkDzFEd5",
-   "BV1AKkoz9EyF",
-   "BV1xSkSz3ECm"
   ],
   "大模型": [
    "BV1j1CezQEGQ",

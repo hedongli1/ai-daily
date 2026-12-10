@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "mode": "diff",
-  "baselineDate": "2026-12-08",
+  "baselineDate": "2026-12-09",
   "counts": {
-    "new": 1,
+    "new": 0,
     "retired": 0,
-    "price": 2,
-    "context": 5,
-    "news": 14,
-    "facts": 8,
+    "price": 0,
+    "context": 0,
+    "news": 19,
+    "facts": 0,
     "newsAttached": 0
   },
   "degraded": [
@@ -50,7 +50,7 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "id": "QwenLM",
@@ -74,139 +74,17 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   ],
   "events": [
-    {
-      "type": "price",
-      "key": "alibaba/Qwen3.7 Plus",
-      "vendor": "alibaba",
-      "vendorName": "阿里云",
-      "name": "Qwen3.7 Plus",
-      "date": "2026-12-09",
-      "facts": {
-        "before": {
-          "in": 0.4,
-          "outCost": 1.6
-        },
-        "after": {
-          "in": 0.276,
-          "outCost": 1.101
-        }
-      },
-      "text": "输入 $0.4 → $0.28 · 输出 $1.6 → $1.1",
-      "href": "/models/qwen3-7-plus/",
-      "evidence": [
-        {
-          "title": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-          "url": "https://github.com/QwenLM/qwen-code/releases",
-          "source": "Qwen"
-        },
-        {
-          "title": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
-          "url": "https://github.com/QwenLM/Qwen-MM-Plugins/releases",
-          "source": "Qwen"
-        }
-      ]
-    },
-    {
-      "type": "price",
-      "key": "alibaba/Qwen3.8 Flash",
-      "vendor": "alibaba",
-      "vendorName": "阿里云",
-      "name": "Qwen3.8 Flash",
-      "date": "2026-12-09",
-      "facts": {
-        "before": {
-          "in": 0.15,
-          "outCost": 0.47
-        },
-        "after": {
-          "in": 0.113,
-          "outCost": 0.382
-        }
-      },
-      "text": "输入 $0.15 → $0.11 · 输出 $0.47 → $0.38",
-      "href": "/models/qwen3-8-flash/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/Seed 2.0 Lite",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "Seed 2.0 Lite",
-      "date": "2026-12-09",
-      "facts": {
-        "before": 256000,
-        "after": 262144
-      },
-      "text": "上下文 256K → 262K",
-      "href": "/models/seed-2-0-lite/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/Seed 2.0 Mini",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "Seed 2.0 Mini",
-      "date": "2026-12-09",
-      "facts": {
-        "before": 256000,
-        "after": 262144
-      },
-      "text": "上下文 256K → 262K",
-      "href": "/models/seed-2-0-mini/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/GLM-5.4",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "GLM-5.4",
-      "date": "2026-12-09",
-      "facts": {
-        "before": 1000000,
-        "after": 1048576
-      },
-      "text": "上下文 1M → 1.05M",
-      "href": "/models/glm-5-4/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/Seed 2.1 Turbo",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "Seed 2.1 Turbo",
-      "date": "2026-12-09",
-      "facts": {
-        "before": 256000,
-        "after": 262144
-      },
-      "text": "上下文 256K → 262K",
-      "href": "/models/seed-2-1-turbo/"
-    },
-    {
-      "type": "context",
-      "key": "volcengine/Seed 2.0 Pro",
-      "vendor": "volcengine",
-      "vendorName": "字节跳动",
-      "name": "Seed 2.0 Pro",
-      "date": "2026-12-09",
-      "facts": {
-        "before": 256000,
-        "after": 262144
-      },
-      "text": "上下文 256K → 262K",
-      "href": "/models/seed-2-0-pro/"
-    },
     {
       "type": "news",
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
       "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "facts": {},
       "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
@@ -214,29 +92,121 @@
       "external": true
     },
     {
-      "type": "new",
-      "key": "meta/Muse Ember 1.1",
-      "vendor": "meta",
-      "vendorName": "Meta",
-      "name": "Muse Ember 1.1",
-      "date": "2026-12-08",
-      "facts": {
-        "ctx": 1048576,
-        "in": 0.07,
-        "outCost": 0.35,
-        "open": false,
-        "reasoning": true
-      },
-      "text": "Muse Ember 1.1 · 闭源 · 1M 上下文 · 输入 $0.07/M · 支持推理",
-      "href": "/models/muse-ember-1-1/",
-      "shared": 7,
-      "evidence": [
-        {
-          "title": "PurpleLlama · Set of tools to assess and improve LLM security.",
-          "url": "https://github.com/meta-llama/PurpleLlama/releases",
-          "source": "Meta Llama"
-        }
-      ]
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "href": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "href": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How much water and electricity does AI use?",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "How much water and electricity does AI use?",
+      "href": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Try your Google AI Ultra plan in eligible coding agents",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "Try your Google AI Ultra plan in eligible coding agents",
+      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "We’re co-designing an AI research assistant for policymakers.",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "We’re co-designing an AI research assistant for policymakers.",
+      "href": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "href": "https://github.com/QwenLM/open-computer-use/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "date": "2026-12-09",
+      "facts": {},
+      "text": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "href": "https://github.com/mistralai/vllm/releases",
+      "source": "Mistral AI",
+      "external": true
     },
     {
       "type": "news",
@@ -319,19 +289,6 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
-      "date": "2026-12-08",
-      "facts": {},
-      "text": "Qwen-MM-Plugins · Make any agent harness multimodal-native.",
-      "href": "https://github.com/QwenLM/Qwen-MM-Plugins/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
       "vendor": "meta",
       "vendorName": "Meta Llama",
       "name": "PurpleLlama · Set of tools to assess and improve LLM security.",
@@ -358,52 +315,13 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "date": "2026-12-07",
-      "facts": {},
-      "text": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-07",
-      "facts": {},
-      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-07",
-      "facts": {},
-      "text": "llm-d-router-public · Inference scheduler for llm-d",
-      "href": "https://github.com/mistralai/llm-d-router-public/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
       "vendor": "zhipu",
       "vendorName": "智谱 AI",
-      "name": "ZCode · Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-      "date": "2026-12-07",
+      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "date": "2026-12-08",
       "facts": {},
-      "text": "ZCode · Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-      "href": "https://github.com/zai-org/ZCode/releases",
+      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "href": "https://github.com/zai-org/zcode-plugins/releases",
       "source": "智谱 AI",
       "external": true
     }

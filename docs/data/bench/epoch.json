@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -451,6 +451,18 @@
       }
     },
     {
+      "model": "GPT-6.2 Sol",
+      "release": "2026-11-17",
+      "nRuns": 15,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 15,
+          "avg": 0.6544,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "GPT-6.1 Terra",
       "release": "2026-10-26",
       "nRuns": 15,
@@ -543,18 +555,6 @@
           "n": 15,
           "avg": 0.5456,
           "best": 0.9917
-        }
-      }
-    },
-    {
-      "model": "GPT-6.2 Sol",
-      "release": "2026-11-17",
-      "nRuns": 14,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.6928,
-          "best": 1
         }
       }
     },
