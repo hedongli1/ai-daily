@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -1086,6 +1086,18 @@
       "rel": "2026-06-12",
       "name": "Kimi K2.7 Code"
     },
+    "inkling-2-mini": {
+      "runs": 7,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 7,
+          "avg": 0.4262,
+          "best": 0.925
+        }
+      },
+      "rel": "2026-11-20",
+      "name": "Inkling 2 Mini"
+    },
     "gpt-4-1": {
       "runs": 11,
       "domains": {
@@ -1229,18 +1241,6 @@
       },
       "rel": "2026-07-15",
       "name": "Inkling"
-    },
-    "inkling-2-mini": {
-      "runs": 7,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 7,
-          "avg": 0.4262,
-          "best": 0.925
-        }
-      },
-      "rel": "2026-11-20",
-      "name": "Inkling 2 Mini"
     },
     "grok-4-20": {
       "runs": 6,

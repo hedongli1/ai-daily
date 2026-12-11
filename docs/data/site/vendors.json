@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "vendors": [
     {
       "id": "databricks",
@@ -12,7 +12,7 @@
     {
       "id": "alibaba",
       "name": "阿里云",
-      "n": 53,
+      "n": 54,
       "cheapest": 0.022,
       "latest": "2026-12-04",
       "country": "cn"
@@ -44,7 +44,7 @@
     {
       "id": "tencent-tokenhub",
       "name": "腾讯混元",
-      "n": 9,
+      "n": 10,
       "cheapest": 0.044,
       "latest": "2026-11-24",
       "country": "cn"
@@ -66,6 +66,14 @@
       "country": "intl"
     },
     {
+      "id": "cohere",
+      "name": "Cohere",
+      "n": 16,
+      "cheapest": 0,
+      "latest": "2026-09-09",
+      "country": "intl"
+    },
+    {
       "id": "zhipuai",
       "name": "智谱 AI",
       "n": 21,
@@ -80,14 +88,6 @@
       "cheapest": 0.02969,
       "latest": "2026-10-17",
       "country": "cn"
-    },
-    {
-      "id": "cohere",
-      "name": "Cohere",
-      "n": 16,
-      "cheapest": 0,
-      "latest": "2026-09-09",
-      "country": "intl"
     },
     {
       "id": "anthropic",
@@ -210,12 +210,12 @@
       "country": "intl"
     },
     {
-      "id": "xiaomi",
-      "name": "小米",
+      "id": "vispark",
+      "name": "Vispark",
       "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
-      "country": "cn"
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
+      "country": "intl"
     },
     {
       "id": "upstage",
@@ -226,19 +226,19 @@
       "country": "intl"
     },
     {
+      "id": "xiaomi",
+      "name": "小米",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
+      "country": "cn"
+    },
+    {
       "id": "poolside",
       "name": "Poolside",
       "n": 3,
       "cheapest": 0,
       "latest": "2026-07-21",
-      "country": "intl"
-    },
-    {
-      "id": "vispark",
-      "name": "Vispark",
-      "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
       "country": "intl"
     },
     {

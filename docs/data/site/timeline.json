@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timeline": [
     {
       "n": "muse-ember-1-1",
@@ -117,6 +117,15 @@
       "ctx": 1050000,
       "in": 10,
       "open": 0
+    },
+    {
+      "n": "ling-3-2-air",
+      "name": "Ling 3.2 Air",
+      "vn": "阿里云",
+      "rel": "2026-11-24",
+      "ctx": 1048576,
+      "in": 0.299153,
+      "open": 1
     },
     {
       "n": "glm-5-4",
@@ -603,6 +612,15 @@
       "ctx": 1048576,
       "in": 1,
       "open": 0
+    },
+    {
+      "n": "deepseek-v4-1-flash-economy",
+      "name": "DeepSeek V4.1 Flash Economy",
+      "vn": "腾讯混元",
+      "rel": "2026-09-10",
+      "ctx": 1000000,
+      "in": 0.119661,
+      "open": 1
     },
     {
       "n": "ling-3-0-flash-vl",
@@ -1145,6 +1163,15 @@
       "open": 0
     },
     {
+      "n": "glm-5-2",
+      "name": "GLM-5.2",
+      "vn": "智谱 AI",
+      "rel": "2026-06-16",
+      "ctx": 1000000,
+      "in": 1.4,
+      "open": 1
+    },
+    {
       "n": "fugu-ultra",
       "name": "Fugu Ultra",
       "vn": "Sakana AI",
@@ -1161,15 +1188,6 @@
       "ctx": 1000000,
       "in": null,
       "open": 0
-    },
-    {
-      "n": "glm-5-2",
-      "name": "GLM-5.2",
-      "vn": "智谱 AI",
-      "rel": "2026-06-13",
-      "ctx": 1000000,
-      "in": 1.4,
-      "open": 1
     },
     {
       "n": "kimi-k2-7-code-highspeed",
@@ -1559,13 +1577,22 @@
       "open": 1
     },
     {
+      "n": "glm-5v-turbo",
+      "name": "GLM-5V-Turbo",
+      "vn": "智谱 AI",
+      "rel": "2026-04-02",
+      "ctx": 202752,
+      "in": 1.2,
+      "open": 0
+    },
+    {
       "n": "step-3-5-flash-2603",
       "name": "Step 3.5 Flash 2603",
       "vn": "阶跃星辰",
       "rel": "2026-04-02",
       "ctx": 256000,
       "in": 0.1,
-      "open": 1
+      "open": 0
     },
     {
       "n": "gemma-4-31b-it",
@@ -1592,15 +1619,6 @@
       "rel": "2026-04-02",
       "ctx": 1000000,
       "in": 0.276,
-      "open": 0
-    },
-    {
-      "n": "glm-5v-turbo",
-      "name": "GLM-5V-Turbo",
-      "vn": "智谱 AI",
-      "rel": "2026-04-01",
-      "ctx": 202752,
-      "in": 1.2,
       "open": 0
     },
     {
@@ -1712,15 +1730,6 @@
       "open": 0
     },
     {
-      "n": "glm-5-turbo",
-      "name": "GLM-5-Turbo",
-      "vn": "智谱 AI",
-      "rel": "2026-03-16",
-      "ctx": 202752,
-      "in": 1.2,
-      "open": 0
-    },
-    {
       "n": "mistral-small",
       "name": "Mistral Small (latest)",
       "vn": "Mistral",
@@ -1737,6 +1746,15 @@
       "ctx": 262144,
       "in": 0.15,
       "open": 1
+    },
+    {
+      "n": "glm-5-turbo",
+      "name": "GLM-5-Turbo",
+      "vn": "智谱 AI",
+      "rel": "2026-03-15",
+      "ctx": 202752,
+      "in": 1.2,
+      "open": 0
     },
     {
       "n": "nemotron-3-super-120b-a12b",
@@ -2076,7 +2094,7 @@
       "name": "Grok Imagine Video",
       "vn": "xAI",
       "rel": "2026-01-28",
-      "ctx": 1024,
+      "ctx": 0,
       "in": null,
       "open": 0
     },
