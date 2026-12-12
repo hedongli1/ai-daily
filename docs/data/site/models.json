@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "count": 350,
+  "count": 351,
   "models": [
     {
       "n": "minimax-m2-5",
@@ -6313,7 +6313,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 13,
+      "ch": 14,
       "cap": [
         "多模态",
         "视觉",
@@ -6409,7 +6409,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 12,
+      "ch": 11,
       "cap": [
         "多模态",
         "视觉",
@@ -6433,7 +6433,7 @@
       "open": 0,
       "rsn": 1,
       "tool": 1,
-      "ch": 4,
+      "ch": 3,
       "cap": [
         "多模态",
         "视觉",
@@ -7395,6 +7395,27 @@
         "工具调用"
       ],
       "rel_ts": 1784073600000
+    },
+    {
+      "n": "inkling-2-mini-base",
+      "name": "Inkling 2 Mini Base",
+      "v": "thinkingmachines",
+      "vn": "Thinking Machines",
+      "rel": "2026-12-11",
+      "relP": "day",
+      "ctx": 524288,
+      "out": 65536,
+      "in": 0.15,
+      "oc": 0.5,
+      "cr": 0.015,
+      "open": 1,
+      "rsn": 0,
+      "tool": 0,
+      "ch": 1,
+      "cap": [
+        "开源"
+      ],
+      "rel_ts": 1796947200000
     },
     {
       "n": "solar-mini-4-5",

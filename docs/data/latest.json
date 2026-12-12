@@ -4,12 +4,12 @@
   "mode": "diff",
   "baselineDate": "2026-12-11",
   "counts": {
-    "new": 1,
+    "new": 2,
     "retired": 0,
     "price": 0,
     "context": 1,
     "news": 24,
-    "facts": 2,
+    "facts": 3,
     "newsAttached": 0
   },
   "degraded": [
@@ -50,7 +50,7 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "id": "QwenLM",
@@ -106,6 +106,19 @@
       "external": true
     },
     {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "date": "2026-12-12",
+      "facts": {},
+      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "href": "https://github.com/QwenLM/open-computer-use/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
       "type": "new",
       "key": "openai/GPT-6.3 Astra",
       "vendor": "openai",
@@ -121,7 +134,7 @@
       },
       "text": "GPT-6.3 Astra · 闭源 · 1.1M 上下文 · 输入 $8/M · 支持推理",
       "href": "/models/gpt-6-3-astra/",
-      "shared": 13,
+      "shared": 14,
       "evidence": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -154,6 +167,24 @@
           "source": "OpenAI"
         }
       ]
+    },
+    {
+      "type": "new",
+      "key": "thinkingmachines/Inkling 2 Mini Base",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Inkling 2 Mini Base",
+      "date": "2026-12-11",
+      "facts": {
+        "ctx": 524288,
+        "in": 0.15,
+        "outCost": 0.5,
+        "open": true,
+        "reasoning": false
+      },
+      "text": "Inkling 2 Mini Base · 开源 · 524K 上下文 · 输入 $0.15/M",
+      "href": "/models/inkling-2-mini-base/",
+      "shared": 1
     },
     {
       "type": "news",
@@ -217,19 +248,6 @@
       "facts": {},
       "text": "Qwen-SVG · 仓库更新",
       "href": "https://github.com/QwenLM/Qwen-SVG/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
-      "date": "2026-12-11",
-      "facts": {},
-      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
-      "href": "https://github.com/QwenLM/FlashQLA/releases",
       "source": "Qwen",
       "external": true
     },
