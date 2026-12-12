@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 241,
+  "count": 244,
   "models": [
     {
       "model": "GPT-5.2",
@@ -619,18 +619,6 @@
       }
     },
     {
-      "model": "Claude Haiku 4.5",
-      "release": "2025-10-15",
-      "nRuns": 14,
-      "domains": {
-        "Language": {
-          "n": 14,
-          "avg": 0.3346,
-          "best": 0.9636
-        }
-      }
-    },
-    {
       "model": "DeepSeek-V4-Pro",
       "release": "2026-04-24",
       "nRuns": 14,
@@ -711,6 +699,18 @@
           "n": 13,
           "avg": 0.5387,
           "best": 0.9472
+        }
+      }
+    },
+    {
+      "model": "Claude Haiku 4.5",
+      "release": "2025-10-15",
+      "nRuns": 13,
+      "domains": {
+        "Language": {
+          "n": 13,
+          "avg": 0.3501,
+          "best": 0.9636
         }
       }
     },
@@ -883,6 +883,18 @@
       }
     },
     {
+      "model": "Tencent Hy4",
+      "release": "2026-11-04",
+      "nRuns": 9,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 9,
+          "avg": 0.5717,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "DeepSeek V4.1 Flash",
       "release": "2026-09-09",
       "nRuns": 9,
@@ -963,6 +975,42 @@
           "n": 9,
           "avg": 0.4482,
           "best": 0.9111
+        }
+      }
+    },
+    {
+      "model": "Gemma 4 31B IT",
+      "release": "2026-04-02",
+      "nRuns": 8,
+      "domains": {
+        "Language": {
+          "n": 8,
+          "avg": 0.4492,
+          "best": 0.8655
+        }
+      }
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "release": "2026-12-08",
+      "nRuns": 8,
+      "domains": {
+        "Language,Multimodal,Vision,Audio,Video": {
+          "n": 8,
+          "avg": 0.625,
+          "best": 0.9972
+        }
+      }
+    },
+    {
+      "model": "Qwen4-35B-A3B",
+      "release": "2026-12-04",
+      "nRuns": 8,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 8,
+          "avg": 0.4211,
+          "best": 0.9667
         }
       }
     },
@@ -2043,18 +2091,6 @@
           "n": 3,
           "avg": 0.6079,
           "best": 0.8712
-        }
-      }
-    },
-    {
-      "model": "Gemma 4 31B IT",
-      "release": "2026-04-02",
-      "nRuns": 3,
-      "domains": {
-        "Language": {
-          "n": 3,
-          "avg": 0.5316,
-          "best": 0.7576
         }
       }
     },

@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "date": "2026-12-12",
+  "mode": "diff",
+  "baselineDate": "2026-12-11",
+  "counts": {
+    "new": 1,
+    "retired": 0,
+    "price": 0,
+    "context": 1,
+    "news": 24,
+    "facts": 2,
+    "newsAttached": 0
+  },
+  "degraded": [
+    "Anthropic(failed)"
+  ],
+  "sources": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "deepmind",
+      "label": "Google DeepMind",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "status": "failed",
+      "count": 0
+    },
+    {
+      "id": "googleblog",
+      "label": "Google Blog · AI",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "deepseek-ai",
+      "label": "DeepSeek",
+      "status": "ok",
+      "count": 4
+    },
+    {
+      "id": "QwenLM",
+      "label": "Qwen",
+      "status": "ok",
+      "count": 6
+    },
+    {
+      "id": "meta-llama",
+      "label": "Meta Llama",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "mistralai",
+      "label": "Mistral AI",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "zai-org",
+      "label": "智谱 AI",
+      "status": "ok",
+      "count": 1
+    }
+  ],
+  "events": [
+    {
+      "type": "context",
+      "key": "nvidia/paligemma",
+      "vendor": "nvidia",
+      "vendorName": "英伟达",
+      "name": "paligemma",
+      "date": "2026-12-12",
+      "facts": {
+        "before": 128000,
+        "after": 8192
+      },
+      "text": "上下文 128K → 8K",
+      "href": "/models/paligemma/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-12",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "openai/GPT-6.3 Astra",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-6.3 Astra",
+      "date": "2026-12-11",
+      "facts": {
+        "ctx": 1050000,
+        "in": 8,
+        "outCost": 40,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "GPT-6.3 Astra · 闭源 · 1.1M 上下文 · 输入 $8/M · 支持推理",
+      "href": "/models/gpt-6-3-astra/",
+      "shared": 13,
+      "evidence": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "Introducing GPT‑6.3 Astra",
+      "href": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "href": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Easing power grid congestion",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "Easing power grid congestion",
+      "href": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-SVG · 仓库更新",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "Qwen-SVG · 仓库更新",
+      "href": "https://github.com/QwenLM/Qwen-SVG/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "href": "https://github.com/QwenLM/FlashQLA/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "cli · 仓库更新",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "cli · 仓库更新",
+      "href": "https://github.com/mistralai/cli/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Investing in San Francisco",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Investing in San Francisco",
+      "href": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Honoring human rights defenders",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Honoring human rights defenders",
+      "href": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Additional privacy information for Australian users",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Additional privacy information for Australian users",
+      "href": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Reconstructing molecular structures with AI",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Reconstructing molecular structures with AI",
+      "href": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Accurate, robust transcription for real-world audio",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Accurate, robust transcription for real-world audio",
+      "href": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "href": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "New updates to SynthID Detector",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "New updates to SynthID Detector",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Playground is expanding to more countries and languages around the world.",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Playground is expanding to more countries and languages around the world.",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Search Live adds new visual responses for your voice conversations.",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Search Live adds new visual responses for your voice conversations.",
+      "href": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "Our work with the Farm Bureau to support U.S. farmers",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Our work with the Farm Bureau to support U.S. farmers",
+      "href": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "href": "https://github.com/deepseek-ai/DeepInfer/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen4 · Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Qwen4 · Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.",
+      "href": "https://github.com/QwenLM/Qwen4/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-Live-Delivery-Plugin · 仓库更新",
+      "date": "2026-12-10",
+      "facts": {},
+      "text": "Qwen-Live-Delivery-Plugin · 仓库更新",
+      "href": "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin/releases",
+      "source": "Qwen",
+      "external": true
+    }
+  ]
+}

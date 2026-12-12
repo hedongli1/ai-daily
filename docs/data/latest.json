@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "mode": "diff",
-  "baselineDate": "2026-12-10",
+  "baselineDate": "2026-12-11",
   "counts": {
-    "new": 2,
+    "new": 1,
     "retired": 0,
-    "price": 1,
+    "price": 0,
     "context": 1,
     "news": 24,
-    "facts": 4,
+    "facts": 2,
     "newsAttached": 0
   },
   "degraded": [
@@ -50,13 +50,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "id": "meta-llama",
@@ -79,38 +79,133 @@
   ],
   "events": [
     {
-      "type": "price",
-      "key": "nvidia/Inkling 2 Mini",
+      "type": "context",
+      "key": "nvidia/paligemma",
       "vendor": "nvidia",
       "vendorName": "英伟达",
-      "name": "Inkling 2 Mini",
-      "date": "2026-12-11",
+      "name": "paligemma",
+      "date": "2026-12-12",
       "facts": {
-        "before": {
-          "in": 0.15,
-          "outCost": 0.5
-        },
-        "after": {
-          "in": 0,
-          "outCost": 0
-        }
+        "before": 128000,
+        "after": 8192
       },
-      "text": "输入 $0.15 → 免费 · 输出 $0.5 → 免费",
-      "href": "/models/inkling-2-mini/"
+      "text": "上下文 128K → 8K",
+      "href": "/models/paligemma/"
     },
     {
-      "type": "context",
-      "key": "xai/Grok Imagine Video",
-      "vendor": "xai",
-      "vendorName": "xAI",
-      "name": "Grok Imagine Video",
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-12",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "openai/GPT-6.3 Astra",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-6.3 Astra",
       "date": "2026-12-11",
       "facts": {
-        "before": 1024,
-        "after": 0
+        "ctx": 1050000,
+        "in": 8,
+        "outCost": 40,
+        "open": false,
+        "reasoning": true
       },
-      "text": "上下文 1K → 0",
-      "href": "/models/grok-imagine-video/"
+      "text": "GPT-6.3 Astra · 闭源 · 1.1M 上下文 · 输入 $8/M · 支持推理",
+      "href": "/models/gpt-6-3-astra/",
+      "shared": 13,
+      "evidence": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Investing in San Francisco",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Honoring human rights defenders",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Additional privacy information for Australian users",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Reconstructing molecular structures with AI",
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "Introducing GPT‑6.3 Astra",
+      "href": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "href": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Easing power grid congestion",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "Easing power grid congestion",
+      "href": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "source": "DeepSeek",
+      "external": true
     },
     {
       "type": "news",
@@ -130,24 +225,11 @@
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
-      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
       "date": "2026-12-11",
       "facts": {},
-      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "date": "2026-12-11",
-      "facts": {},
-      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "href": "https://github.com/QwenLM/open-computer-use/releases",
+      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "href": "https://github.com/QwenLM/FlashQLA/releases",
       "source": "Qwen",
       "external": true
     },
@@ -161,6 +243,32 @@
       "facts": {},
       "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
       "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "cli · 仓库更新",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "cli · 仓库更新",
+      "href": "https://github.com/mistralai/cli/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-11",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
       "source": "Mistral AI",
       "external": true
     },
@@ -336,129 +444,15 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-Live-Delivery-Plugin · 仓库更新",
       "date": "2026-12-10",
       "facts": {},
-      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
+      "text": "Qwen-Live-Delivery-Plugin · 仓库更新",
+      "href": "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin/releases",
+      "source": "Qwen",
       "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "date": "2026-12-09",
-      "facts": {},
-      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "href": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "date": "2026-12-09",
-      "facts": {},
-      "text": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "href": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "How much water and electricity does AI use?",
-      "date": "2026-12-09",
-      "facts": {},
-      "text": "How much water and electricity does AI use?",
-      "href": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Try your Google AI Ultra plan in eligible coding agents",
-      "date": "2026-12-09",
-      "facts": {},
-      "text": "Try your Google AI Ultra plan in eligible coding agents",
-      "href": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "We’re co-designing an AI research assistant for policymakers.",
-      "date": "2026-12-09",
-      "facts": {},
-      "text": "We’re co-designing an AI research assistant for policymakers.",
-      "href": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "date": "2026-12-09",
-      "facts": {},
-      "text": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "href": "https://github.com/mistralai/vllm/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "new",
-      "key": "alibaba-cn/Ling 3.2 Air",
-      "vendor": "alibaba",
-      "vendorName": "阿里云",
-      "name": "Ling 3.2 Air",
-      "date": "2026-11-24",
-      "facts": {
-        "ctx": 1048576,
-        "in": 0.299153,
-        "outCost": 0.897458,
-        "open": true,
-        "reasoning": true
-      },
-      "text": "Ling 3.2 Air · 开源 · 1M 上下文 · 输入 $0.3/M · 支持推理",
-      "href": "/models/ling-3-2-air/",
-      "shared": 4
-    },
-    {
-      "type": "new",
-      "key": "tencent-tokenhub/DeepSeek V4.1 Flash Economy",
-      "vendor": "tencent-tokenhub",
-      "vendorName": "腾讯混元",
-      "name": "DeepSeek V4.1 Flash Economy",
-      "date": "2026-09-10",
-      "facts": {
-        "ctx": 1000000,
-        "in": 0.119661,
-        "outCost": 0.478644,
-        "open": true,
-        "reasoning": true
-      },
-      "text": "DeepSeek V4.1 Flash Economy · 开源 · 1M 上下文 · 输入 $0.12/M · 支持推理",
-      "href": "/models/deepseek-v4-1-flash-economy/",
-      "shared": 1
     }
   ]
 }

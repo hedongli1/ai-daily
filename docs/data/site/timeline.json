@@ -1,6 +1,15 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timeline": [
+    {
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vn": "OpenAI",
+      "rel": "2026-12-11",
+      "ctx": 1050000,
+      "in": 8,
+      "open": 0
+    },
     {
       "n": "muse-ember-1-1",
       "name": "Muse Ember 1.1",
@@ -3021,7 +3030,7 @@
       "name": "paligemma",
       "vn": "英伟达",
       "rel": "2024-05-14",
-      "ctx": 128000,
+      "ctx": 8192,
       "in": 0,
       "open": 1
     },

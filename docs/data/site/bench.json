@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 108,
+  "count": 110,
   "bench": {
     "minimax-m3": {
       "runs": 8,
@@ -282,6 +282,18 @@
       "rel": "2026-09-01",
       "name": "Qwen3.8 Max (0902)"
     },
+    "qwen4-35b-a3b": {
+      "runs": 8,
+      "domains": {
+        "Language,Multimodal,Vision,Video": {
+          "n": 8,
+          "avg": 0.4211,
+          "best": 0.9667
+        }
+      },
+      "rel": "2026-12-04",
+      "name": "Qwen4-35B-A3B"
+    },
     "qwen4-max": {
       "runs": 14,
       "domains": {
@@ -355,11 +367,11 @@
       "name": "Claude Fable 5.2"
     },
     "claude-haiku-4-5": {
-      "runs": 14,
+      "runs": 13,
       "domains": {
         "Language": {
-          "n": 14,
-          "avg": 0.3346,
+          "n": 13,
+          "avg": 0.3501,
           "best": 0.9636
         }
       },
@@ -979,12 +991,12 @@
       "name": "Gemini 3.6 Flash"
     },
     "gemma-4-31b-it": {
-      "runs": 3,
+      "runs": 8,
       "domains": {
         "Language": {
-          "n": 3,
-          "avg": 0.5316,
-          "best": 0.7576
+          "n": 8,
+          "avg": 0.4492,
+          "best": 0.8655
         }
       },
       "rel": "2026-04-02",
@@ -1001,6 +1013,18 @@
       },
       "rel": "2026-11-09",
       "name": "Muse Ember"
+    },
+    "muse-ember-1-1": {
+      "runs": 8,
+      "domains": {
+        "Language,Multimodal,Vision,Audio,Video": {
+          "n": 8,
+          "avg": 0.625,
+          "best": 0.9972
+        }
+      },
+      "rel": "2026-12-08",
+      "name": "Muse Ember 1.1"
     },
     "muse-spark-1-1": {
       "runs": 2,
