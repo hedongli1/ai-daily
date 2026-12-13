@@ -8,7 +8,7 @@
     "retired": 7,
     "price": 0,
     "context": 0,
-    "news": 13,
+    "news": 12,
     "facts": 12,
     "newsAttached": 0
   },
@@ -56,7 +56,7 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 6
+      "count": 5
     },
     {
       "id": "meta-llama",
@@ -74,7 +74,7 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   ],
   "events": [
@@ -217,19 +217,6 @@
       "facts": {},
       "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
       "href": "https://github.com/QwenLM/open-computer-use/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
-      "date": "2026-12-12",
-      "facts": {},
-      "text": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
-      "href": "https://github.com/QwenLM/qwen-code-docs/releases",
       "source": "Qwen",
       "external": true
     },
