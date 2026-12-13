@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "vendors": [
     {
       "id": "databricks",
       "name": "Databricks",
-      "n": 7,
+      "n": 9,
       "cheapest": 0.07,
-      "latest": "2025-09-29",
+      "latest": "2026-10-23",
       "country": "intl"
     },
     {
@@ -28,7 +28,7 @@
     {
       "id": "openai",
       "name": "OpenAI",
-      "n": 42,
+      "n": 39,
       "cheapest": 0.02,
       "latest": "2026-12-11",
       "country": "intl"
@@ -44,7 +44,7 @@
     {
       "id": "tencent-tokenhub",
       "name": "腾讯混元",
-      "n": 10,
+      "n": 9,
       "cheapest": 0.044,
       "latest": "2026-11-24",
       "country": "cn"
@@ -106,19 +106,19 @@
       "country": "intl"
     },
     {
-      "id": "arcee",
-      "name": "Arcee AI",
-      "n": 2,
-      "cheapest": 0.14,
-      "latest": "2026-07-31",
-      "country": "intl"
-    },
-    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
+      "country": "intl"
+    },
+    {
+      "id": "arcee",
+      "name": "Arcee AI",
+      "n": 2,
+      "cheapest": 0.14,
+      "latest": "2026-07-31",
       "country": "intl"
     },
     {
@@ -178,11 +178,11 @@
       "country": "cn"
     },
     {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
+      "id": "sakana",
+      "name": "Sakana AI",
+      "n": 3,
+      "cheapest": 0.95,
+      "latest": "2026-08-03",
       "country": "intl"
     },
     {
@@ -202,19 +202,11 @@
       "country": "cn"
     },
     {
-      "id": "sakana",
-      "name": "Sakana AI",
-      "n": 3,
-      "cheapest": 0.95,
-      "latest": "2026-08-03",
-      "country": "intl"
-    },
-    {
-      "id": "poolside",
-      "name": "Poolside",
-      "n": 3,
-      "cheapest": 0,
-      "latest": "2026-07-21",
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
       "country": "intl"
     },
     {
@@ -231,6 +223,14 @@
       "n": 3,
       "cheapest": 1.05,
       "latest": "2024-05-15",
+      "country": "intl"
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "n": 3,
+      "cheapest": 0,
+      "latest": "2026-07-21",
       "country": "intl"
     },
     {

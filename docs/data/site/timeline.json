@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timeline": [
     {
       "n": "inkling-2-mini-base",
@@ -11,12 +11,39 @@
       "open": 1
     },
     {
+      "n": "gpt-6-3-astra-healthcare",
+      "name": "GPT-6.3 Astra Healthcare",
+      "vn": "OpenAI",
+      "rel": "2026-12-11",
+      "ctx": 1050000,
+      "in": 8,
+      "open": 0
+    },
+    {
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
       "rel": "2026-12-11",
       "ctx": 1050000,
       "in": 8,
+      "open": 0
+    },
+    {
+      "n": "gpt-6-1-terra-healthcare",
+      "name": "GPT-6.1 Terra Healthcare",
+      "vn": "OpenAI",
+      "rel": "2026-12-11",
+      "ctx": 1050000,
+      "in": 1,
+      "open": 0
+    },
+    {
+      "n": "gpt-6-luna-healthcare",
+      "name": "GPT-6 Luna Healthcare",
+      "vn": "OpenAI",
+      "rel": "2026-12-11",
+      "ctx": 1050000,
+      "in": 0.1,
       "open": 0
     },
     {
@@ -260,7 +287,7 @@
       "rel": "2026-11-05",
       "ctx": 1000000,
       "in": null,
-      "open": 0
+      "open": 1
     },
     {
       "n": "hy4",
@@ -305,6 +332,15 @@
       "rel": "2026-10-23",
       "ctx": 65536,
       "in": 0,
+      "open": 1
+    },
+    {
+      "n": "kimi-k3-1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "vn": "Databricks",
+      "rel": "2026-10-23",
+      "ctx": 1048576,
+      "in": 4,
       "open": 1
     },
     {
@@ -377,6 +413,15 @@
       "rel": "2026-10-17",
       "ctx": 1048576,
       "in": 0.15,
+      "open": 1
+    },
+    {
+      "n": "deepseek-v4-1-flash-1017-fast",
+      "name": "DeepSeek V4.1 Flash 1017 Fast",
+      "vn": "Databricks",
+      "rel": "2026-10-17",
+      "ctx": 1000000,
+      "in": 0.6,
       "open": 1
     },
     {
@@ -729,15 +774,6 @@
       "ctx": 1000000,
       "in": 10,
       "open": 0
-    },
-    {
-      "n": "hy4-preview",
-      "name": "Hy4 preview",
-      "vn": "腾讯混元",
-      "rel": "2026-08-28",
-      "ctx": 1048576,
-      "in": 0.898298,
-      "open": 1
     },
     {
       "n": "qwen3-8-flash",
@@ -1408,6 +1444,15 @@
     {
       "n": "mistral-medium-3-5",
       "name": "Mistral Medium 3.5",
+      "vn": "Mistral",
+      "rel": "2026-04-28",
+      "ctx": 262144,
+      "in": 1.5,
+      "open": 1
+    },
+    {
+      "n": "magistral-medium",
+      "name": "Magistral Medium (latest)",
       "vn": "Mistral",
       "rel": "2026-04-28",
       "ctx": 262144,
@@ -2351,15 +2396,6 @@
       "open": 0
     },
     {
-      "n": "gpt-5-pro",
-      "name": "GPT-5 Pro",
-      "vn": "OpenAI",
-      "rel": "2025-10-06",
-      "ctx": 400000,
-      "in": 15,
-      "open": 0
-    },
-    {
       "n": "nano-banana",
       "name": "Nano Banana",
       "vn": "谷歌",
@@ -2474,33 +2510,6 @@
       "rel": "2025-08-07",
       "ctx": 0,
       "in": 0,
-      "open": 0
-    },
-    {
-      "n": "gpt-5-nano",
-      "name": "GPT-5 Nano",
-      "vn": "OpenAI",
-      "rel": "2025-08-07",
-      "ctx": 400000,
-      "in": 0.05,
-      "open": 0
-    },
-    {
-      "n": "gpt-5-mini",
-      "name": "GPT-5 Mini",
-      "vn": "OpenAI",
-      "rel": "2025-08-07",
-      "ctx": 400000,
-      "in": 0.25,
-      "open": 0
-    },
-    {
-      "n": "gpt-5",
-      "name": "GPT-5",
-      "vn": "OpenAI",
-      "rel": "2025-08-07",
-      "ctx": 400000,
-      "in": 1.25,
       "open": 0
     },
     {
@@ -2666,15 +2675,6 @@
       "open": 0
     },
     {
-      "n": "o3-pro",
-      "name": "o3-pro",
-      "vn": "OpenAI",
-      "rel": "2025-06-10",
-      "ctx": 200000,
-      "in": 20,
-      "open": 0
-    },
-    {
       "n": "flux-1-kontext-dev",
       "name": "FLUX.1-Kontext-dev",
       "vn": "英伟达",
@@ -2727,15 +2727,6 @@
       "ctx": 32768,
       "in": 0.195,
       "open": 1
-    },
-    {
-      "n": "o3",
-      "name": "o3",
-      "vn": "OpenAI",
-      "rel": "2025-04-16",
-      "ctx": 200000,
-      "in": 2,
-      "open": 0
     },
     {
       "n": "glm-4-32b-0414-128k",
@@ -2807,15 +2798,6 @@
       "rel": "2025-03-18",
       "ctx": 128000,
       "in": 0,
-      "open": 1
-    },
-    {
-      "n": "magistral-medium",
-      "name": "Magistral Medium (latest)",
-      "vn": "Mistral",
-      "rel": "2025-03-17",
-      "ctx": 262144,
-      "in": 1.5,
       "open": 1
     },
     {

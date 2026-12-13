@@ -1,21 +1,84 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "mode": "diff",
-  "baselineDate": "2026-12-11",
+  "baselineDate": "2026-12-12",
   "events": [
     {
-      "type": "context",
-      "key": "nvidia/paligemma",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "paligemma",
-      "date": "2026-12-12",
-      "facts": {
-        "before": 128000,
-        "after": 8192
-      },
-      "text": "上下文 128K → 8K",
-      "href": "/models/paligemma/"
+      "type": "retired",
+      "key": "openai/GPT-5",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-5",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 OpenAI 下架",
+      "href": "/vendors/openai/"
+    },
+    {
+      "type": "retired",
+      "key": "openai/GPT-5 Mini",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-5 Mini",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 OpenAI 下架",
+      "href": "/vendors/openai/"
+    },
+    {
+      "type": "retired",
+      "key": "openai/GPT-5 Pro",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-5 Pro",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 OpenAI 下架",
+      "href": "/vendors/openai/"
+    },
+    {
+      "type": "retired",
+      "key": "openai/o3",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "o3",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 OpenAI 下架",
+      "href": "/vendors/openai/"
+    },
+    {
+      "type": "retired",
+      "key": "openai/GPT-5 Nano",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-5 Nano",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 OpenAI 下架",
+      "href": "/vendors/openai/"
+    },
+    {
+      "type": "retired",
+      "key": "tencent-token-plan/Hy4 preview",
+      "vendor": "tencent-tokenhub",
+      "vendorName": "腾讯混元",
+      "name": "Hy4 preview",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 腾讯混元 下架",
+      "href": "/vendors/tencent-tokenhub/"
+    },
+    {
+      "type": "retired",
+      "key": "openai/o3-pro",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "o3-pro",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "已从 OpenAI 下架",
+      "href": "/vendors/openai/"
     },
     {
       "type": "news",
@@ -23,11 +86,50 @@
       "vendor": "alibaba",
       "vendorName": "Qwen",
       "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "facts": {},
       "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
       "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-13",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "date": "2026-12-12",
+      "facts": {},
+      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "date": "2026-12-12",
+      "facts": {},
+      "text": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "href": "https://github.com/deepseek-ai/DeepInfer/releases",
+      "source": "DeepSeek",
       "external": true
     },
     {
@@ -44,22 +146,35 @@
       "external": true
     },
     {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
+      "date": "2026-12-12",
+      "facts": {},
+      "text": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
+      "href": "https://github.com/QwenLM/qwen-code-docs/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
       "type": "new",
-      "key": "openai/GPT-6.3 Astra",
+      "key": "openai/GPT-6 Luna Healthcare",
       "vendor": "openai",
       "vendorName": "OpenAI",
-      "name": "GPT-6.3 Astra",
+      "name": "GPT-6 Luna Healthcare",
       "date": "2026-12-11",
       "facts": {
         "ctx": 1050000,
-        "in": 8,
-        "outCost": 40,
+        "in": 0.1,
+        "outCost": 0.5,
         "open": false,
         "reasoning": true
       },
-      "text": "GPT-6.3 Astra · 闭源 · 1.1M 上下文 · 输入 $8/M · 支持推理",
-      "href": "/models/gpt-6-3-astra/",
-      "shared": 14,
+      "text": "GPT-6 Luna Healthcare · 闭源 · 1.1M 上下文 · 输入 $0.1/M · 支持推理",
+      "href": "/models/gpt-6-luna-healthcare/",
+      "shared": 2,
       "evidence": [
         {
           "title": "Introducing GPT‑6.3 Astra",
@@ -70,46 +185,44 @@
           "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
           "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
           "source": "OpenAI"
-        },
-        {
-          "title": "Investing in San Francisco",
-          "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "source": "OpenAI"
-        },
-        {
-          "title": "Honoring human rights defenders",
-          "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "source": "OpenAI"
-        },
-        {
-          "title": "Additional privacy information for Australian users",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "source": "OpenAI"
-        },
-        {
-          "title": "Reconstructing molecular structures with AI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "source": "OpenAI"
         }
       ]
     },
     {
       "type": "new",
-      "key": "thinkingmachines/Inkling 2 Mini Base",
-      "vendor": "thinkingmachines",
-      "vendorName": "Thinking Machines",
-      "name": "Inkling 2 Mini Base",
+      "key": "openai/GPT-6.1 Terra Healthcare",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-6.1 Terra Healthcare",
       "date": "2026-12-11",
       "facts": {
-        "ctx": 524288,
-        "in": 0.15,
-        "outCost": 0.5,
-        "open": true,
-        "reasoning": false
+        "ctx": 1050000,
+        "in": 1,
+        "outCost": 5,
+        "open": false,
+        "reasoning": true
       },
-      "text": "Inkling 2 Mini Base · 开源 · 524K 上下文 · 输入 $0.15/M",
-      "href": "/models/inkling-2-mini-base/",
-      "shared": 1
+      "text": "GPT-6.1 Terra Healthcare · 闭源 · 1.1M 上下文 · 输入 $1/M · 支持推理",
+      "href": "/models/gpt-6-1-terra-healthcare/",
+      "shared": 2
+    },
+    {
+      "type": "new",
+      "key": "openai/GPT-6.3 Astra Healthcare",
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "GPT-6.3 Astra Healthcare",
+      "date": "2026-12-11",
+      "facts": {
+        "ctx": 1050000,
+        "in": 8,
+        "outCost": 40,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "GPT-6.3 Astra Healthcare · 闭源 · 1.1M 上下文 · 输入 $8/M · 支持推理",
+      "href": "/models/gpt-6-3-astra-healthcare/",
+      "shared": 2
     },
     {
       "type": "news",
@@ -148,19 +261,6 @@
       "text": "Easing power grid congestion",
       "href": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "source": "Google DeepMind",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "date": "2026-12-11",
-      "facts": {},
-      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
-      "source": "DeepSeek",
       "external": true
     },
     {
@@ -207,19 +307,6 @@
       "key": null,
       "vendor": "mistral",
       "vendorName": "Mistral AI",
-      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-11",
-      "facts": {},
-      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
       "name": "llm-d-router-public · Inference scheduler for llm-d",
       "date": "2026-12-11",
       "facts": {},
@@ -229,173 +316,40 @@
       "external": true
     },
     {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Investing in San Francisco",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Investing in San Francisco",
-      "href": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "external": true
+      "type": "new",
+      "key": "databricks/Kimi K3.1 Pro Fast",
+      "vendor": "databricks",
+      "vendorName": "Databricks",
+      "name": "Kimi K3.1 Pro Fast",
+      "date": "2026-10-23",
+      "facts": {
+        "ctx": 1048576,
+        "in": 4,
+        "outCost": 20,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "Kimi K3.1 Pro Fast · 开源 · 1M 上下文 · 输入 $4/M · 支持推理",
+      "href": "/models/kimi-k3-1-pro-fast/",
+      "shared": 1
     },
     {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Honoring human rights defenders",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Honoring human rights defenders",
-      "href": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Additional privacy information for Australian users",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Additional privacy information for Australian users",
-      "href": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Reconstructing molecular structures with AI",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Reconstructing molecular structures with AI",
-      "href": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google DeepMind",
-      "name": "Accurate, robust transcription for real-world audio",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Accurate, robust transcription for real-world audio",
-      "href": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "source": "Google DeepMind",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google DeepMind",
-      "name": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "href": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "Google DeepMind",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "New updates to SynthID Detector",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "New updates to SynthID Detector",
-      "href": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Playground is expanding to more countries and languages around the world.",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Playground is expanding to more countries and languages around the world.",
-      "href": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Search Live adds new visual responses for your voice conversations.",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Search Live adds new visual responses for your voice conversations.",
-      "href": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Our work with the Farm Bureau to support U.S. farmers",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Our work with the Farm Bureau to support U.S. farmers",
-      "href": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "href": "https://github.com/deepseek-ai/DeepInfer/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "Qwen4 · Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Qwen4 · Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.",
-      "href": "https://github.com/QwenLM/Qwen4/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "Qwen-Live-Delivery-Plugin · 仓库更新",
-      "date": "2026-12-10",
-      "facts": {},
-      "text": "Qwen-Live-Delivery-Plugin · 仓库更新",
-      "href": "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin/releases",
-      "source": "Qwen",
-      "external": true
+      "type": "new",
+      "key": "databricks/DeepSeek V4.1 Flash 1017 Fast",
+      "vendor": "databricks",
+      "vendorName": "Databricks",
+      "name": "DeepSeek V4.1 Flash 1017 Fast",
+      "date": "2026-10-17",
+      "facts": {
+        "ctx": 1000000,
+        "in": 0.6,
+        "outCost": 2.4,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "DeepSeek V4.1 Flash 1017 Fast · 开源 · 1M 上下文 · 输入 $0.6/M · 支持推理",
+      "href": "/models/deepseek-v4-1-flash-1017-fast/",
+      "shared": 8
     }
   ]
 }

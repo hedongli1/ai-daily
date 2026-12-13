@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 110,
+  "count": 105,
   "bench": {
     "minimax-m3": {
       "runs": 8,
@@ -630,18 +630,6 @@
       "rel": "2026-10-13",
       "name": "Gemini 4 Argon"
     },
-    "gpt-5": {
-      "runs": 33,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 33,
-          "avg": 0.4218,
-          "best": 0.9813
-        }
-      },
-      "rel": "2025-08-07",
-      "name": "GPT-5"
-    },
     "gpt-5-1": {
       "runs": 22,
       "domains": {
@@ -773,30 +761,6 @@
       },
       "rel": "2026-07-09",
       "name": "GPT-5.6 Terra"
-    },
-    "gpt-5-mini": {
-      "runs": 28,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 28,
-          "avg": 0.3535,
-          "best": 0.9785
-        }
-      },
-      "rel": "2025-08-07",
-      "name": "GPT-5 mini"
-    },
-    "gpt-5-nano": {
-      "runs": 30,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 30,
-          "avg": 0.2767,
-          "best": 0.9524
-        }
-      },
-      "rel": "2025-08-07",
-      "name": "GPT-5 nano"
     },
     "gpt-6-1-sol": {
       "runs": 15,
@@ -1170,18 +1134,6 @@
       "rel": "2024-07-18",
       "name": "GPT-4o mini"
     },
-    "gpt-5-pro": {
-      "runs": 5,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 5,
-          "avg": 0.3958,
-          "best": 0.6
-        }
-      },
-      "rel": "2025-10-07",
-      "name": "GPT-5 Pro"
-    },
     "gpt-5-2-pro": {
       "runs": 4,
       "domains": {
@@ -1205,18 +1157,6 @@
       },
       "rel": "2026-03-05",
       "name": "GPT-5.4 Pro"
-    },
-    "o3": {
-      "runs": 25,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 25,
-          "avg": 0.3964,
-          "best": 0.9777
-        }
-      },
-      "rel": "2025-04-16",
-      "name": "o3"
     },
     "qwen3-8b": {
       "runs": 4,

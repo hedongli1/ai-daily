@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "board": {
     "latest": [
       {
-        "n": "gpt-6-3-astra",
-        "name": "GPT-6.3 Astra",
+        "n": "gpt-6-luna-healthcare",
+        "name": "GPT-6 Luna Healthcare",
         "vn": "OpenAI",
         "val": "2026-12-11",
         "metric": "发布日期"
@@ -68,7 +68,7 @@
   "domainLeaders": [
     {
       "tag": "Language",
-      "models": 108,
+      "models": 103,
       "n": "gpt-5-3-codex",
       "name": "GPT-5.3 Codex",
       "vn": "OpenAI",
@@ -78,7 +78,7 @@
     },
     {
       "tag": "Multimodal",
-      "models": 68,
+      "models": 63,
       "n": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "vn": "OpenAI",
@@ -88,7 +88,7 @@
     },
     {
       "tag": "Vision",
-      "models": 66,
+      "models": 61,
       "n": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "vn": "OpenAI",
