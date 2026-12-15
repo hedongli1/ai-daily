@@ -37,6 +37,45 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "AI use is accelerating. So is the gap between companies.",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "AI use is accelerating. So is the gap between companies.",
+      "href": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "How scientists really use AI, according to new data",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "How scientists really use AI, according to new data",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "3 things we learned from 60 million AI interactions",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "3 things we learned from 60 million AI interactions",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
       "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
@@ -76,16 +115,11 @@
       },
       "text": "DeepSeek V4.1 Flash 1214 · 开源 · 1M 上下文 · 输入 $0.15/M · 支持推理",
       "href": "/models/deepseek-v4-1-flash-1214/",
-      "shared": 20,
+      "shared": 22,
       "evidence": [
         {
           "title": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
           "url": "https://github.com/deepseek-ai/deepseek-harness/releases",
-          "source": "DeepSeek"
-        },
-        {
-          "title": "DeepEP · DeepEP: an efficient expert-parallel communication library",
-          "url": "https://github.com/deepseek-ai/DeepEP/releases",
           "source": "DeepSeek"
         }
       ]
@@ -215,26 +249,13 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "DeepEP · DeepEP: an efficient expert-parallel communication library",
-      "date": "2026-12-14",
-      "facts": {},
-      "text": "DeepEP · DeepEP: an efficient expert-parallel communication library",
-      "href": "https://github.com/deepseek-ai/DeepEP/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
-      "name": "Qwen-Image-2.1 · Qwen's most powerful open-source image generation model",
+      "name": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
       "date": "2026-12-14",
       "facts": {},
-      "text": "Qwen-Image-2.1 · Qwen's most powerful open-source image generation model",
-      "href": "https://github.com/QwenLM/Qwen-Image-2.1/releases",
+      "text": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "href": "https://github.com/QwenLM/Qwen-Image-Layered/releases",
       "source": "Qwen",
       "external": true
     },
@@ -243,11 +264,11 @@
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
-      "name": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
       "date": "2026-12-14",
       "facts": {},
-      "text": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
-      "href": "https://github.com/QwenLM/Qwen-Image-Layered/releases",
+      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "href": "https://github.com/QwenLM/open-computer-use/releases",
       "source": "Qwen",
       "external": true
     },
