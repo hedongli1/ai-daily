@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "board": {
     "latest": [
       {
-        "n": "gpt-6-luna-healthcare",
-        "name": "GPT-6 Luna Healthcare",
-        "vn": "OpenAI",
-        "val": "2026-12-11",
+        "n": "deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "vn": "DeepSeek",
+        "val": "2026-12-14",
         "metric": "发布日期"
       }
     ],
@@ -68,33 +68,33 @@
   "domainLeaders": [
     {
       "tag": "Language",
-      "models": 103,
-      "n": "gpt-5-3-codex",
-      "name": "GPT-5.3 Codex",
+      "models": 104,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.7479,
-      "best": 0.7479,
-      "runs": 1
+      "avg": 0.8804,
+      "best": 1,
+      "runs": 11
     },
     {
       "tag": "Multimodal",
-      "models": 63,
-      "n": "gpt-6-2-astra",
-      "name": "GPT-6.2 Astra",
+      "models": 64,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.7415,
+      "avg": 0.8804,
       "best": 1,
-      "runs": 15
+      "runs": 11
     },
     {
       "tag": "Vision",
-      "models": 61,
-      "n": "gpt-6-2-astra",
-      "name": "GPT-6.2 Astra",
+      "models": 62,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.7415,
+      "avg": 0.8804,
       "best": 1,
-      "runs": 15
+      "runs": 11
     },
     {
       "tag": "Video",
@@ -108,13 +108,13 @@
     },
     {
       "tag": "Audio",
-      "models": 10,
-      "n": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "vn": "谷歌",
-      "avg": 0.7412,
+      "models": 11,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vn": "OpenAI",
+      "avg": 0.8804,
       "best": 1,
-      "runs": 15
+      "runs": 11
     },
     {
       "tag": "Speech",

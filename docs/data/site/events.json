@@ -1,35 +1,203 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "mode": "diff",
-  "baselineDate": "2026-12-13",
+  "baselineDate": "2026-12-14",
   "events": [
     {
-      "type": "context",
-      "key": "nvidia/Nemotron 3.5 Content Safety",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "Nemotron 3.5 Content Safety",
-      "date": "2026-12-14",
+      "type": "price",
+      "key": "sarvam/DeepSeek V4.1 Flash 1017",
+      "vendor": "sarvam",
+      "vendorName": "Sarvam AI",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "date": "2026-12-15",
       "facts": {
-        "before": 128000,
-        "after": 131072
+        "before": {
+          "in": 0.15,
+          "outCost": 0.6
+        },
+        "after": {
+          "in": 0.14893617,
+          "outCost": 0.58510638
+        }
       },
-      "text": "上下文 128K → 131K",
-      "href": "/models/nemotron-3-5-content-safety/"
+      "text": "输入 $0.15 → $0.15 · 输出 $0.6 → $0.59",
+      "href": "/models/deepseek-v4-1-flash-1017/"
     },
     {
-      "type": "context",
-      "key": "nvidia/Ising Calibration 1.5 31B",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "Ising Calibration 1.5 31B",
+      "type": "retired",
+      "key": "tencent-tokenhub/MiMo-V2.5-Pro",
+      "vendor": "tencent-tokenhub",
+      "vendorName": "腾讯混元",
+      "name": "MiMo-V2.5-Pro",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "已从 腾讯混元 下架",
+      "href": "/vendors/tencent-tokenhub/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "deepseek/DeepSeek V4.1 Flash 1214",
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepSeek V4.1 Flash 1214",
       "date": "2026-12-14",
       "facts": {
-        "before": 262144,
-        "after": 131072
+        "ctx": 1048576,
+        "in": 0.15,
+        "outCost": 0.6,
+        "open": true,
+        "reasoning": true
       },
-      "text": "上下文 262K → 131K",
-      "href": "/models/ising-calibration-1-5-31b/"
+      "text": "DeepSeek V4.1 Flash 1214 · 开源 · 1M 上下文 · 输入 $0.15/M · 支持推理",
+      "href": "/models/deepseek-v4-1-flash-1214/",
+      "shared": 20,
+      "evidence": [
+        {
+          "title": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases",
+          "source": "DeepSeek"
+        },
+        {
+          "title": "DeepEP · DeepEP: an efficient expert-parallel communication library",
+          "url": "https://github.com/deepseek-ai/DeepEP/releases",
+          "source": "DeepSeek"
+        }
+      ]
+    },
+    {
+      "type": "new",
+      "key": "minimax-cn/MiniMax-M4-Highspeed",
+      "vendor": "minimax",
+      "vendorName": "MiniMax",
+      "name": "MiniMax-M4-Highspeed",
+      "date": "2026-12-14",
+      "facts": {
+        "ctx": 1000000,
+        "in": 1.4981,
+        "outCost": 5.9925,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "MiniMax-M4-Highspeed · 闭源 · 1M 上下文 · 输入 $1.5/M · 支持推理",
+      "href": "/models/minimax-m4-highspeed/",
+      "shared": 6
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "href": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Meet Skydive",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Meet Skydive",
+      "href": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Preserving human understanding in the age of superintelligence",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Preserving human understanding in the age of superintelligence",
+      "href": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Is insurance the answer?",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Is insurance the answer?",
+      "href": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How teams across MIXI build software with Codex",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "How teams across MIXI build software with Codex",
+      "href": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "href": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "href": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "external": true
     },
     {
       "type": "news",
@@ -47,27 +215,14 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepEP · DeepEP: an efficient expert-parallel communication library",
       "date": "2026-12-14",
       "facts": {},
-      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "href": "https://github.com/QwenLM/open-computer-use/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "date": "2026-12-14",
-      "facts": {},
-      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
+      "text": "DeepEP · DeepEP: an efficient expert-parallel communication library",
+      "href": "https://github.com/deepseek-ai/DeepEP/releases",
+      "source": "DeepSeek",
       "external": true
     },
     {
@@ -86,14 +241,27 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "zhipu",
-      "vendorName": "智谱 AI",
-      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
       "date": "2026-12-14",
       "facts": {},
-      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
-      "href": "https://github.com/zai-org/zcode-plugins/releases",
-      "source": "智谱 AI",
+      "text": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "href": "https://github.com/QwenLM/Qwen-Image-Layered/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "cli · 仓库更新",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "cli · 仓库更新",
+      "href": "https://github.com/mistralai/cli/releases",
+      "source": "Mistral AI",
       "external": true
     },
     {
@@ -102,7 +270,7 @@
       "vendor": "mistral",
       "vendorName": "Mistral AI",
       "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "facts": {},
       "text": "mistral-common · Official inference library for pre-processing of Mistral models",
       "href": "https://github.com/mistralai/mistral-common/releases",
@@ -114,8 +282,34 @@
       "key": null,
       "vendor": "mistral",
       "vendorName": "Mistral AI",
+      "name": "client-python · Python client library for Mistral AI platform",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "client-python · Python client library for Mistral AI platform",
+      "href": "https://github.com/mistralai/client-python/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-ts ·  TS Client library for Mistral AI platform ",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "client-ts ·  TS Client library for Mistral AI platform ",
+      "href": "https://github.com/mistralai/client-ts/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
       "name": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "facts": {},
       "text": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
       "href": "https://github.com/mistralai/vllm/releases",
@@ -125,27 +319,14 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "date": "2026-12-12",
+      "vendor": "zhipu",
+      "vendorName": "智谱 AI",
+      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "date": "2026-12-14",
       "facts": {},
-      "text": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "href": "https://github.com/deepseek-ai/DeepInfer/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
-      "date": "2026-12-12",
-      "facts": {},
-      "text": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
-      "href": "https://github.com/QwenLM/qwen-code-docs/releases",
-      "source": "Qwen",
+      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "href": "https://github.com/zai-org/zcode-plugins/releases",
+      "source": "智谱 AI",
       "external": true
     }
   ]

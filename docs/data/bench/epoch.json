@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 244,
+  "count": 245,
   "models": [
     {
       "model": "GPT-5.2",
@@ -127,6 +127,18 @@
       }
     },
     {
+      "model": "GPT-5.6 Sol",
+      "release": "2026-07-09",
+      "nRuns": 24,
+      "domains": {
+        "Multimodal,Language,Vision": {
+          "n": 24,
+          "avg": 0.5784,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Claude Opus 4.5",
       "release": "2025-11-24",
       "nRuns": 24,
@@ -146,18 +158,6 @@
         "Language,Multimodal": {
           "n": 23,
           "avg": 0.6734,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "GPT-5.6 Sol",
-      "release": "2026-07-09",
-      "nRuns": 23,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 23,
-          "avg": 0.5794,
           "best": 1
         }
       }
@@ -763,6 +763,18 @@
       }
     },
     {
+      "model": "GPT-6.3 Astra",
+      "release": "2026-12-11",
+      "nRuns": 11,
+      "domains": {
+        "Language,Multimodal,Vision,Audio": {
+          "n": 11,
+          "avg": 0.8804,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Qwen3.7-Max",
       "release": "2026-05-19",
       "nRuns": 11,
@@ -915,6 +927,18 @@
           "n": 9,
           "avg": 0.6002,
           "best": 0.9722
+        }
+      }
+    },
+    {
+      "model": "Muse Wonder",
+      "release": "2026-10-12",
+      "nRuns": 9,
+      "domains": {
+        "Language,Vision,Video,Multimodal": {
+          "n": 9,
+          "avg": 0.5691,
+          "best": 0.9944
         }
       }
     },
@@ -1083,18 +1107,6 @@
           "n": 8,
           "avg": 0.5711,
           "best": 0.9861
-        }
-      }
-    },
-    {
-      "model": "Muse Wonder",
-      "release": "2026-10-12",
-      "nRuns": 8,
-      "domains": {
-        "Language,Vision,Video,Multimodal": {
-          "n": 8,
-          "avg": 0.5752,
-          "best": 0.9944
         }
       }
     },

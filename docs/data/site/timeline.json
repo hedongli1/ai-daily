@@ -1,6 +1,42 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timeline": [
+    {
+      "n": "minimax-m4-highspeed",
+      "name": "MiniMax-M4-Highspeed",
+      "vn": "MiniMax",
+      "rel": "2026-12-14",
+      "ctx": 1000000,
+      "in": 1.4981,
+      "open": 0
+    },
+    {
+      "n": "deepseek-v4-flash-vision-exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "vn": "DeepSeek",
+      "rel": "2026-12-14",
+      "ctx": 1048576,
+      "in": 0.15,
+      "open": 1
+    },
+    {
+      "n": "deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "vn": "DeepSeek",
+      "rel": "2026-12-14",
+      "ctx": 1048576,
+      "in": 0.15,
+      "open": 1
+    },
+    {
+      "n": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "vn": "DeepSeek",
+      "rel": "2026-12-14",
+      "ctx": 1048576,
+      "in": 0.15,
+      "open": 1
+    },
     {
       "n": "inkling-2-mini-base",
       "name": "Inkling 2 Mini Base",
@@ -398,24 +434,6 @@
       "open": 1
     },
     {
-      "n": "deepseek-v4-flash-vision-exp",
-      "name": "DeepSeek V4 Flash Vision Exp",
-      "vn": "DeepSeek",
-      "rel": "2026-10-17",
-      "ctx": 1048576,
-      "in": 0.15,
-      "open": 1
-    },
-    {
-      "n": "deepseek-v4-flash",
-      "name": "DeepSeek V4 Flash",
-      "vn": "DeepSeek",
-      "rel": "2026-10-17",
-      "ctx": 1048576,
-      "in": 0.15,
-      "open": 1
-    },
-    {
       "n": "deepseek-v4-1-flash-1017-fast",
       "name": "DeepSeek V4.1 Flash 1017 Fast",
       "vn": "Databricks",
@@ -427,10 +445,10 @@
     {
       "n": "deepseek-v4-1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
-      "vn": "DeepSeek",
+      "vn": "Arcee AI",
       "rel": "2026-10-17",
-      "ctx": 1048576,
-      "in": 0.15,
+      "ctx": 1000000,
+      "in": 0.3,
       "open": 1
     },
     {
@@ -1494,15 +1512,6 @@
       "ctx": 1050000,
       "in": 5,
       "open": 0
-    },
-    {
-      "n": "mimo-v2-5-pro",
-      "name": "MiMo-V2.5-Pro",
-      "vn": "腾讯混元",
-      "rel": "2026-04-22",
-      "ctx": 1048576,
-      "in": 0.435,
-      "open": 1
     },
     {
       "n": "gemini-embedding-2",
