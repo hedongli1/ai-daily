@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "board": {
     "latest": [
       {
-        "n": "deepseek-v4-1-flash-1214",
-        "name": "DeepSeek V4.1 Flash 1214",
-        "vn": "DeepSeek",
-        "val": "2026-12-14",
+        "n": "fugu-max-v2",
+        "name": "Fugu Max v2",
+        "vn": "Sakana AI",
+        "val": "2026-12-15",
         "metric": "发布日期"
       }
     ],
@@ -60,7 +60,7 @@
         "n": "glm-5-3",
         "name": "GLM-5.3",
         "vn": "智谱 AI",
-        "val": 140,
+        "val": 139,
         "metric": "渠道数"
       }
     ]
@@ -68,37 +68,37 @@
   "domainLeaders": [
     {
       "tag": "Language",
-      "models": 104,
+      "models": 102,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8804,
+      "avg": 0.864,
       "best": 1,
-      "runs": 11
+      "runs": 12
     },
     {
       "tag": "Multimodal",
-      "models": 64,
+      "models": 63,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8804,
+      "avg": 0.864,
       "best": 1,
-      "runs": 11
+      "runs": 12
     },
     {
       "tag": "Vision",
-      "models": 62,
+      "models": 61,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8804,
+      "avg": 0.864,
       "best": 1,
-      "runs": 11
+      "runs": 12
     },
     {
       "tag": "Video",
-      "models": 19,
+      "models": 18,
       "n": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vn": "谷歌",
@@ -108,13 +108,13 @@
     },
     {
       "tag": "Audio",
-      "models": 11,
+      "models": 10,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8804,
+      "avg": 0.864,
       "best": 1,
-      "runs": 11
+      "runs": 12
     },
     {
       "tag": "Speech",

@@ -1,0 +1,909 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "mode": "diff",
+  "baselineDate": "2026-12-15",
+  "counts": {
+    "new": 4,
+    "retired": 4,
+    "price": 11,
+    "context": 4,
+    "news": 32,
+    "facts": 23,
+    "newsAttached": 0
+  },
+  "degraded": [
+    "Anthropic(failed)"
+  ],
+  "sources": [
+    {
+      "id": "openai",
+      "label": "OpenAI",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "deepmind",
+      "label": "Google DeepMind",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "qwen",
+      "label": "Qwen",
+      "status": "ok",
+      "count": 40
+    },
+    {
+      "id": "anthropic",
+      "label": "Anthropic",
+      "status": "failed",
+      "count": 0
+    },
+    {
+      "id": "googleblog",
+      "label": "Google Blog · AI",
+      "status": "ok",
+      "count": 20
+    },
+    {
+      "id": "deepseek-ai",
+      "label": "DeepSeek",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "id": "QwenLM",
+      "label": "Qwen",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "id": "meta-llama",
+      "label": "Meta Llama",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "id": "mistralai",
+      "label": "Mistral AI",
+      "status": "ok",
+      "count": 8
+    },
+    {
+      "id": "zai-org",
+      "label": "智谱 AI",
+      "status": "ok",
+      "count": 2
+    }
+  ],
+  "events": [
+    {
+      "type": "price",
+      "key": "alibaba-cn/siliconflow/deepseek-v3.2",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "siliconflow/deepseek-v3.2",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.27,
+          "outCost": 0.42
+        },
+        "after": {
+          "in": 0.29843,
+          "outCost": 0.447645
+        }
+      },
+      "text": "输入 $0.27 → $0.3 · 输出 $0.42 → $0.45",
+      "href": "/models/deepseek-v3-2/",
+      "evidence": [
+        {
+          "title": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+          "url": "https://github.com/QwenLM/qwen-code/releases",
+          "source": "Qwen"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "key": "databricks/GPT OSS 20B",
+      "vendor": "databricks",
+      "vendorName": "Databricks",
+      "name": "GPT OSS 20B",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.18,
+          "outCost": 0.45
+        },
+        "after": {
+          "in": 0.07,
+          "outCost": 0.3
+        }
+      },
+      "text": "输入 $0.18 → $0.07 · 输出 $0.45 → $0.3",
+      "href": "/models/gpt-oss-20b/"
+    },
+    {
+      "type": "price",
+      "key": "thinkingmachines/Inkling Small",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Inkling Small",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.5,
+          "outCost": 1.2
+        },
+        "after": {
+          "in": 0.58,
+          "outCost": 1.44
+        }
+      },
+      "text": "输入 $0.5 → $0.58 · 输出 $1.2 → $1.44",
+      "href": "/models/inkling-small/"
+    },
+    {
+      "type": "price",
+      "key": "zhipuai/GLM-5.4",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5.4",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 1.19808,
+          "outCost": 4.19328
+        },
+        "after": {
+          "in": 1.19516,
+          "outCost": 4.18306
+        }
+      },
+      "text": "输入 $1.2 → $1.2 · 输出 $4.19 → $4.18",
+      "href": "/models/glm-5-4/"
+    },
+    {
+      "type": "price",
+      "key": "alibaba-cn/siliconflow/deepseek-r1-0528",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "siliconflow/deepseek-r1-0528",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.5,
+          "outCost": 2.18
+        },
+        "after": {
+          "in": 0.59686,
+          "outCost": 2.387441
+        }
+      },
+      "text": "输入 $0.5 → $0.6 · 输出 $2.18 → $2.39",
+      "href": "/models/deepseek-r1-0528/"
+    },
+    {
+      "type": "price",
+      "key": "alibaba-cn/siliconflow/deepseek-v3-0324",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "siliconflow/deepseek-v3-0324",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.25,
+          "outCost": 1
+        },
+        "after": {
+          "in": 0.29843,
+          "outCost": 1.19372
+        }
+      },
+      "text": "输入 $0.25 → $0.3 · 输出 $1 → $1.19",
+      "href": "/models/deepseek-v3-0324/"
+    },
+    {
+      "type": "price",
+      "key": "alibaba-cn/siliconflow/deepseek-v3.1-terminus",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "siliconflow/deepseek-v3.1-terminus",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.27,
+          "outCost": 1
+        },
+        "after": {
+          "in": 0.59686,
+          "outCost": 1.790581
+        }
+      },
+      "text": "输入 $0.27 → $0.6 · 输出 $1 → $1.79",
+      "href": "/models/deepseek-v3-1-terminus/"
+    },
+    {
+      "type": "price",
+      "key": "cerebras/Inkling 2 Small",
+      "vendor": "cerebras",
+      "vendorName": "Cerebras",
+      "name": "Inkling 2 Small",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0,
+          "outCost": 0
+        },
+        "after": {
+          "in": 0.19,
+          "outCost": 1.5
+        }
+      },
+      "text": "输入 免费 → $0.19 · 输出 免费 → $1.5",
+      "href": "/models/inkling-2-small/"
+    },
+    {
+      "type": "price",
+      "key": "mistral/Voxtral Small",
+      "vendor": "mistral",
+      "vendorName": "Mistral",
+      "name": "Voxtral Small",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.1,
+          "outCost": 0.3
+        },
+        "after": {
+          "in": 0.1,
+          "outCost": 0.3
+        }
+      },
+      "text": "",
+      "href": "/models/voxtral-small/",
+      "evidence": [
+        {
+          "title": "mistral-vibe · Minimal CLI coding agent by Mistral",
+          "url": "https://github.com/mistralai/mistral-vibe/releases",
+          "source": "Mistral AI"
+        },
+        {
+          "title": "llm-d-router-public · Inference scheduler for llm-d",
+          "url": "https://github.com/mistralai/llm-d-router-public/releases",
+          "source": "Mistral AI"
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "key": "tencent-token-plan/Kimi K2.8 Preview",
+      "vendor": "tencent-tokenhub",
+      "vendorName": "腾讯混元",
+      "name": "Kimi K2.8 Preview",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 1,
+          "outCost": 4
+        },
+        "after": {
+          "in": 0.969898,
+          "outCost": 4.028806
+        }
+      },
+      "text": "输入 $1 → $0.97 · 输出 $4 → $4.03",
+      "href": "/models/kimi-k2-8-preview/"
+    },
+    {
+      "type": "price",
+      "key": "volcengine/Seed Evolving",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed Evolving",
+      "date": "2026-12-16",
+      "facts": {
+        "before": {
+          "in": 0.8906,
+          "outCost": 4.45301
+        },
+        "after": {
+          "in": 0.44765,
+          "outCost": 2.23823
+        }
+      },
+      "text": "输入 $0.89 → $0.45 · 输出 $4.45 → $2.24",
+      "href": "/models/seed-evolving/"
+    },
+    {
+      "type": "context",
+      "key": "databricks/GPT OSS 20B",
+      "vendor": "databricks",
+      "vendorName": "Databricks",
+      "name": "GPT OSS 20B",
+      "date": "2026-12-16",
+      "facts": {
+        "before": 32768,
+        "after": 131072
+      },
+      "text": "上下文 33K → 131K",
+      "href": "/models/gpt-oss-20b/"
+    },
+    {
+      "type": "context",
+      "key": "thinkingmachines/Inkling Small",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Inkling Small",
+      "date": "2026-12-16",
+      "facts": {
+        "before": 262144,
+        "after": 65536
+      },
+      "text": "上下文 262K → 66K",
+      "href": "/models/inkling-small/"
+    },
+    {
+      "type": "context",
+      "key": "zhipuai/GLM-5.4",
+      "vendor": "zhipuai",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5.4",
+      "date": "2026-12-16",
+      "facts": {
+        "before": 1048576,
+        "after": 1000000
+      },
+      "text": "上下文 1.05M → 1M",
+      "href": "/models/glm-5-4/"
+    },
+    {
+      "type": "context",
+      "key": "cerebras/Inkling 2 Small",
+      "vendor": "cerebras",
+      "vendorName": "Cerebras",
+      "name": "Inkling 2 Small",
+      "date": "2026-12-16",
+      "facts": {
+        "before": 1048576,
+        "after": 262144
+      },
+      "text": "上下文 1M → 262K",
+      "href": "/models/inkling-2-small/"
+    },
+    {
+      "type": "retired",
+      "key": "thinkingmachines/Inkling",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Inkling",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "已从 Thinking Machines 下架",
+      "href": "/vendors/thinkingmachines/"
+    },
+    {
+      "type": "retired",
+      "key": "thinkingmachines/Qwen3 8B",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Qwen3 8B",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "已从 Thinking Machines 下架",
+      "href": "/vendors/thinkingmachines/"
+    },
+    {
+      "type": "retired",
+      "key": "thinkingmachines/Qwen3.5 35B-A3B Base",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Qwen3.5 35B-A3B Base",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "已从 Thinking Machines 下架",
+      "href": "/vendors/thinkingmachines/"
+    },
+    {
+      "type": "retired",
+      "key": "thinkingmachines/Qwen3.5 9B Base",
+      "vendor": "thinkingmachines",
+      "vendorName": "Thinking Machines",
+      "name": "Qwen3.5 9B Base",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "已从 Thinking Machines 下架",
+      "href": "/vendors/thinkingmachines/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "href": "https://github.com/deepseek-ai/DeepInfer/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "sakana/Fugu Max v2",
+      "vendor": "sakana",
+      "vendorName": "Sakana AI",
+      "name": "Fugu Max v2",
+      "date": "2026-12-15",
+      "facts": {
+        "ctx": 1000000,
+        "in": 1,
+        "outCost": 4.5,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "Fugu Max v2 · 闭源 · 1M 上下文 · 输入 $1/M · 支持推理",
+      "href": "/models/fugu-max-v2/",
+      "shared": 1
+    },
+    {
+      "type": "new",
+      "key": "volcengine/Seed 2.2 Turbo",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "Seed 2.2 Turbo",
+      "date": "2026-12-15",
+      "facts": {
+        "ctx": 1048576,
+        "in": 0.44765,
+        "outCost": 2.23823,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "Seed 2.2 Turbo · 闭源 · 1M 上下文 · 输入 $0.45/M · 支持推理",
+      "href": "/models/seed-2-2-turbo/",
+      "shared": 1
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "The judgement bubble",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "The judgement bubble",
+      "href": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Dynamic Weird Machine Programming",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "Dynamic Weird Machine Programming",
+      "href": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "AI use is accelerating. So is the gap between companies.",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "AI use is accelerating. So is the gap between companies.",
+      "href": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How Meesho lets AI clear low-risk pull requests",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "How Meesho lets AI clear low-risk pull requests",
+      "href": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Lyria 4: Evolving music generation into co-production",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "Lyria 4: Evolving music generation into co-production",
+      "href": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "How Gemini 4 is helping scientists accelerate their research",
+      "href": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Gemini Decision 2: A frontier decision model",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "Gemini Decision 2: A frontier decision model",
+      "href": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source": "Google DeepMind",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "A more helpful creative agent in Google Flow",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "A more helpful creative agent in Google Flow",
+      "href": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "How Gemini 4 is helping scientists accelerate their research",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "How Gemini 4 is helping scientists accelerate their research",
+      "href": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "How scientists really use AI, according to new data",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "How scientists really use AI, according to new data",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "3 things we learned from 60 million AI interactions",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "3 things we learned from 60 million AI interactions",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-15",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "volcengine/DeepSeek V4.1 Flash 1214 Economy",
+      "vendor": "volcengine",
+      "vendorName": "字节跳动",
+      "name": "DeepSeek V4.1 Flash 1214 Economy",
+      "date": "2026-12-14",
+      "facts": {
+        "ctx": 1048576,
+        "in": 0.11937,
+        "outCost": 0.47749,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "DeepSeek V4.1 Flash 1214 Economy · 开源 · 1M 上下文 · 输入 $0.12/M · 支持推理",
+      "href": "/models/deepseek-v4-1-flash-1214-economy/",
+      "shared": 1
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "href": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Meet Skydive",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Meet Skydive",
+      "href": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Preserving human understanding in the age of superintelligence",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Preserving human understanding in the age of superintelligence",
+      "href": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Is insurance the answer?",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Is insurance the answer?",
+      "href": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "href": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "href": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "How teams across MIXI build software with Codex",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "How teams across MIXI build software with Codex",
+      "href": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "href": "https://github.com/QwenLM/open-computer-use/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-Image-2.1 · Qwen's most powerful open-source image generation model",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Qwen-Image-2.1 · Qwen's most powerful open-source image generation model",
+      "href": "https://github.com/QwenLM/Qwen-Image-2.1/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "href": "https://github.com/QwenLM/Qwen-Image-Layered/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "cli · 仓库更新",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "cli · 仓库更新",
+      "href": "https://github.com/mistralai/cli/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-python · Python client library for Mistral AI platform",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "client-python · Python client library for Mistral AI platform",
+      "href": "https://github.com/mistralai/client-python/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-ts ·  TS Client library for Mistral AI platform ",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "client-ts ·  TS Client library for Mistral AI platform ",
+      "href": "https://github.com/mistralai/client-ts/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "vllm · A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "href": "https://github.com/mistralai/vllm/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "zhipu",
+      "vendorName": "智谱 AI",
+      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "date": "2026-12-14",
+      "facts": {},
+      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
+      "href": "https://github.com/zai-org/zcode-plugins/releases",
+      "source": "智谱 AI",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "alibaba/GLM-5.2 Fast Preview",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "GLM-5.2 Fast Preview",
+      "date": "2026-06-16",
+      "facts": {
+        "ctx": 1000000,
+        "in": 2.8,
+        "outCost": 8.8,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "GLM-5.2 Fast Preview · 开源 · 1M 上下文 · 输入 $2.8/M · 支持推理",
+      "href": "/models/glm-5-2-fast-preview/",
+      "shared": 2
+    }
+  ]
+}

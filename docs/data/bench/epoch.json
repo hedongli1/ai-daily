@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -727,6 +727,18 @@
       }
     },
     {
+      "model": "GPT-6.3 Astra",
+      "release": "2026-12-11",
+      "nRuns": 12,
+      "domains": {
+        "Language,Multimodal,Vision,Audio": {
+          "n": 12,
+          "avg": 0.864,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Muse Ember",
       "release": "2026-11-09",
       "nRuns": 12,
@@ -759,18 +771,6 @@
           "n": 12,
           "avg": 0.389,
           "best": 0.9333
-        }
-      }
-    },
-    {
-      "model": "GPT-6.3 Astra",
-      "release": "2026-12-11",
-      "nRuns": 11,
-      "domains": {
-        "Language,Multimodal,Vision,Audio": {
-          "n": 11,
-          "avg": 0.8804,
-          "best": 1
         }
       }
     },
@@ -1003,6 +1003,18 @@
       }
     },
     {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "release": "2026-10-17",
+      "nRuns": 8,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 8,
+          "avg": 0.6055,
+          "best": 0.9944
+        }
+      }
+    },
+    {
       "model": "Gemma 4 31B IT",
       "release": "2026-04-02",
       "nRuns": 8,
@@ -1191,18 +1203,6 @@
           "n": 7,
           "avg": 0.6144,
           "best": 0.9722
-        }
-      }
-    },
-    {
-      "model": "DeepSeek V4.1 Flash 1017",
-      "release": "2026-10-17",
-      "nRuns": 7,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 7,
-          "avg": 0.6396,
-          "best": 0.9944
         }
       }
     },

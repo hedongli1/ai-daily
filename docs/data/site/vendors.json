@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "vendors": [
     {
       "id": "databricks",
@@ -12,7 +12,7 @@
     {
       "id": "alibaba",
       "name": "阿里云",
-      "n": 54,
+      "n": 55,
       "cheapest": 0.022,
       "latest": "2026-12-04",
       "country": "cn"
@@ -20,7 +20,7 @@
     {
       "id": "thinkingmachines",
       "name": "Thinking Machines",
-      "n": 11,
+      "n": 7,
       "cheapest": 0.1,
       "latest": "2026-12-11",
       "country": "intl"
@@ -68,9 +68,17 @@
     {
       "id": "volcengine",
       "name": "字节跳动",
-      "n": 10,
+      "n": 12,
       "cheapest": 0.02969,
-      "latest": "2026-10-17",
+      "latest": "2026-12-15",
+      "country": "cn"
+    },
+    {
+      "id": "zhipuai",
+      "name": "智谱 AI",
+      "n": 21,
+      "cheapest": 0,
+      "latest": "2026-11-23",
       "country": "cn"
     },
     {
@@ -80,14 +88,6 @@
       "cheapest": 0,
       "latest": "2026-09-09",
       "country": "intl"
-    },
-    {
-      "id": "zhipuai",
-      "name": "智谱 AI",
-      "n": 21,
-      "cheapest": 0,
-      "latest": "2026-11-23",
-      "country": "cn"
     },
     {
       "id": "anthropic",
@@ -114,14 +114,6 @@
       "country": "intl"
     },
     {
-      "id": "arcee",
-      "name": "Arcee AI",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-10-17",
-      "country": "intl"
-    },
-    {
       "id": "minimax",
       "name": "MiniMax",
       "n": 10,
@@ -136,6 +128,14 @@
       "cheapest": 0.1,
       "latest": "2026-12-01",
       "country": "cn"
+    },
+    {
+      "id": "arcee",
+      "name": "Arcee AI",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-10-17",
+      "country": "intl"
     },
     {
       "id": "meta",
@@ -154,6 +154,14 @@
       "country": "intl"
     },
     {
+      "id": "sensenova",
+      "name": "商汤科技",
+      "n": 1,
+      "cheapest": 0,
+      "latest": "2026-08-11",
+      "country": "cn"
+    },
+    {
       "id": "moonshotai",
       "name": "月之暗面",
       "n": 6,
@@ -162,12 +170,12 @@
       "country": "cn"
     },
     {
-      "id": "sensenova",
-      "name": "商汤科技",
-      "n": 1,
-      "cheapest": 0,
-      "latest": "2026-08-11",
-      "country": "cn"
+      "id": "sakana",
+      "name": "Sakana AI",
+      "n": 4,
+      "cheapest": 0.95,
+      "latest": "2026-12-15",
+      "country": "intl"
     },
     {
       "id": "bailing",
@@ -178,27 +186,11 @@
       "country": "cn"
     },
     {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
-    },
-    {
       "id": "perplexity",
       "name": "Perplexity",
       "n": 4,
       "cheapest": 1,
       "latest": "2025-02-01",
-      "country": "intl"
-    },
-    {
-      "id": "sakana",
-      "name": "Sakana AI",
-      "n": 3,
-      "cheapest": 0.95,
-      "latest": "2026-08-03",
       "country": "intl"
     },
     {
@@ -210,11 +202,27 @@
       "country": "cn"
     },
     {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 3,
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
       "cheapest": 0.1,
-      "latest": "2026-12-03",
+      "latest": "2026-10-16",
+      "country": "intl"
+    },
+    {
+      "id": "vispark",
+      "name": "Vispark",
+      "n": 3,
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
+      "country": "intl"
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "n": 2,
+      "cheapest": 0.35,
+      "latest": "2026-08-14",
       "country": "intl"
     },
     {
@@ -226,11 +234,11 @@
       "country": "cn"
     },
     {
-      "id": "vispark",
-      "name": "Vispark",
+      "id": "upstage",
+      "name": "Upstage",
       "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
+      "cheapest": 0.1,
+      "latest": "2026-12-03",
       "country": "intl"
     },
     {
@@ -248,14 +256,6 @@
       "cheapest": 0.3,
       "latest": "2026-11-02",
       "country": "cn"
-    },
-    {
-      "id": "cerebras",
-      "name": "Cerebras",
-      "n": 2,
-      "cheapest": 0.35,
-      "latest": "2026-08-14",
-      "country": "intl"
     }
   ]
 }

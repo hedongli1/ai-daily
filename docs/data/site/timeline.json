@@ -1,6 +1,33 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "timeline": [
+    {
+      "n": "seed-2-2-turbo",
+      "name": "Seed 2.2 Turbo",
+      "vn": "字节跳动",
+      "rel": "2026-12-15",
+      "ctx": 1048576,
+      "in": 0.44765,
+      "open": 0
+    },
+    {
+      "n": "fugu-max-v2",
+      "name": "Fugu Max v2",
+      "vn": "Sakana AI",
+      "rel": "2026-12-15",
+      "ctx": 1000000,
+      "in": 1,
+      "open": 0
+    },
+    {
+      "n": "deepseek-v4-1-flash-1214-economy",
+      "name": "DeepSeek V4.1 Flash 1214 Economy",
+      "vn": "字节跳动",
+      "rel": "2026-12-14",
+      "ctx": 1048576,
+      "in": 0.11937,
+      "open": 1
+    },
     {
       "n": "minimax-m4-highspeed",
       "name": "MiniMax-M4-Highspeed",
@@ -691,7 +718,7 @@
       "vn": "腾讯混元",
       "rel": "2026-09-11",
       "ctx": 1048576,
-      "in": 1,
+      "in": 0.969898,
       "open": 0
     },
     {
@@ -1091,15 +1118,6 @@
       "open": 1
     },
     {
-      "n": "inkling",
-      "name": "Inkling",
-      "vn": "Thinking Machines",
-      "rel": "2026-07-15",
-      "ctx": 65536,
-      "in": 1.87,
-      "open": 1
-    },
-    {
       "n": "qwen3-7-flash",
       "name": "Qwen3.7 Flash",
       "vn": "阿里云",
@@ -1204,7 +1222,7 @@
       "vn": "字节跳动",
       "rel": "2026-06-23",
       "ctx": 1048576,
-      "in": 0.8906,
+      "in": 0.44765,
       "open": 0
     },
     {
@@ -1233,6 +1251,15 @@
       "ctx": 262144,
       "in": 0.8906,
       "open": 0
+    },
+    {
+      "n": "glm-5-2-fast-preview",
+      "name": "GLM-5.2 Fast Preview",
+      "vn": "阿里云",
+      "rel": "2026-06-16",
+      "ctx": 1000000,
+      "in": 2.2,
+      "open": 1
     },
     {
       "n": "glm-5-2",
@@ -1892,24 +1919,6 @@
       "open": 0
     },
     {
-      "n": "qwen3-5-9b-base",
-      "name": "Qwen3.5 9B Base",
-      "vn": "Thinking Machines",
-      "rel": "2026-02-26",
-      "ctx": 65536,
-      "in": 0.3,
-      "open": 1
-    },
-    {
-      "n": "qwen3-5-35b-a3b-base",
-      "name": "Qwen3.5 35B-A3B Base",
-      "vn": "Thinking Machines",
-      "rel": "2026-02-24",
-      "ctx": 65536,
-      "in": 0.54,
-      "open": 1
-    },
-    {
       "n": "mercury-2",
       "name": "Mercury 2",
       "vn": "Inception",
@@ -2329,7 +2338,7 @@
       "vn": "阿里云",
       "rel": "2025-12-01",
       "ctx": 163840,
-      "in": 0.27,
+      "in": 0.29843,
       "open": 1
     },
     {
@@ -2446,7 +2455,7 @@
       "vn": "阿里云",
       "rel": "2025-09-22",
       "ctx": 163840,
-      "in": 0.27,
+      "in": 0.59686,
       "open": 1
     },
     {
@@ -2698,7 +2707,7 @@
       "vn": "阿里云",
       "rel": "2025-05-28",
       "ctx": 163840,
-      "in": 0.5,
+      "in": 0.59686,
       "open": 1
     },
     {
@@ -2727,15 +2736,6 @@
       "ctx": 8192,
       "in": 0.5,
       "open": 0
-    },
-    {
-      "n": "qwen3-8b",
-      "name": "Qwen3 8B",
-      "vn": "Thinking Machines",
-      "rel": "2025-04-29",
-      "ctx": 32768,
-      "in": 0.195,
-      "open": 1
     },
     {
       "n": "glm-4-32b-0414-128k",
@@ -2788,7 +2788,7 @@
       "vn": "阿里云",
       "rel": "2025-03-24",
       "ctx": 163840,
-      "in": 0.25,
+      "in": 0.29843,
       "open": 1
     },
     {

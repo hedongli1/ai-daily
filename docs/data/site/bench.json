@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 106,
+  "count": 104,
   "bench": {
     "minimax-m3": {
       "runs": 8,
@@ -499,28 +499,16 @@
       "name": "Claude Sonnet 5.5"
     },
     "deepseek-v4-1-flash-1017": {
-      "runs": 7,
+      "runs": 8,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 7,
-          "avg": 0.6396,
+          "n": 8,
+          "avg": 0.6055,
           "best": 0.9944
         }
       },
       "rel": "2026-10-17",
       "name": "DeepSeek V4.1 Flash 1017"
-    },
-    "inkling-small": {
-      "runs": 6,
-      "domains": {
-        "Language,Multimodal,Audio,Video,Vision": {
-          "n": 6,
-          "avg": 0.445,
-          "best": 0.9
-        }
-      },
-      "rel": "2026-07-15",
-      "name": "Inkling-Small"
     },
     "gpt-oss-120b": {
       "runs": 4,
@@ -1159,28 +1147,16 @@
       "name": "GPT-5.4 Pro"
     },
     "gpt-6-3-astra": {
-      "runs": 11,
+      "runs": 12,
       "domains": {
         "Language,Multimodal,Vision,Audio": {
-          "n": 11,
-          "avg": 0.8804,
+          "n": 12,
+          "avg": 0.864,
           "best": 1
         }
       },
       "rel": "2026-12-11",
       "name": "GPT-6.3 Astra"
-    },
-    "qwen3-8b": {
-      "runs": 4,
-      "domains": {
-        "Language": {
-          "n": 4,
-          "avg": 0.4564,
-          "best": 0.5676
-        }
-      },
-      "rel": "2025-04-28",
-      "name": "Qwen3-8B"
     },
     "qwen3-5-4b": {
       "runs": 1,
@@ -1206,17 +1182,17 @@
       "rel": "2026-02-24",
       "name": "Qwen3.5-9B"
     },
-    "inkling": {
+    "inkling-small": {
       "runs": 6,
       "domains": {
         "Language,Multimodal,Audio,Video,Vision": {
           "n": 6,
-          "avg": 0.4611,
-          "best": 0.8889
+          "avg": 0.445,
+          "best": 0.9
         }
       },
       "rel": "2026-07-15",
-      "name": "Inkling"
+      "name": "Inkling-Small"
     },
     "grok-4-20": {
       "runs": 6,
