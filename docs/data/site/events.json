@@ -191,6 +191,16 @@
       "href": "/models/voxtral-small/",
       "evidence": [
         {
+          "title": "client-python · Python client library for Mistral AI platform",
+          "url": "https://github.com/mistralai/client-python/releases",
+          "source": "Mistral AI"
+        },
+        {
+          "title": "client-ts ·  TS Client library for Mistral AI platform ",
+          "url": "https://github.com/mistralai/client-ts/releases",
+          "source": "Mistral AI"
+        },
+        {
           "title": "mistral-vibe · Minimal CLI coding agent by Mistral",
           "url": "https://github.com/mistralai/mistral-vibe/releases",
           "source": "Mistral AI"
@@ -347,6 +357,19 @@
       "key": null,
       "vendor": "deepseek",
       "vendorName": "DeepSeek",
+      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
       "name": "DeepInfer · DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
       "date": "2026-12-16",
       "facts": {},
@@ -366,6 +389,32 @@
       "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
       "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-python · Python client library for Mistral AI platform",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "client-python · Python client library for Mistral AI platform",
+      "href": "https://github.com/mistralai/client-python/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-ts ·  TS Client library for Mistral AI platform ",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "client-ts ·  TS Client library for Mistral AI platform ",
+      "href": "https://github.com/mistralai/client-ts/releases",
+      "source": "Mistral AI",
       "external": true
     },
     {
@@ -685,32 +734,6 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "date": "2026-12-14",
-      "facts": {},
-      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "date": "2026-12-14",
-      "facts": {},
-      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
-      "href": "https://github.com/QwenLM/open-computer-use/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
       "name": "Qwen-Image-2.1 · Qwen's most powerful open-source image generation model",
@@ -726,11 +749,11 @@
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
-      "name": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "name": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
       "date": "2026-12-14",
       "facts": {},
-      "text": "Qwen-Image-Layered · Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
-      "href": "https://github.com/QwenLM/Qwen-Image-Layered/releases",
+      "text": "open-computer-use · MCP-based Computer Use service for Qwen Code and any AI agent — controls macOS, Linux, and Windows via accessibility APIs.",
+      "href": "https://github.com/QwenLM/open-computer-use/releases",
       "source": "Qwen",
       "external": true
     },
@@ -757,32 +780,6 @@
       "facts": {},
       "text": "mistral-common · Official inference library for pre-processing of Mistral models",
       "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-python · Python client library for Mistral AI platform",
-      "date": "2026-12-14",
-      "facts": {},
-      "text": "client-python · Python client library for Mistral AI platform",
-      "href": "https://github.com/mistralai/client-python/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-ts ·  TS Client library for Mistral AI platform ",
-      "date": "2026-12-14",
-      "facts": {},
-      "text": "client-ts ·  TS Client library for Mistral AI platform ",
-      "href": "https://github.com/mistralai/client-ts/releases",
       "source": "Mistral AI",
       "external": true
     },
