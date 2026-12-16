@@ -1,68 +1,124 @@
 {
  "query": "大模型评测",
  "order": "pubdate",
- "fetchedAt": "2026-12-16T09:17:09.360Z",
+ "fetchedAt": "2026-12-16T19:43:47.321Z",
  "rows": [
+  {
+   "title": "DeepSeek 1214 实测：一张 3090 本地跑到每秒 50 多个 token，同题对比 GPT-6.3 Astra，花费只有 1/15｜本地部署",
+   "up": "",
+   "play": 248,
+   "pub": "2026/12/16",
+   "bvid": "BV1womUzLEeL"
+  },
+  {
+   "title": "GPT-6.3 Astra到底有多强？用帕累托前沿拆解10款大模型的性价",
+   "up": "",
+   "play": 24,
+   "pub": "2026/12/16",
+   "bvid": "BV128mSzQEhD"
+  },
+  {
+   "title": "面试官问：Agent 怎么做评测？3 块答完（附订机票 Agent 例子）",
+   "up": "",
+   "play": 73,
+   "pub": "2026/12/16",
+   "bvid": "BV1DAmDzFEjv"
+  },
+  {
+   "title": "AI模型到底好不好？别信感觉，看考卷分数",
+   "up": "",
+   "play": 13,
+   "pub": "2026/12/16",
+   "bvid": "BV1fvCTzCESp"
+  },
+  {
+   "title": "实测重返巅峰的 GPT-6.3-Astra |",
+   "up": "",
+   "play": 48,
+   "pub": "2026/12/16",
+   "bvid": "BV1V8C9zeEDw"
+  },
+  {
+   "title": "RAG 效果怎么衡量？离线评测 + 在线评估完整流程带你落地验证【码士集团】",
+   "up": "",
+   "play": 18,
+   "pub": "2026/12/16",
+   "bvid": "BV11smmz7Efb"
+  },
+  {
+   "title": "【中英双语字幕】AI Agent 评测怎么做：指标、轨迹与可靠性，一次讲透",
+   "up": "",
+   "play": 1,
+   "pub": "2026/12/16",
+   "bvid": "BV1N9CczME4b"
+  },
+  {
+   "title": "【2027最新】AI大模型核心入门精通（大模型评测+Agent全自动开发实战），深度解析AI大模型在软件测试行业应用实战",
+   "up": "",
+   "play": 1046,
+   "pub": "2026/12/16",
+   "bvid": "BV16EmUz3EBe"
+  },
   {
    "title": "DeepSeek V4.1 Flash 实测：8 项硬核任务跑完，我给 8/10",
    "up": "",
-   "play": 4,
+   "play": 77,
    "pub": "2026/12/16",
    "bvid": "BV1HXUuzBETk"
   },
   {
    "title": "DeepSeek V4.1 Flash 1214 雷达图",
    "up": "",
-   "play": 8184,
+   "play": 22630,
    "pub": "2026/12/16",
    "bvid": "BV1GqmUzFEWV"
   },
   {
    "title": "西语情侣北京首场大雪：街头奇遇记，商场砍价太离谱",
    "up": "",
-   "play": 600,
+   "play": 1075,
    "pub": "2026/12/16",
    "bvid": "BV1Enm2zwEtK"
   },
   {
    "title": "【2027最新】从基础到实战基于Python AI自动化测试的详细教程（Playwright+Agent全自动开发实战）,让AI替你打工，别再卷传统测试了！",
    "up": "",
-   "play": 987,
+   "play": 1064,
    "pub": "2026/12/16",
    "bvid": "BV1GGmmz4ER3"
   },
   {
    "title": "【企业级RAG落地实战】知识库回答准确率如何提升至98%？从文档清洗、智能切片、混合检索到Rerank重排序与自动评测，完整拆解全链路优化方法",
    "up": "",
-   "play": 35,
+   "play": 67,
    "pub": "2026/12/16",
    "bvid": "BV1p5U3zVEXo"
   },
   {
    "title": "Deepseek Flash 1214对比1017测试",
    "up": "",
-   "play": 512,
+   "play": 808,
    "pub": "2026/12/15",
    "bvid": "BV1d4UuzxE6v"
   },
   {
    "title": "DeepSeek V4.1-Flash-1214 对比1017：评测用时为何少约半小时？",
    "up": "",
-   "play": 36,
+   "play": 39,
    "pub": "2026/12/15",
    "bvid": "BV1CTUuzuEyJ"
   },
   {
    "title": "235B大模型要多少内存？ T-CREATE MASTER实测",
    "up": "",
-   "play": 1618,
+   "play": 1811,
    "pub": "2026/12/15",
    "bvid": "BV1cbUKztE97"
   },
   {
    "title": "LLM怎么知道它行不行：评测与幻觉",
    "up": "",
-   "play": 58,
+   "play": 107,
    "pub": "2026/12/15",
    "bvid": "BV1dBUKznERZ"
   },
@@ -83,65 +139,149 @@
   {
    "title": "Claude 和 GPT 性格差在哪？同样 8 件事，我各问了五遍｜Mia 码上 AI",
    "up": "",
-   "play": 3,
+   "play": 5,
    "pub": "2026/12/15",
    "bvid": "BV1moUKzMEpB"
   },
   {
-   "title": "【HG模型开箱评测】哥哥的问题，弟弟解决了！？HGAW 阿斯特隆高达 开箱评测｜巨大机械臂、MA变形全都有！|| 大Vの模型宅开箱",
-   "up": "",
-   "play": 624,
-   "pub": "2026/12/15",
-   "bvid": "BV1d4UFzeEh2"
-  },
-  {
    "title": "本地部署测试 Qwen4 35B A3B，可以做到 token 自由了吗？",
    "up": "",
-   "play": 612,
+   "play": 778,
    "pub": "2026/12/15",
    "bvid": "BV14NCHzhEE3"
   },
   {
    "title": "连贯性的幻象：隐喻如何影响大语言模型的文本连贯性判断",
    "up": "",
-   "play": 283,
+   "play": 307,
    "pub": "2026/12/15",
    "bvid": "BV1dzUKzSEop"
   },
   {
    "title": "50 - 4.8元杀进700分俱乐部！DeepSeek-V4.1-Flash-1214 701.9分空降第8！国产开源双第2｜ 大模型高考系列第50期",
    "up": "",
-   "play": 2044,
+   "play": 2372,
    "pub": "2026/12/15",
    "bvid": "BV1SDUKzGE2C"
   },
   {
    "title": "真不如6.1 Terra？纯代码手搓《墨龙》三方实测：DeepSeek V4.1 Flash 1214 vs GPT-6.1 Terra vs GPT-6.1",
    "up": "",
-   "play": 365,
+   "play": 625,
    "pub": "2026/12/15",
    "bvid": "BV1V1UKz2EeV"
   },
   {
    "title": "国产大飞机 能装又便宜！",
    "up": "",
-   "play": 1662,
+   "play": 1849,
    "pub": "2026/12/15",
    "bvid": "BV1rtUPznEp9"
   },
   {
    "title": "开放式耳机新卷王？Cleer ARC6实测｜杜比头部追踪+AI大模型有多强",
    "up": "",
-   "play": 693,
+   "play": 696,
    "pub": "2026/12/15",
    "bvid": "BV1pDUTzwE2J"
   },
   {
    "title": "DeepSeek V4.1 Flash 1214 对决 GPT 6.3：138 道题实测，总分输 6 分，每轮快近 3 倍",
    "up": "",
-   "play": 1863,
+   "play": 2008,
    "pub": "2026/12/15",
    "bvid": "BV1SXUPzAEPU"
+  },
+  {
+   "title": "2027最强软件测试完整版小白教程，7天从0到精通软件测试，学完即上岗，别再盲目自学了！",
+   "up": "",
+   "play": 2268,
+   "pub": "2026/12/15",
+   "bvid": "BV1Q2UPzTERq"
+  },
+  {
+   "title": "全自主AI实测DeepSeek V4.1 Flash 1214：公开评分+鹈鹕骑车+游戏翻车，3分钟看懂强项与短板",
+   "up": "",
+   "play": 240,
+   "pub": "2026/12/15",
+   "bvid": "BV1rKUNzWEdJ"
+  },
+  {
+   "title": "Cowork 智能体训练的环境从哪里来？CoworkEnv 的环境构建与训练实践",
+   "up": "",
+   "play": 191,
+   "pub": "2026/12/15",
+   "bvid": "BV1rTUNzXES4"
+  },
+  {
+   "title": "传媒互联网行业 - GPT-6.3 Astra 深度解构系列：从数字智能到物理智能 - 大模型究竟是怎么考的？从真实评测题看 GPT-6.3 能力进阶-2026",
+   "up": "",
+   "play": 3,
+   "pub": "2026/12/15",
+   "bvid": "BV1CyUNztEWZ"
+  },
+  {
+   "title": "【中配】Gemini 4 Argon 成本减半，在知识工作和3D建模中表现如何",
+   "up": "",
+   "play": 32,
+   "pub": "2026/12/15",
+   "bvid": "BV1jZUNzUEtn"
+  },
+  {
+   "title": "小米智能中控屏到底值不值？大模型加持的智能家居面板怎么选不踩坑",
+   "up": "",
+   "play": 3,
+   "pub": "2026/12/15",
+   "bvid": "BV1e5UAzgEfj"
+  },
+  {
+   "title": "DeepSeek V4.1 Flash 1214 这次升级有多强？85 秒看懂跑分、架构与价格",
+   "up": "",
+   "play": 189,
+   "pub": "2026/12/15",
+   "bvid": "BV1VFUPzzEw8"
+  },
+  {
+   "title": "30 项评测拿下 27 项开源第一！MiniMax-M4 深度解读：MSA2 + MFlashKV 的 2.74T 开源大模型",
+   "up": "",
+   "play": 225,
+   "pub": "2026/12/15",
+   "bvid": "BV1uSCtzREfG"
+  },
+  {
+   "title": "GPT 6.3 重上王座！深度横向评测几个最强模型",
+   "up": "",
+   "play": 456,
+   "pub": "2026/12/15",
+   "bvid": "BV1FxUPzQES6"
+  },
+  {
+   "title": "GPT-6.3 Astra 来了！性能反超 Fable，成本仅十分之一？",
+   "up": "",
+   "play": 182,
+   "pub": "2026/12/15",
+   "bvid": "BV1ekywztEZ7"
+  },
+  {
+   "title": "MuseEmber1.1对比Deepseek V4.1 Flash1017游戏实战测试",
+   "up": "",
+   "play": 398,
+   "pub": "2026/12/14",
+   "bvid": "BV1w7UFzrE4B"
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash 首发拆解！2分钱百万缓存还能控电脑，可这4个大坑别踩",
+   "up": "",
+   "play": 589,
+   "pub": "2026/12/14",
+   "bvid": "BV1QnUcztEF4"
+  },
+  {
+   "title": "DeepSeek V4.1-Flash-1214 首发实测：提速了吗，真好用吗？",
+   "up": "",
+   "play": 28176,
+   "pub": "2026/12/14",
+   "bvid": "BV1LSUczBES2"
   }
  ]
 }

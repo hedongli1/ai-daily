@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timeline": [
     {
       "n": "seed-2-2-turbo",
@@ -2484,6 +2484,15 @@
       "ctx": 53248,
       "in": null,
       "open": 0
+    },
+    {
+      "n": "qwen3-next-80b-a3b-instruct",
+      "name": "Qwen3-Next 80B-A3B Instruct",
+      "vn": "Databricks",
+      "rel": "2025-09-01",
+      "ctx": 262144,
+      "in": 0.15,
+      "open": 1
     },
     {
       "n": "command-a-translate",
