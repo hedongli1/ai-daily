@@ -29,6 +29,15 @@
       "open": 1
     },
     {
+      "n": "sensenova-6-9-flash",
+      "name": "SenseNova 6.9 Flash",
+      "vn": "商汤科技",
+      "rel": "2026-12-14",
+      "ctx": 1048576,
+      "in": 0.15,
+      "open": 0
+    },
+    {
       "n": "minimax-m4-highspeed",
       "name": "MiniMax-M4-Highspeed",
       "vn": "MiniMax",
@@ -1325,15 +1334,6 @@
       "open": 1
     },
     {
-      "n": "nemotron-3-5-content-safety",
-      "name": "Nemotron 3.5 Content Safety",
-      "vn": "英伟达",
-      "rel": "2026-06-02",
-      "ctx": 131072,
-      "in": 0,
-      "open": 1
-    },
-    {
       "n": "qwen3-7-plus",
       "name": "Qwen3.7 Plus",
       "vn": "阿里云",
@@ -2373,7 +2373,7 @@
       "name": "llama-3.1-nemotron-safety-guard-8b-v3",
       "vn": "英伟达",
       "rel": "2025-10-28",
-      "ctx": 128000,
+      "ctx": 8192,
       "in": 0,
       "open": 1
     },
