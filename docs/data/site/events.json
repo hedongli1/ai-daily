@@ -4,6 +4,39 @@
   "baselineDate": "2026-12-16",
   "events": [
     {
+      "type": "price",
+      "key": "upstage/Solar Mini 4.5",
+      "vendor": "upstage",
+      "vendorName": "Upstage",
+      "name": "Solar Mini 4.5",
+      "date": "2026-12-17",
+      "facts": {
+        "before": {
+          "in": 0.1,
+          "outCost": 0.4
+        },
+        "after": {
+          "in": 0.03,
+          "outCost": 0.12
+        }
+      },
+      "text": "输入 $0.1 → $0.03 · 输出 $0.4 → $0.12",
+      "href": "/models/solar-mini-4-5/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "date": "2026-12-17",
+      "facts": {},
+      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
       "type": "news",
       "key": null,
       "vendor": "openai",
@@ -27,6 +60,19 @@
       "text": "How Brex is testing Daybreak to speed up security reviews",
       "href": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "date": "2026-12-16",
+      "facts": {},
+      "text": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "href": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
       "external": true
     },
     {
@@ -84,14 +130,14 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · An open-source AI coding agent that lives in your terminal.",
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-python · Python client library for Mistral AI platform",
       "date": "2026-12-16",
       "facts": {},
-      "text": "qwen-code · An open-source AI coding agent that lives in your terminal.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
+      "text": "client-python · Python client library for Mistral AI platform",
+      "href": "https://github.com/mistralai/client-python/releases",
+      "source": "Mistral AI",
       "external": true
     },
     {
@@ -104,19 +150,6 @@
       "facts": {},
       "text": "mistral-common · Official inference library for pre-processing of Mistral models",
       "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-python · Python client library for Mistral AI platform",
-      "date": "2026-12-16",
-      "facts": {},
-      "text": "client-python · Python client library for Mistral AI platform",
-      "href": "https://github.com/mistralai/client-python/releases",
       "source": "Mistral AI",
       "external": true
     },

@@ -5,10 +5,10 @@
   "counts": {
     "new": 1,
     "retired": 0,
-    "price": 0,
+    "price": 1,
     "context": 0,
-    "news": 25,
-    "facts": 1,
+    "news": 26,
+    "facts": 2,
     "newsAttached": 0
   },
   "degraded": [
@@ -55,7 +55,7 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "id": "meta-llama",
@@ -78,8 +78,8 @@
   ],
   "totals": {
     "originVendors": 32,
-    "originModels": 674,
+    "originModels": 676,
     "channels": 291,
-    "allEntries": 10166
+    "allEntries": 10182
   }
 }

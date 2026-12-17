@@ -122,14 +122,6 @@
       "country": "intl"
     },
     {
-      "id": "arcee",
-      "name": "Arcee AI",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-10-17",
-      "country": "intl"
-    },
-    {
       "id": "stepfun",
       "name": "阶跃星辰",
       "n": 10,
@@ -138,11 +130,11 @@
       "country": "cn"
     },
     {
-      "id": "meta",
-      "name": "Meta",
-      "n": 8,
-      "cheapest": 0.07,
-      "latest": "2026-12-08",
+      "id": "arcee",
+      "name": "Arcee AI",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-10-17",
       "country": "intl"
     },
     {
@@ -151,6 +143,14 @@
       "n": 3,
       "cheapest": 0.10638298,
       "latest": "2026-10-17",
+      "country": "intl"
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "n": 8,
+      "cheapest": 0.07,
+      "latest": "2026-12-08",
       "country": "intl"
     },
     {
@@ -186,14 +186,6 @@
       "country": "cn"
     },
     {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "n": 4,
-      "cheapest": 1,
-      "latest": "2025-02-01",
-      "country": "intl"
-    },
-    {
       "id": "inception",
       "name": "Inception",
       "n": 4,
@@ -210,19 +202,27 @@
       "country": "cn"
     },
     {
-      "id": "cerebras",
-      "name": "Cerebras",
-      "n": 2,
-      "cheapest": 0.35,
-      "latest": "2026-08-14",
+      "id": "perplexity",
+      "name": "Perplexity",
+      "n": 4,
+      "cheapest": 1,
+      "latest": "2025-02-01",
       "country": "intl"
     },
     {
-      "id": "poolside",
-      "name": "Poolside",
+      "id": "xiaomi",
+      "name": "小米",
       "n": 3,
-      "cheapest": 0,
-      "latest": "2026-07-21",
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
+      "country": "cn"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
       "country": "intl"
     },
     {
@@ -234,20 +234,20 @@
       "country": "intl"
     },
     {
-      "id": "upstage",
-      "name": "Upstage",
+      "id": "poolside",
+      "name": "Poolside",
       "n": 3,
-      "cheapest": 0.1,
-      "latest": "2026-12-03",
+      "cheapest": 0,
+      "latest": "2026-07-21",
       "country": "intl"
     },
     {
-      "id": "xiaomi",
-      "name": "小米",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
-      "country": "cn"
+      "id": "cerebras",
+      "name": "Cerebras",
+      "n": 2,
+      "cheapest": 0.35,
+      "latest": "2026-08-14",
+      "country": "intl"
     },
     {
       "id": "longcat",
