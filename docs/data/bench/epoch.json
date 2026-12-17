@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -559,6 +559,18 @@
       }
     },
     {
+      "model": "GPT-6.3 Astra",
+      "release": "2026-12-11",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision,Audio": {
+          "n": 14,
+          "avg": 0.8335,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Qwen4-Max",
       "release": "2026-11-16",
       "nRuns": 14,
@@ -723,18 +735,6 @@
           "n": 13,
           "avg": 0.3973,
           "best": 0.8333
-        }
-      }
-    },
-    {
-      "model": "GPT-6.3 Astra",
-      "release": "2026-12-11",
-      "nRuns": 12,
-      "domains": {
-        "Language,Multimodal,Vision,Audio": {
-          "n": 12,
-          "avg": 0.864,
-          "best": 1
         }
       }
     },

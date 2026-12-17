@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "vendors": [
     {
       "id": "databricks",
@@ -74,20 +74,20 @@
       "country": "cn"
     },
     {
-      "id": "cohere",
-      "name": "Cohere",
-      "n": 16,
-      "cheapest": 0,
-      "latest": "2026-09-09",
-      "country": "intl"
-    },
-    {
       "id": "zhipuai",
       "name": "智谱 AI",
       "n": 21,
       "cheapest": 0,
       "latest": "2026-11-23",
       "country": "cn"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "n": 16,
+      "cheapest": 0,
+      "latest": "2026-09-09",
+      "country": "intl"
     },
     {
       "id": "anthropic",
@@ -106,20 +106,20 @@
       "country": "intl"
     },
     {
-      "id": "minimax",
-      "name": "MiniMax",
-      "n": 10,
-      "cheapest": 0.1494,
-      "latest": "2026-12-14",
-      "country": "cn"
-    },
-    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
       "country": "intl"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "n": 10,
+      "cheapest": 0.1494,
+      "latest": "2026-12-14",
+      "country": "cn"
     },
     {
       "id": "stepfun",
@@ -146,14 +146,6 @@
       "country": "intl"
     },
     {
-      "id": "meta",
-      "name": "Meta",
-      "n": 8,
-      "cheapest": 0.07,
-      "latest": "2026-12-08",
-      "country": "intl"
-    },
-    {
       "id": "sakana",
       "name": "Sakana AI",
       "n": 4,
@@ -162,12 +154,12 @@
       "country": "intl"
     },
     {
-      "id": "sensenova",
-      "name": "商汤科技",
-      "n": 1,
-      "cheapest": 0,
-      "latest": "2026-08-11",
-      "country": "cn"
+      "id": "meta",
+      "name": "Meta",
+      "n": 6,
+      "cheapest": 0.07,
+      "latest": "2026-12-08",
+      "country": "intl"
     },
     {
       "id": "moonshotai",
@@ -178,20 +170,20 @@
       "country": "cn"
     },
     {
+      "id": "sensenova",
+      "name": "商汤科技",
+      "n": 1,
+      "cheapest": 0,
+      "latest": "2026-08-11",
+      "country": "cn"
+    },
+    {
       "id": "bailing",
       "name": "蚂蚁百灵",
       "n": 4,
       "cheapest": 0.075,
       "latest": "2026-11-05",
       "country": "cn"
-    },
-    {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
     },
     {
       "id": "deepseek",
@@ -210,27 +202,11 @@
       "country": "intl"
     },
     {
-      "id": "xiaomi",
-      "name": "小米",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
-      "country": "cn"
-    },
-    {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 3,
-      "cheapest": 0.03,
-      "latest": "2026-12-03",
-      "country": "intl"
-    },
-    {
-      "id": "vispark",
-      "name": "Vispark",
-      "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
       "country": "intl"
     },
     {
@@ -242,12 +218,36 @@
       "country": "intl"
     },
     {
+      "id": "vispark",
+      "name": "Vispark",
+      "n": 3,
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
+      "country": "intl"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
+      "country": "intl"
+    },
+    {
       "id": "cerebras",
       "name": "Cerebras",
       "n": 2,
       "cheapest": 0.35,
       "latest": "2026-08-14",
       "country": "intl"
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
+      "country": "cn"
     },
     {
       "id": "longcat",

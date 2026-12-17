@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "board": {
     "latest": [
       {
@@ -57,10 +57,10 @@
     ],
     "mostChannels": [
       {
-        "n": "glm-5-3",
-        "name": "GLM-5.3",
+        "n": "glm-5-3-flash",
+        "name": "GLM-5.3-Flash",
         "vn": "智谱 AI",
-        "val": 139,
+        "val": 140,
         "metric": "渠道数"
       }
     ]
@@ -72,9 +72,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.864,
+      "avg": 0.8335,
       "best": 1,
-      "runs": 12
+      "runs": 14
     },
     {
       "tag": "Multimodal",
@@ -82,9 +82,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.864,
+      "avg": 0.8335,
       "best": 1,
-      "runs": 12
+      "runs": 14
     },
     {
       "tag": "Vision",
@@ -92,9 +92,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.864,
+      "avg": 0.8335,
       "best": 1,
-      "runs": 12
+      "runs": 14
     },
     {
       "tag": "Video",
@@ -112,9 +112,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.864,
+      "avg": 0.8335,
       "best": 1,
-      "runs": 12
+      "runs": 14
     },
     {
       "tag": "Speech",
