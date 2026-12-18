@@ -3,10 +3,10 @@
   "board": {
     "latest": [
       {
-        "n": "fugu-max-v2",
-        "name": "Fugu Max v2",
-        "vn": "Sakana AI",
-        "val": "2026-12-15",
+        "n": "mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "vn": "Mistral",
+        "val": "2026-12-17",
         "metric": "发布日期"
       }
     ],
@@ -72,9 +72,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8335,
+      "avg": 0.8068,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Multimodal",
@@ -82,9 +82,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8335,
+      "avg": 0.8068,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Vision",
@@ -92,9 +92,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8335,
+      "avg": 0.8068,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Video",
@@ -102,9 +102,9 @@
       "n": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vn": "谷歌",
-      "avg": 0.7412,
+      "avg": 0.7205,
       "best": 1,
-      "runs": 15
+      "runs": 16
     },
     {
       "tag": "Audio",
@@ -112,9 +112,9 @@
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
-      "avg": 0.8335,
+      "avg": 0.8068,
       "best": 1,
-      "runs": 14
+      "runs": 15
     },
     {
       "tag": "Speech",

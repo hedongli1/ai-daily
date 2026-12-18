@@ -355,11 +355,11 @@
       "name": "Claude Fable 5.1"
     },
     "claude-fable-5-2": {
-      "runs": 16,
+      "runs": 17,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 16,
-          "avg": 0.7191,
+          "n": 17,
+          "avg": 0.6992,
           "best": 1
         }
       },
@@ -451,11 +451,11 @@
       "name": "Claude Opus 5"
     },
     "claude-opus-5-5": {
-      "runs": 17,
+      "runs": 18,
       "domains": {
         "Language": {
-          "n": 17,
-          "avg": 0.6416,
+          "n": 18,
+          "avg": 0.62,
           "best": 1
         }
       },
@@ -583,11 +583,11 @@
       "name": "Gemini 3.5 Flash-Lite"
     },
     "gemini-3-7-flash": {
-      "runs": 9,
+      "runs": 10,
       "domains": {
         "Language,Audio,Video,Multimodal": {
-          "n": 9,
-          "avg": 0.6002,
+          "n": 10,
+          "avg": 0.5609,
           "best": 0.9722
         }
       },
@@ -751,11 +751,11 @@
       "name": "GPT-5.6 Terra"
     },
     "gpt-6-1-sol": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 15,
-          "avg": 0.6314,
+          "n": 16,
+          "avg": 0.6013,
           "best": 1
         }
       },
@@ -763,11 +763,11 @@
       "name": "GPT-6.1 Sol"
     },
     "gpt-6-1-terra": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 15,
-          "avg": 0.6282,
+          "n": 16,
+          "avg": 0.6013,
           "best": 1
         }
       },
@@ -775,11 +775,11 @@
       "name": "GPT-6.1 Terra"
     },
     "gpt-6-astra": {
-      "runs": 22,
+      "runs": 23,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 22,
-          "avg": 0.7257,
+          "n": 23,
+          "avg": 0.703,
           "best": 1
         }
       },
@@ -847,11 +847,11 @@
       "name": "Grok 4.7"
     },
     "gemini-4-carbon": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 14,
-          "avg": 0.6613,
+          "n": 15,
+          "avg": 0.6381,
           "best": 1
         }
       },
@@ -871,11 +871,11 @@
       "name": "Gemini 4 Hydrogen"
     },
     "gemini-4-neon": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision,Audio,Video": {
-          "n": 15,
-          "avg": 0.7412,
+          "n": 16,
+          "avg": 0.7205,
           "best": 1
         }
       },
@@ -883,11 +883,11 @@
       "name": "Gemini 4 Neon"
     },
     "gpt-6-2-astra": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Vision,Multimodal": {
-          "n": 15,
-          "avg": 0.7415,
+          "n": 16,
+          "avg": 0.7162,
           "best": 1
         }
       },
@@ -895,11 +895,11 @@
       "name": "GPT-6.2 Astra"
     },
     "gpt-6-2-sol": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 15,
-          "avg": 0.6544,
+          "n": 16,
+          "avg": 0.628,
           "best": 1
         }
       },
@@ -1147,11 +1147,11 @@
       "name": "GPT-5.4 Pro"
     },
     "gpt-6-3-astra": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision,Audio": {
-          "n": 14,
-          "avg": 0.8335,
+          "n": 15,
+          "avg": 0.8068,
           "best": 1
         }
       },

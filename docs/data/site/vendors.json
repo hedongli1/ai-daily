@@ -60,17 +60,25 @@
     {
       "id": "mistral",
       "name": "Mistral",
-      "n": 17,
+      "n": 19,
       "cheapest": 0.1,
-      "latest": "2026-10-05",
+      "latest": "2026-12-17",
       "country": "intl"
     },
     {
       "id": "volcengine",
       "name": "字节跳动",
-      "n": 12,
+      "n": 14,
       "cheapest": 0.02969,
       "latest": "2026-12-15",
+      "country": "cn"
+    },
+    {
+      "id": "zhipuai",
+      "name": "智谱 AI",
+      "n": 21,
+      "cheapest": 0,
+      "latest": "2026-11-23",
       "country": "cn"
     },
     {
@@ -80,14 +88,6 @@
       "cheapest": 0,
       "latest": "2026-09-09",
       "country": "intl"
-    },
-    {
-      "id": "zhipuai",
-      "name": "智谱 AI",
-      "n": 21,
-      "cheapest": 0,
-      "latest": "2026-11-23",
-      "country": "cn"
     },
     {
       "id": "anthropic",
@@ -154,6 +154,14 @@
       "country": "cn"
     },
     {
+      "id": "sakana",
+      "name": "Sakana AI",
+      "n": 4,
+      "cheapest": 0.95,
+      "latest": "2026-12-15",
+      "country": "intl"
+    },
+    {
       "id": "meta",
       "name": "Meta",
       "n": 6,
@@ -170,36 +178,12 @@
       "country": "cn"
     },
     {
-      "id": "sakana",
-      "name": "Sakana AI",
-      "n": 4,
-      "cheapest": 0.95,
-      "latest": "2026-12-15",
-      "country": "intl"
-    },
-    {
       "id": "bailing",
       "name": "蚂蚁百灵",
       "n": 4,
       "cheapest": 0.075,
       "latest": "2026-11-05",
       "country": "cn"
-    },
-    {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
-    },
-    {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "n": 4,
-      "cheapest": 1,
-      "latest": "2025-02-01",
-      "country": "intl"
     },
     {
       "id": "deepseek",
@@ -210,11 +194,19 @@
       "country": "cn"
     },
     {
-      "id": "vispark",
-      "name": "Vispark",
-      "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
+      "id": "perplexity",
+      "name": "Perplexity",
+      "n": 4,
+      "cheapest": 1,
+      "latest": "2025-02-01",
+      "country": "intl"
+    },
+    {
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
       "country": "intl"
     },
     {
@@ -226,19 +218,27 @@
       "country": "cn"
     },
     {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 3,
-      "cheapest": 0.03,
-      "latest": "2026-12-03",
-      "country": "intl"
-    },
-    {
       "id": "cerebras",
       "name": "Cerebras",
       "n": 2,
       "cheapest": 0.35,
       "latest": "2026-08-14",
+      "country": "intl"
+    },
+    {
+      "id": "vispark",
+      "name": "Vispark",
+      "n": 3,
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
+      "country": "intl"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
       "country": "intl"
     },
     {

@@ -2,12 +2,39 @@
   "date": "2026-12-18",
   "timeline": [
     {
+      "n": "mistral-5-nano",
+      "name": "Mistral 5 Nano",
+      "vn": "Mistral",
+      "rel": "2026-12-17",
+      "ctx": 1048576,
+      "in": 0.105,
+      "open": 1
+    },
+    {
+      "n": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "vn": "Mistral",
+      "rel": "2026-12-17",
+      "ctx": 1048576,
+      "in": 0.21,
+      "open": 1
+    },
+    {
       "n": "seed-2-2-turbo",
       "name": "Seed 2.2 Turbo",
       "vn": "字节跳动",
       "rel": "2026-12-15",
       "ctx": 1048576,
       "in": 0.44765,
+      "open": 0
+    },
+    {
+      "n": "coze-2-2-turbo",
+      "name": "Coze 2.2 Turbo",
+      "vn": "字节跳动",
+      "rel": "2026-12-15",
+      "ctx": 1048576,
+      "in": 0.44689,
       "open": 0
     },
     {
@@ -1700,6 +1727,15 @@
       "rel": "2026-04-02",
       "ctx": 1000000,
       "in": 0.276,
+      "open": 0
+    },
+    {
+      "n": "seed-character-251128",
+      "name": "Seed Character 251128",
+      "vn": "字节跳动",
+      "rel": "2026-04-01",
+      "ctx": 131072,
+      "in": 0.11917,
       "open": 0
     },
     {
