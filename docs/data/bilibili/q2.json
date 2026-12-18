@@ -1,147 +1,287 @@
 {
  "query": "多模态大模型",
  "order": "pubdate",
- "fetchedAt": "2026-12-15T07:11:35.599Z",
+ "fetchedAt": "2026-12-18T23:49:02.383Z",
  "rows": [
   {
-   "title": "GPT6.3评分很高？吉姆：还是不如Fable",
+   "title": "【2861期】视频自动剪辑+爆款复刻+批量投喂训练+AI记忆学习！内置本地/云端多模态AI大模型，只需把图片或者视频、口播录音丢进来，就能自动剪辑成片",
    "up": "",
-   "play": 3,
+   "play": 1296,
+   "pub": "2026/12/18",
+   "bvid": "BV1xLUizUEYw"
+  },
+  {
+   "title": "【2027最新】Qwen3-VL微调实战：视觉编码+数据清洗+LoRA训练一次讲透｜多模态｜SFT｜码士集团 AI大模型",
+   "up": "",
+   "play": 54,
+   "pub": "2026/12/18",
+   "bvid": "BV1bwUezSEab"
+  },
+  {
+   "title": "2027吃透LLM与Agent面试系统教程｜底层原理｜RAG/微调/Agent/多模态工程｜面试刷题+项目深挖，Java转大模型开发面试必看！",
+   "up": "",
+   "play": 155,
+   "pub": "2026/12/18",
+   "bvid": "BV1C9UazTEAB"
+  },
+  {
+   "title": "【Frontier AI · F11】多模态视觉表征与统一架构边界：VQ 坍缩、动态 M-RoPE 与梯度撕裂",
+   "up": "",
+   "play": 4,
+   "pub": "2026/12/18",
+   "bvid": "BV19uUhz7EYr"
+  },
+  {
+   "title": "陈鹤天：从生成式AI到交互式AI_实时多模态大模型的产业机遇与应用实践_vidu 1217",
+   "up": "",
+   "play": 0,
+   "pub": "2026/12/18",
+   "bvid": "BV1eKUhzJECV"
+  },
+  {
+   "title": "微信开源多模态嵌入模型",
+   "up": "",
+   "play": 477,
+   "pub": "2026/12/18",
+   "bvid": "BV1orCXzTEru"
+  },
+  {
+   "title": "【AI动态】谷歌首发全双工语音大模型，混元图像3.5上线",
+   "up": "",
+   "play": 102,
+   "pub": "2026/12/17",
+   "bvid": "BV1iRUxz3Ebt"
+  },
+  {
+   "title": "【中字】海外博主实测Step 5，能力跃升有多强",
+   "up": "",
+   "play": 11,
+   "pub": "2026/12/17",
+   "bvid": "BV12ymZz5Ew6"
+  },
+  {
+   "title": "【中字】海外博主实测MiniMax M4，开源模型登顶？",
+   "up": "",
+   "play": 119,
+   "pub": "2026/12/17",
+   "bvid": "BV1CUmZzrEk3"
+  },
+  {
+   "title": "火山多模态全家桶，到底更新了哪些实用能力",
+   "up": "",
+   "play": 119,
+   "pub": "2026/12/17",
+   "bvid": "BV1GamZzWEDf"
+  },
+  {
+   "title": "一张没 GPS 的梯田照片，GPT-6.3 Astra 用 5 分 58 秒找到了哪里？",
+   "up": "",
+   "play": 346,
+   "pub": "2026/12/17",
+   "bvid": "BV16XmdzcEaA"
+  },
+  {
+   "title": "【GPT 6.3 Astra 实测盘点】从静音读唇语到盖杯猜骰子，AI已开始用声音+动作补全视觉盲区",
+   "up": "",
+   "play": 81,
+   "pub": "2026/12/17",
+   "bvid": "BV1fZmZzvE91"
+  },
+  {
+   "title": "Transformer跑不动的多模态特征融合，Mamba换上去这样改，一区真的够",
+   "up": "",
+   "play": 219,
+   "pub": "2026/12/17",
+   "bvid": "BV1JJmUz6ENW"
+  },
+  {
+   "title": "24天重做一次旗舰：OpenAI GPT-6.3 Astra 改了什么",
+   "up": "",
+   "play": 121,
+   "pub": "2026/12/17",
+   "bvid": "BV1VUmozXE4U"
+  },
+  {
+   "title": "多模态时代详解：AI 从读文字到看世界，中间还差什么",
+   "up": "",
+   "play": 111,
+   "pub": "2026/12/17",
+   "bvid": "BV1MdmRzgEYK"
+  },
+  {
+   "title": "浙大博一学生称“彻底解决JEPA”，杨立昆发了个👀，多模态时代到底指什么",
+   "up": "",
+   "play": 147,
+   "pub": "2026/12/17",
+   "bvid": "BV1fLmdzxE3i"
+  },
+  {
+   "title": "火山引擎总裁谭待：大模型终局是多模态模型协同",
+   "up": "",
+   "play": 16,
+   "pub": "2026/12/17",
+   "bvid": "BV1xVmXzcE1J"
+  },
+  {
+   "title": "突发, Google 发布 Gemini Live Duplex 1模型, 效果如何?",
+   "up": "",
+   "play": 787,
+   "pub": "2026/12/16",
+   "bvid": "BV1TQmDz4EbJ"
+  },
+  {
+   "title": "【AI Infra·04】推理优化与多模态实战：vLLM、VLA/视频五大武器、FP64 校验与昇腾 A3",
+   "up": "",
+   "play": 35,
+   "pub": "2026/12/16",
+   "bvid": "BV1CYmSzSEp8"
+  },
+  {
+   "title": "只拍到手，GPT 6.3 Astra怎么知道你写了啥｜《听笔猜字》",
+   "up": "",
+   "play": 510,
+   "pub": "2026/12/16",
+   "bvid": "BV1kBmSzjEAQ"
+  },
+  {
+   "title": "0成本，操作简单，一张图片变成一条视频",
+   "up": "",
+   "play": 173,
+   "pub": "2026/12/16",
+   "bvid": "BV12bmSzpEcD"
+  },
+  {
+   "title": "Star超2.3万的开源智能体平台MaxKB V3.0来了：三大升级一次看懂",
+   "up": "",
+   "play": 352,
+   "pub": "2026/12/16",
+   "bvid": "BV11xmmz2EFc"
+  },
+  {
+   "title": "【多模态情感分析】不愧是2027最好出论文创新点方向！1小时带你从论文精读+代码复现，全篇通俗易懂！看完轻松搞定论文创新点！AI/多模态大模型/情感分析/NLP",
+   "up": "",
+   "play": 739,
+   "pub": "2026/12/16",
+   "bvid": "BV18FmUzWEXL"
+  },
+  {
+   "title": "机构闭门会议：大模型多模态能力跃迁，具身智能测评显著突破",
+   "up": "",
+   "play": 15,
+   "pub": "2026/12/16",
+   "bvid": "BV1BCmmzNEMR"
+  },
+  {
+   "title": "GPT Astra 6.3的新技能，只能说太离谱了",
+   "up": "",
+   "play": 296,
+   "pub": "2026/12/16",
+   "bvid": "BV1xTmUzUEGf"
+  },
+  {
+   "title": "GPT-6.3 Astra发布：长任务执行、多模态理解与专业能力全面升级",
+   "up": "",
+   "play": 134,
+   "pub": "2026/12/16",
+   "bvid": "BV1KDmUzJE5d"
+  },
+  {
+   "title": "LangChain✚Qwen3大模型私有化部署全流程：本地搭建、知识库、应用开发实战！（AI大模型/码士集团）",
+   "up": "",
+   "play": 614,
+   "pub": "2026/12/16",
+   "bvid": "BV1q6m1zbENX"
+  },
+  {
+   "title": "GPT_6.3_Astra：什么叫你说 DAW MCP 和耳朵多模态都是屎山代码啊喂！",
+   "up": "",
+   "play": 525,
+   "pub": "2026/12/16",
+   "bvid": "BV1p3m2zMEMd"
+  },
+  {
+   "title": "面试官问：百页财报PDF塞进RAG就全串行胡说，跨页表和图表怎么救回来？-码士集团AI大模型",
+   "up": "",
+   "play": 595,
+   "pub": "2026/12/16",
+   "bvid": "BV1vKmmzhEvG"
+  },
+  {
+   "title": "实力炸裂！DeepSeek-V4.1-Flash-1214 多模态 AI 大模型一键本地部署｜ 7480 亿参数，100 万上下文，支持图片识别！",
+   "up": "",
+   "play": 4971,
+   "pub": "2026/12/16",
+   "bvid": "BV1VTUMznEZA"
+  },
+  {
+   "title": "【JEPA技术突破深度解析】引爆AI 圈的JEPA 是什么？浙大博士号称彻底解决 JEPA！多模态、具身智能新路线，这次是真突破吗？",
+   "up": "",
+   "play": 4628,
    "pub": "2026/12/15",
-   "bvid": "BV1x5UPzFELW"
+   "bvid": "BV1DRUMz7E7o"
   },
   {
-   "title": "【30分钟极速通关】多模态大模型项目开发：打通文本 / 图像 / 音频 / 视频全模态",
+   "title": "[双语]斯坦福CS193T：AI调用计费、多模态能耗差异与API密钥安全指南 Stanford Online 2026-11-19",
    "up": "",
-   "play": 2,
+   "play": 76,
    "pub": "2026/12/15",
-   "bvid": "BV1AAUNz4ESv"
+   "bvid": "BV1nfUuzeExP"
   },
   {
-   "title": "这次提升有点猛！DeepSeek Flash 1214 实测，最期待的 Pro 版终于有盼头了？",
+   "title": "开源通用大模型是什么？拆开这七个字，讲清参数、多模态、小模型和商用许可",
    "up": "",
-   "play": 1583,
+   "play": 119,
    "pub": "2026/12/15",
-   "bvid": "BV1TGUPzhEz6"
+   "bvid": "BV1DoUgz9EvA"
   },
   {
-   "title": "【中配】9亿样本实测：Goodview训练如何让图像和文本模型对齐",
+   "title": "EP.955｜【arXiv 2026】VideoLedger：索引即记忆",
    "up": "",
-   "play": 10,
-   "pub": "2026/12/14",
-   "bvid": "BV1VZUczAEME"
+   "play": 26,
+   "pub": "2026/12/15",
+   "bvid": "BV1u5UMz1EL6"
   },
   {
-   "title": "社区说｜端云协同多模态 AI 智能体实战：构建单次低于 $0.02 的隐私优先智慧教室",
-   "up": "",
-   "play": 109,
-   "pub": "2026/12/14",
-   "bvid": "BV1H7UFzrEsd"
-  },
-  {
-   "title": "JEPA,世界模型是什么？#JEPA #世界模型 #杨立昆 #人工智能 #大模型 #具身智能 #机器人 #深度学习 #机器学习 #多模态 #硬核科普 #科技吃瓜",
-   "up": "",
-   "play": 179,
-   "pub": "2026/12/14",
-   "bvid": "BV15YUFzhE1P"
-  },
-  {
-   "title": "OpenVLHarness：让多模态大模型在视觉空间中基于证据思考与编程",
-   "up": "",
-   "play": 306,
-   "pub": "2026/12/14",
-   "bvid": "BV1U6C9zoEMx"
-  },
-  {
-   "title": "纯 Rust 零 Python！多模态推理引擎 Tensa 实测：7 大模型一体，A100 跑赢 vLLM",
-   "up": "",
-   "play": 1323,
-   "pub": "2026/12/14",
-   "bvid": "BV1mVCDzmEE7"
-  },
-  {
-   "title": "【极致中英】2026最新版！斯坦福CS336：从零开始构建大模型！",
-   "up": "",
-   "play": 203,
-   "pub": "2026/12/14",
-   "bvid": "BV1zqCRzmE75"
-  },
-  {
-   "title": "000036-基于YOLO26与多模态大模型的果蔬病害检测与预警系统｜尺度匹配Grad-CAM、AI农艺处方",
-   "up": "",
-   "play": 151,
-   "pub": "2026/12/14",
-   "bvid": "BV114CRzsEzA"
-  },
-  {
-   "title": "【中英字幕完结】斯坦福CS336：从零开始构建大模型 | 2026年最新课程",
-   "up": "",
-   "play": 288,
-   "pub": "2026/12/14",
-   "bvid": "BV1dACXzAEED"
-  },
-  {
-   "title": "大模型：语言模型和多模态模型融合将构建强大护城河2026.12.08（股市有风险，投资需谨慎）",
-   "up": "",
-   "play": 763,
-   "pub": "2026/12/14",
-   "bvid": "BV1v4C9ziEFq"
-  },
-  {
-   "title": "GPT-6.3 Astra重磅更新！对标Opus5.5实现反超，3倍用量+25%提速，不再龙言龙语。原生支持音视频理解，不用抽帧转文本，多模态能力再上一个台阶。",
-   "up": "",
-   "play": 433,
-   "pub": "2026/12/14",
-   "bvid": "BV16VC9zLEhd"
-  },
-  {
-   "title": "通义千问新作Qwen-SVG发布！用纯代码统一文/图/音三模态生成，彻底消除多模态语义鸿沟 【多模态大模型】【通义千问】",
+   "title": "EP.958｜【arXiv 2026】截图还是文本记忆？",
    "up": "",
    "play": 41,
-   "pub": "2026/12/14",
-   "bvid": "BV1BaCDzvEi1"
+   "pub": "2026/12/15",
+   "bvid": "BV15PUMzpEUu"
   },
   {
-   "title": "【大模型微调策略 LoRA】Linear + LoRA 代码实现",
+   "title": "【2026秋季全球午餐会第8期】把“慢而强”蒸馏成“快而强”  —— 广义蒸馏视角下的多模态大模型后训练",
    "up": "",
-   "play": 600,
-   "pub": "2026/12/14",
-   "bvid": "BV17jCQzvEV1"
+   "play": 80,
+   "pub": "2026/12/15",
+   "bvid": "BV12cUuzVEvL"
   },
   {
-   "title": "【中配】1.09亿参数模型竟击败720亿参数大模型？JEPA架构的数学胜利",
+   "title": "1214建模大肥鱼的能力",
    "up": "",
-   "play": 1150,
-   "pub": "2026/12/14",
-   "bvid": "BV1sACQz5EA6"
+   "play": 173,
+   "pub": "2026/12/15",
+   "bvid": "BV19tUuzREoy"
   },
   {
-   "title": "GPT-6.3 Astra或许是迄今最强模型",
+   "title": "关掉原声只看口型！实测GPT-6.3无声唇语反推中文方言，连电影名场面都读出来了",
    "up": "",
-   "play": 55,
-   "pub": "2026/12/13",
-   "bvid": "BV1RFCDz4EMS"
+   "play": 48610,
+   "pub": "2026/12/15",
+   "bvid": "BV1zjUuzAE9D"
   },
   {
-   "title": "恭喜 GPT-6.3 Astra 重回第一梯队！三大模型手绘还原大比拼，多模态的威力开始显现",
+   "title": "000038-当鲜花商城接上多模态大模型：图搜花、保鲜预测、贺卡生成一次看全",
    "up": "",
-   "play": 934,
-   "pub": "2026/12/13",
-   "bvid": "BV1EFCCz5ExG"
+   "play": 171,
+   "pub": "2026/12/15",
+   "bvid": "BV16bUKztEBu"
   },
   {
-   "title": "实测权重空间编程真实边界：小多模态模型直接改权重到底能做到什么程度？【多模态大模型】【权重编辑】【论文解读】",
+   "title": "一句话走进去：阿里的世界模型，1 秒回应，3 分钟不中断",
    "up": "",
-   "play": 71,
-   "pub": "2026/12/12",
-   "bvid": "BV1wXyNzEEKC"
-  },
-  {
-   "title": "GPT-6.3 Astra诗兴大发，即兴创作《风暴之前》，我已眩晕瘫坐！",
-   "up": "",
-   "play": 15360,
-   "pub": "2026/12/12",
-   "bvid": "BV1gUywzWEU4"
+   "play": 108,
+   "pub": "2026/12/15",
+   "bvid": "BV1oBUKznEZv"
   }
  ]
 }

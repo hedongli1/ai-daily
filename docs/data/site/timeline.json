@@ -1,6 +1,33 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "timeline": [
+    {
+      "n": "stepaudio-3-chat",
+      "name": "StepAudio 3 Chat",
+      "vn": "阶跃星辰",
+      "rel": "2026-12-18",
+      "ctx": 0,
+      "in": 0.5,
+      "open": 0
+    },
+    {
+      "n": "longcat-2-6-flash-preview",
+      "name": "LongCat-2.6-Flash-Preview",
+      "vn": "美团 LongCat",
+      "rel": "2026-12-18",
+      "ctx": 1048576,
+      "in": null,
+      "open": 0
+    },
+    {
+      "n": "gemini-helium",
+      "name": "Gemini Helium",
+      "vn": "谷歌",
+      "rel": "2026-12-18",
+      "ctx": 1048576,
+      "in": 1.5,
+      "open": 0
+    },
     {
       "n": "mistral-5-nano",
       "name": "Mistral 5 Nano",
@@ -23,7 +50,7 @@
       "n": "seed-2-2-turbo",
       "name": "Seed 2.2 Turbo",
       "vn": "字节跳动",
-      "rel": "2026-12-15",
+      "rel": "2026-12-16",
       "ctx": 1048576,
       "in": 0.44765,
       "open": 0
@@ -32,7 +59,7 @@
       "n": "coze-2-2-turbo",
       "name": "Coze 2.2 Turbo",
       "vn": "字节跳动",
-      "rel": "2026-12-15",
+      "rel": "2026-12-16",
       "ctx": 1048576,
       "in": 0.44689,
       "open": 0
@@ -2720,15 +2747,6 @@
       "open": 0
     },
     {
-      "n": "flux-1-kontext-dev",
-      "name": "FLUX.1-Kontext-dev",
-      "vn": "英伟达",
-      "rel": "2025-05-29",
-      "ctx": 0,
-      "in": 0,
-      "open": 1
-    },
-    {
       "n": "deepseek-r1-0528",
       "name": "siliconflow/deepseek-r1-0528",
       "vn": "阿里云",
@@ -2969,24 +2987,6 @@
       "rel": "2024-08-30",
       "ctx": 128000,
       "in": 0.15,
-      "open": 1
-    },
-    {
-      "n": "flux-1-schnell",
-      "name": "FLUX.1-schnell",
-      "vn": "英伟达",
-      "rel": "2024-08-01",
-      "ctx": 0,
-      "in": 0,
-      "open": 1
-    },
-    {
-      "n": "flux-1-dev",
-      "name": "FLUX.1-dev",
-      "vn": "英伟达",
-      "rel": "2024-08-01",
-      "ctx": 0,
-      "in": 0,
       "open": 1
     },
     {
