@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "timeline": [
     {
       "n": "stepaudio-3-chat",
@@ -969,7 +969,7 @@
       "name": "Nemotron 3.5 Lightning 30B A3B",
       "vn": "英伟达",
       "rel": "2026-08-11",
-      "ctx": 262144,
+      "ctx": 1048576,
       "in": 0,
       "open": 1
     },
@@ -2405,15 +2405,6 @@
       "open": 0
     },
     {
-      "n": "streampetr",
-      "name": "streampetr",
-      "vn": "英伟达",
-      "rel": "2025-11-13",
-      "ctx": 128000,
-      "in": 0,
-      "open": 1
-    },
-    {
       "n": "gpt-5-1",
       "name": "GPT-5.1",
       "vn": "OpenAI",
@@ -2837,24 +2828,6 @@
       "open": 1
     },
     {
-      "n": "sparsedrive",
-      "name": "sparsedrive",
-      "vn": "英伟达",
-      "rel": "2025-03-18",
-      "ctx": 128000,
-      "in": 0,
-      "open": 1
-    },
-    {
-      "n": "bevformer",
-      "name": "bevformer",
-      "vn": "英伟达",
-      "rel": "2025-03-18",
-      "ctx": 128000,
-      "in": 0,
-      "open": 1
-    },
-    {
       "n": "command-a",
       "name": "Command A",
       "vn": "Cohere",
@@ -3053,15 +3026,6 @@
       "open": 0
     },
     {
-      "n": "paligemma",
-      "name": "paligemma",
-      "vn": "英伟达",
-      "rel": "2024-05-14",
-      "ctx": 8192,
-      "in": 0,
-      "open": 1
-    },
-    {
       "n": "gpt-4o",
       "name": "GPT-4o",
       "vn": "OpenAI",
@@ -3159,15 +3123,6 @@
       "ctx": 8000,
       "in": 0.1,
       "open": 0
-    },
-    {
-      "n": "whisper-large-v3",
-      "name": "Whisper Large v3",
-      "vn": "英伟达",
-      "rel": "2023-11-06",
-      "ctx": 448,
-      "in": 0,
-      "open": 1
     },
     {
       "n": "text-embedding-ada-002",

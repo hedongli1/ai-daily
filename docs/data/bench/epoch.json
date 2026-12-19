@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -787,6 +787,18 @@
       }
     },
     {
+      "model": "Tencent Hy4",
+      "release": "2026-11-04",
+      "nRuns": 11,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 11,
+          "avg": 0.5858,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Qwen3.7-Max",
       "release": "2026-05-19",
       "nRuns": 11,
@@ -879,18 +891,6 @@
           "n": 10,
           "avg": 0.5609,
           "best": 0.9722
-        }
-      }
-    },
-    {
-      "model": "Tencent Hy4",
-      "release": "2026-11-04",
-      "nRuns": 10,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 10,
-          "avg": 0.5977,
-          "best": 1
         }
       }
     },
