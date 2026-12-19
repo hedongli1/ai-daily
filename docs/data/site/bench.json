@@ -43,11 +43,11 @@
       "name": "GLM-5.3-Flash"
     },
     "glm-5-4": {
-      "runs": 8,
+      "runs": 9,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 8,
-          "avg": 0.5486,
+          "n": 9,
+          "avg": 0.495,
           "best": 0.9722
         }
       },
@@ -79,11 +79,11 @@
       "name": "DeepSeek-V4-Pro"
     },
     "deepseek-v4-1-flash": {
-      "runs": 9,
+      "runs": 10,
       "domains": {
         "Language,Vision,Multimodal": {
-          "n": 9,
-          "avg": 0.5721,
+          "n": 10,
+          "avg": 0.522,
           "best": 0.9833
         }
       },
@@ -163,11 +163,11 @@
       "name": "Kimi K3"
     },
     "kimi-k3-1-pro": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 14,
-          "avg": 0.4694,
+          "n": 15,
+          "avg": 0.4462,
           "best": 1
         }
       },
@@ -295,11 +295,11 @@
       "name": "Qwen4-35B-A3B"
     },
     "qwen4-max": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 14,
-          "avg": 0.4306,
+          "n": 15,
+          "avg": 0.4051,
           "best": 1
         }
       },
@@ -319,11 +319,11 @@
       "name": "DeepSeek-V3.2"
     },
     "deepseek-v4-pro-0813": {
-      "runs": 8,
+      "runs": 9,
       "domains": {
         "Language": {
-          "n": 8,
-          "avg": 0.5711,
+          "n": 9,
+          "avg": 0.515,
           "best": 0.9861
         }
       },
@@ -379,11 +379,11 @@
       "name": "Claude Haiku 4.5"
     },
     "claude-haiku-5-5": {
-      "runs": 13,
+      "runs": 14,
       "domains": {
         "Language,Vision": {
-          "n": 13,
-          "avg": 0.5749,
+          "n": 14,
+          "avg": 0.545,
           "best": 0.9889
         }
       },
@@ -427,11 +427,11 @@
       "name": "Claude Opus 4.7"
     },
     "claude-opus-4-8": {
-      "runs": 22,
+      "runs": 23,
       "domains": {
         "Language": {
-          "n": 22,
-          "avg": 0.5507,
+          "n": 23,
+          "avg": 0.5324,
           "best": 0.9833
         }
       },
@@ -487,11 +487,11 @@
       "name": "Claude Sonnet 5"
     },
     "claude-sonnet-5-5": {
-      "runs": 13,
+      "runs": 14,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 13,
-          "avg": 0.55,
+          "n": 14,
+          "avg": 0.5249,
           "best": 1
         }
       },
@@ -631,11 +631,11 @@
       "name": "GPT-5.1"
     },
     "gpt-5-2": {
-      "runs": 43,
+      "runs": 44,
       "domains": {
         "(未标注)": {
-          "n": 43,
-          "avg": 0.4291,
+          "n": 44,
+          "avg": 0.4219,
           "best": 0.9611
         }
       },
@@ -655,11 +655,11 @@
       "name": "GPT-5.3 Codex"
     },
     "gpt-5-4": {
-      "runs": 32,
+      "runs": 33,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 32,
-          "avg": 0.5361,
+          "n": 33,
+          "avg": 0.5232,
           "best": 0.9778
         }
       },
@@ -691,11 +691,11 @@
       "name": "GPT-5.4 Nano"
     },
     "gpt-5-5": {
-      "runs": 27,
+      "runs": 28,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 27,
-          "avg": 0.5024,
+          "n": 28,
+          "avg": 0.4893,
           "best": 1
         }
       },
@@ -727,11 +727,11 @@
       "name": "GPT-5.6 Luna"
     },
     "gpt-5-6-sol": {
-      "runs": 24,
+      "runs": 25,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 24,
-          "avg": 0.5784,
+          "n": 25,
+          "avg": 0.5609,
           "best": 1
         }
       },
@@ -799,11 +799,11 @@
       "name": "GPT-6 Luna"
     },
     "gpt-6-sol": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 15,
-          "avg": 0.522,
+          "n": 16,
+          "avg": 0.4977,
           "best": 1
         }
       },
@@ -823,11 +823,11 @@
       "name": "gpt-oss-20b"
     },
     "grok-4-6": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 15,
-          "avg": 0.5456,
+          "n": 16,
+          "avg": 0.5155,
           "best": 0.9917
         }
       },
@@ -835,11 +835,11 @@
       "name": "Grok 4.6"
     },
     "grok-4-7": {
-      "runs": 10,
+      "runs": 11,
       "domains": {
         "Language": {
-          "n": 10,
-          "avg": 0.4621,
+          "n": 11,
+          "avg": 0.4264,
           "best": 0.9806
         }
       },
@@ -859,11 +859,11 @@
       "name": "Gemini 4 Carbon"
     },
     "gemini-4-hydrogen": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Multimodal,Vision,Audio,Video": {
-          "n": 14,
-          "avg": 0.5673,
+          "n": 15,
+          "avg": 0.5466,
           "best": 1
         }
       },

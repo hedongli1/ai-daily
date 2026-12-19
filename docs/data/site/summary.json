@@ -5,10 +5,10 @@
   "counts": {
     "new": 3,
     "retired": 3,
-    "price": 0,
+    "price": 5,
     "context": 0,
-    "news": 19,
-    "facts": 6,
+    "news": 21,
+    "facts": 11,
     "newsAttached": 0
   },
   "degraded": [
@@ -49,7 +49,7 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     {
       "id": "QwenLM",
@@ -80,6 +80,6 @@
     "originVendors": 32,
     "originModels": 681,
     "channels": 291,
-    "allEntries": 10275
+    "allEntries": 10311
   }
 }

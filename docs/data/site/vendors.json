@@ -74,20 +74,20 @@
       "country": "cn"
     },
     {
-      "id": "zhipuai",
-      "name": "智谱 AI",
-      "n": 21,
-      "cheapest": 0,
-      "latest": "2026-11-23",
-      "country": "cn"
-    },
-    {
       "id": "cohere",
       "name": "Cohere",
       "n": 16,
       "cheapest": 0,
       "latest": "2026-09-09",
       "country": "intl"
+    },
+    {
+      "id": "zhipuai",
+      "name": "智谱 AI",
+      "n": 21,
+      "cheapest": 0,
+      "latest": "2026-11-23",
+      "country": "cn"
     },
     {
       "id": "anthropic",
@@ -106,20 +106,20 @@
       "country": "intl"
     },
     {
-      "id": "xai",
-      "name": "xAI",
-      "n": 10,
-      "cheapest": 1.25,
-      "latest": "2026-10-01",
-      "country": "intl"
-    },
-    {
       "id": "minimax",
       "name": "MiniMax",
       "n": 10,
       "cheapest": 0.1494,
       "latest": "2026-12-14",
       "country": "cn"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "n": 10,
+      "cheapest": 1.25,
+      "latest": "2026-10-01",
+      "country": "intl"
     },
     {
       "id": "stepfun",
@@ -162,20 +162,20 @@
       "country": "intl"
     },
     {
-      "id": "sakana",
-      "name": "Sakana AI",
-      "n": 4,
-      "cheapest": 0.95,
-      "latest": "2026-12-15",
-      "country": "intl"
-    },
-    {
       "id": "moonshotai",
       "name": "月之暗面",
       "n": 6,
       "cheapest": 0.9711,
       "latest": "2026-10-23",
       "country": "cn"
+    },
+    {
+      "id": "sakana",
+      "name": "Sakana AI",
+      "n": 4,
+      "cheapest": 0.95,
+      "latest": "2026-12-15",
+      "country": "intl"
     },
     {
       "id": "bailing",
@@ -194,14 +194,6 @@
       "country": "intl"
     },
     {
-      "id": "deepseek",
-      "name": "DeepSeek",
-      "n": 4,
-      "cheapest": 0.15,
-      "latest": "2026-12-14",
-      "country": "cn"
-    },
-    {
       "id": "inception",
       "name": "Inception",
       "n": 4,
@@ -210,12 +202,12 @@
       "country": "intl"
     },
     {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 3,
-      "cheapest": 0.03,
-      "latest": "2026-12-03",
-      "country": "intl"
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "n": 4,
+      "cheapest": 0.15,
+      "latest": "2026-12-14",
+      "country": "cn"
     },
     {
       "id": "xiaomi",
@@ -224,22 +216,6 @@
       "cheapest": 0.14,
       "latest": "2026-09-22",
       "country": "cn"
-    },
-    {
-      "id": "vispark",
-      "name": "Vispark",
-      "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
-      "country": "intl"
-    },
-    {
-      "id": "poolside",
-      "name": "Poolside",
-      "n": 3,
-      "cheapest": 0,
-      "latest": "2026-07-21",
-      "country": "intl"
     },
     {
       "id": "cerebras",
@@ -256,6 +232,30 @@
       "cheapest": 0.3,
       "latest": "2026-12-18",
       "country": "cn"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
+      "country": "intl"
+    },
+    {
+      "id": "vispark",
+      "name": "Vispark",
+      "n": 3,
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
+      "country": "intl"
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "n": 3,
+      "cheapest": 0,
+      "latest": "2026-07-21",
+      "country": "intl"
     }
   ]
 }
