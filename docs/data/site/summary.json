@@ -7,7 +7,7 @@
     "retired": 5,
     "price": 0,
     "context": 1,
-    "news": 11,
+    "news": 13,
     "facts": 6,
     "newsAttached": 0
   },
@@ -55,7 +55,7 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "id": "meta-llama",
@@ -73,13 +73,13 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   ],
   "totals": {
     "originVendors": 32,
     "originModels": 676,
     "channels": 291,
-    "allEntries": 10348
+    "allEntries": 10371
   }
 }
