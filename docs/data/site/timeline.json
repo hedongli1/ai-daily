@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timeline": [
     {
       "n": "stepaudio-3-chat",
@@ -119,6 +119,15 @@
       "open": 1
     },
     {
+      "n": "deepseek-v4-1-flash-1214-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "vn": "Databricks",
+      "rel": "2026-12-14",
+      "ctx": 1000000,
+      "in": 0.5,
+      "open": 1
+    },
+    {
       "n": "deepseek-v4-1-flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "vn": "DeepSeek",
@@ -146,15 +155,6 @@
       "open": 0
     },
     {
-      "n": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra",
-      "vn": "OpenAI",
-      "rel": "2026-12-11",
-      "ctx": 1050000,
-      "in": 8,
-      "open": 0
-    },
-    {
       "n": "gpt-6-1-terra-healthcare",
       "name": "GPT-6.1 Terra Healthcare",
       "vn": "OpenAI",
@@ -170,6 +170,15 @@
       "rel": "2026-12-11",
       "ctx": 1050000,
       "in": 0.1,
+      "open": 0
+    },
+    {
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vn": "OpenAI",
+      "rel": "2026-12-11",
+      "ctx": 1050000,
+      "in": 8,
       "open": 0
     },
     {

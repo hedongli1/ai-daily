@@ -1,77 +1,8 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "mode": "diff",
-  "baselineDate": "2026-12-19",
+  "baselineDate": "2026-12-20",
   "events": [
-    {
-      "type": "context",
-      "key": "nvidia/Nemotron 3.5 Lightning 30B A3B",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "Nemotron 3.5 Lightning 30B A3B",
-      "date": "2026-12-20",
-      "facts": {
-        "before": 262144,
-        "after": 1048576
-      },
-      "text": "上下文 262K → 1M",
-      "href": "/models/nemotron-3-5-lightning-30b-a3b/"
-    },
-    {
-      "type": "retired",
-      "key": "nvidia/Whisper Large v3",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "Whisper Large v3",
-      "date": "2026-12-20",
-      "facts": {},
-      "text": "已从 英伟达 下架",
-      "href": "/vendors/nvidia/"
-    },
-    {
-      "type": "retired",
-      "key": "nvidia/paligemma",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "paligemma",
-      "date": "2026-12-20",
-      "facts": {},
-      "text": "已从 英伟达 下架",
-      "href": "/vendors/nvidia/"
-    },
-    {
-      "type": "retired",
-      "key": "nvidia/bevformer",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "bevformer",
-      "date": "2026-12-20",
-      "facts": {},
-      "text": "已从 英伟达 下架",
-      "href": "/vendors/nvidia/"
-    },
-    {
-      "type": "retired",
-      "key": "nvidia/sparsedrive",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "sparsedrive",
-      "date": "2026-12-20",
-      "facts": {},
-      "text": "已从 英伟达 下架",
-      "href": "/vendors/nvidia/"
-    },
-    {
-      "type": "retired",
-      "key": "nvidia/streampetr",
-      "vendor": "nvidia",
-      "vendorName": "英伟达",
-      "name": "streampetr",
-      "date": "2026-12-20",
-      "facts": {},
-      "text": "已从 英伟达 下架",
-      "href": "/vendors/nvidia/"
-    },
     {
       "type": "news",
       "key": null,
@@ -82,6 +13,19 @@
       "facts": {},
       "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
+      "date": "2026-12-20",
+      "facts": {},
+      "text": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
+      "href": "https://github.com/QwenLM/qwen-code-docs/releases",
       "source": "Qwen",
       "external": true
     },
@@ -112,134 +56,22 @@
       "external": true
     },
     {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "href": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "How we built Intelligent UI in ChatGPT",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "How we built Intelligent UI in ChatGPT",
-      "href": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Introducing GPT-Live-1.2 with full-duplex video",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "Introducing GPT-Live-1.2 with full-duplex video",
-      "href": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "href": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "href": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Market beyond your means",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "Market beyond your means",
-      "href": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "From better models to faster inference with Etched",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "From better models to faster inference with Etched",
-      "href": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "href": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
-      "href": "https://github.com/deepseek-ai/DeepJIT/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
-      "date": "2026-12-18",
-      "facts": {},
-      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
-      "href": "https://github.com/mistralai/mistral-vibe/releases",
-      "source": "Mistral AI",
-      "external": true
+      "type": "new",
+      "key": "databricks/DeepSeek V4.1 Flash 1214 Fast",
+      "vendor": "databricks",
+      "vendorName": "Databricks",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "date": "2026-12-14",
+      "facts": {
+        "ctx": 1000000,
+        "in": 0.5,
+        "outCost": 2,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "DeepSeek V4.1 Flash 1214 Fast · 开源 · 1M 上下文 · 输入 $0.5/M · 支持推理",
+      "href": "/models/deepseek-v4-1-flash-1214-fast/",
+      "shared": 9
     }
   ]
 }
