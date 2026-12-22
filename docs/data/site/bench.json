@@ -4,7 +4,7 @@
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 104,
+  "count": 106,
   "bench": {
     "minimax-m3": {
       "runs": 8,
@@ -355,11 +355,11 @@
       "name": "Claude Fable 5.1"
     },
     "claude-fable-5-2": {
-      "runs": 17,
+      "runs": 20,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 17,
-          "avg": 0.6992,
+          "n": 20,
+          "avg": 0.6194,
           "best": 1
         }
       },
@@ -462,6 +462,18 @@
       "rel": "2026-09-22",
       "name": "Claude Opus 5.5"
     },
+    "claude-opus-5-6": {
+      "runs": 5,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 5,
+          "avg": 0.9225,
+          "best": 1
+        }
+      },
+      "rel": "2026-12-21",
+      "name": "Claude Opus 5.6"
+    },
     "claude-sonnet-4-6": {
       "runs": 20,
       "domains": {
@@ -497,6 +509,18 @@
       },
       "rel": "2026-09-28",
       "name": "Claude Sonnet 5.5"
+    },
+    "claude-sonnet-5-6": {
+      "runs": 5,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 5,
+          "avg": 0.8058,
+          "best": 1
+        }
+      },
+      "rel": "2026-12-21",
+      "name": "Claude Sonnet 5.6"
     },
     "deepseek-v4-1-flash-1017": {
       "runs": 8,
@@ -871,11 +895,11 @@
       "name": "Gemini 4 Hydrogen"
     },
     "gemini-4-neon": {
-      "runs": 16,
+      "runs": 20,
       "domains": {
         "Language,Multimodal,Vision,Audio,Video": {
-          "n": 16,
-          "avg": 0.7205,
+          "n": 20,
+          "avg": 0.6464,
           "best": 1
         }
       },
@@ -883,11 +907,11 @@
       "name": "Gemini 4 Neon"
     },
     "gpt-6-2-astra": {
-      "runs": 16,
+      "runs": 20,
       "domains": {
         "Language,Vision,Multimodal": {
-          "n": 16,
-          "avg": 0.7162,
+          "n": 20,
+          "avg": 0.65,
           "best": 1
         }
       },

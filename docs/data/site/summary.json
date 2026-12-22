@@ -3,12 +3,12 @@
   "mode": "diff",
   "baselineDate": "2026-12-21",
   "counts": {
-    "new": 0,
+    "new": 2,
     "retired": 0,
     "price": 0,
     "context": 1,
-    "news": 13,
-    "facts": 1,
+    "news": 15,
+    "facts": 3,
     "newsAttached": 0
   },
   "degraded": [
@@ -55,7 +55,7 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "id": "meta-llama",
@@ -78,8 +78,8 @@
   ],
   "totals": {
     "originVendors": 32,
-    "originModels": 679,
+    "originModels": 681,
     "channels": 291,
-    "allEntries": 10678
+    "allEntries": 10714
   }
 }

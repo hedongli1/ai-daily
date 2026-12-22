@@ -4,7 +4,7 @@
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 251,
+  "count": 253,
   "models": [
     {
       "model": "GPT-5.2",
@@ -283,6 +283,42 @@
       }
     },
     {
+      "model": "Gemini 4 Neon",
+      "release": "2026-11-18",
+      "nRuns": 20,
+      "domains": {
+        "Language,Multimodal,Vision,Audio,Video": {
+          "n": 20,
+          "avg": 0.6464,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "release": "2026-11-09",
+      "nRuns": 20,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 20,
+          "avg": 0.6194,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "GPT-6.2 Astra",
+      "release": "2026-11-17",
+      "nRuns": 20,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 20,
+          "avg": 0.65,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "GPT-5.6 Luna",
       "release": "2026-07-09",
       "nRuns": 20,
@@ -351,18 +387,6 @@
           "n": 18,
           "avg": 0.6592,
           "best": 0.9889
-        }
-      }
-    },
-    {
-      "model": "Claude Fable 5.2",
-      "release": "2026-11-09",
-      "nRuns": 17,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 17,
-          "avg": 0.6992,
-          "best": 1
         }
       }
     },
@@ -487,18 +511,6 @@
       }
     },
     {
-      "model": "Gemini 4 Neon",
-      "release": "2026-11-18",
-      "nRuns": 16,
-      "domains": {
-        "Language,Multimodal,Vision,Audio,Video": {
-          "n": 16,
-          "avg": 0.7205,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "GPT-6.1 Terra",
       "release": "2026-10-26",
       "nRuns": 16,
@@ -506,18 +518,6 @@
         "Language,Multimodal,Vision": {
           "n": 16,
           "avg": 0.6013,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "GPT-6.2 Astra",
-      "release": "2026-11-17",
-      "nRuns": 16,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 16,
-          "avg": 0.7162,
           "best": 1
         }
       }
@@ -1063,6 +1063,18 @@
       }
     },
     {
+      "model": "Mistral 5 Flash Preview",
+      "release": "2026-12-17",
+      "nRuns": 8,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 8,
+          "avg": 0.5623,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Muse Glimmer 1.5 INT4",
       "release": "2026-12-18",
       "nRuns": 8,
@@ -1447,18 +1459,6 @@
       }
     },
     {
-      "model": "Mistral 5 Flash Preview",
-      "release": "2026-12-17",
-      "nRuns": 6,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 6,
-          "avg": 0.664,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Qwen 3.8 27B",
       "release": "2026-08-14",
       "nRuns": 6,
@@ -1611,6 +1611,30 @@
           "n": 6,
           "avg": 0.4068,
           "best": 0.7039
+        }
+      }
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "release": "2026-12-21",
+      "nRuns": 5,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 5,
+          "avg": 0.9225,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "release": "2026-12-21",
+      "nRuns": 5,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 5,
+          "avg": 0.8058,
+          "best": 1
         }
       }
     },

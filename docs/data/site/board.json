@@ -3,10 +3,10 @@
   "board": {
     "latest": [
       {
-        "n": "gemini-helium",
-        "name": "Gemini Helium",
-        "vn": "谷歌",
-        "val": "2026-12-18",
+        "n": "claude-opus-5-6",
+        "name": "Claude Opus 5.6",
+        "vn": "Anthropic",
+        "val": "2026-12-21",
         "metric": "发布日期"
       }
     ],
@@ -68,33 +68,33 @@
   "domainLeaders": [
     {
       "tag": "Language",
-      "models": 102,
-      "n": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra",
-      "vn": "OpenAI",
-      "avg": 0.8068,
+      "models": 104,
+      "n": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vn": "Anthropic",
+      "avg": 0.9225,
       "best": 1,
-      "runs": 15
+      "runs": 5
     },
     {
       "tag": "Multimodal",
-      "models": 63,
-      "n": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra",
-      "vn": "OpenAI",
-      "avg": 0.8068,
+      "models": 65,
+      "n": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vn": "Anthropic",
+      "avg": 0.9225,
       "best": 1,
-      "runs": 15
+      "runs": 5
     },
     {
       "tag": "Vision",
-      "models": 61,
-      "n": "gpt-6-3-astra",
-      "name": "GPT-6.3 Astra",
-      "vn": "OpenAI",
-      "avg": 0.8068,
+      "models": 63,
+      "n": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "vn": "Anthropic",
+      "avg": 0.9225,
       "best": 1,
-      "runs": 15
+      "runs": 5
     },
     {
       "tag": "Video",
@@ -102,9 +102,9 @@
       "n": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vn": "谷歌",
-      "avg": 0.7205,
+      "avg": 0.6464,
       "best": 1,
-      "runs": 16
+      "runs": 20
     },
     {
       "tag": "Audio",

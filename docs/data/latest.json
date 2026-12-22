@@ -4,12 +4,12 @@
   "mode": "diff",
   "baselineDate": "2026-12-21",
   "counts": {
-    "new": 0,
+    "new": 2,
     "retired": 0,
     "price": 0,
     "context": 1,
-    "news": 13,
-    "facts": 1,
+    "news": 15,
+    "facts": 3,
     "newsAttached": 0
   },
   "degraded": [
@@ -56,7 +56,7 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 8
+      "count": 6
     },
     {
       "id": "meta-llama",
@@ -91,6 +91,68 @@
       },
       "text": "上下文 64K → 66K",
       "href": "/models/glm-4-5v/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "new",
+      "key": "anthropic/Claude Opus 5.6",
+      "vendor": "anthropic",
+      "vendorName": "Anthropic",
+      "name": "Claude Opus 5.6",
+      "date": "2026-12-21",
+      "facts": {
+        "ctx": 1000000,
+        "in": 4,
+        "outCost": 20,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "Claude Opus 5.6 · 闭源 · 1M 上下文 · 输入 $4/M · 支持推理",
+      "href": "/models/claude-opus-5-6/",
+      "shared": 14
+    },
+    {
+      "type": "new",
+      "key": "anthropic/Claude Sonnet 5.6",
+      "vendor": "anthropic",
+      "vendorName": "Anthropic",
+      "name": "Claude Sonnet 5.6",
+      "date": "2026-12-21",
+      "facts": {
+        "ctx": 1000000,
+        "in": 2,
+        "outCost": 10,
+        "open": false,
+        "reasoning": true
+      },
+      "text": "Claude Sonnet 5.6 · 闭源 · 1M 上下文 · 输入 $2/M · 支持推理",
+      "href": "/models/claude-sonnet-5-6/",
+      "shared": 14
     },
     {
       "type": "news",
@@ -134,6 +196,45 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "date": "2026-12-21",
+      "facts": {},
+      "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "href": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "date": "2026-12-21",
+      "facts": {},
+      "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "href": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "70 of our most helpful tips and prompts of 2026",
+      "date": "2026-12-21",
+      "facts": {},
+      "text": "70 of our most helpful tips and prompts of 2026",
+      "href": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google Blog · AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "deepseek",
       "vendorName": "DeepSeek",
       "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
@@ -142,32 +243,6 @@
       "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "href": "https://github.com/deepseek-ai/3FS/releases",
       "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "qwen-code-docs · A documentation translation tool specifically designed for Qwen Code",
-      "href": "https://github.com/QwenLM/qwen-code-docs/releases",
-      "source": "Qwen",
       "external": true
     },
     {
@@ -219,19 +294,6 @@
       "facts": {},
       "text": "client-ts ·  TS Client library for Mistral AI platform ",
       "href": "https://github.com/mistralai/client-ts/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "llm-d-router-public · Inference scheduler for llm-d",
-      "href": "https://github.com/mistralai/llm-d-router-public/releases",
       "source": "Mistral AI",
       "external": true
     },
