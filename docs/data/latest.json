@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "mode": "diff",
-  "baselineDate": "2026-12-21",
+  "baselineDate": "2026-12-22",
   "counts": {
-    "new": 2,
+    "new": 0,
     "retired": 0,
     "price": 0,
-    "context": 1,
-    "news": 15,
-    "facts": 3,
+    "context": 0,
+    "news": 17,
+    "facts": 0,
     "newsAttached": 0
   },
   "degraded": [
@@ -56,13 +56,13 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "id": "meta-llama",
       "label": "Meta Llama",
-      "status": "ok",
-      "count": 1
+      "status": "empty",
+      "count": 0
     },
     {
       "id": "mistralai",
@@ -74,23 +74,35 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 2
+      "count": 1
     }
   ],
   "events": [
     {
-      "type": "context",
-      "key": "zhipuai/GLM-4.5V",
-      "vendor": "zhipuai",
-      "vendorName": "智谱 AI",
-      "name": "GLM-4.5V",
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Opening an OpenAI Office in Canada",
       "date": "2026-12-22",
-      "facts": {
-        "before": 64000,
-        "after": 65536
-      },
-      "text": "上下文 64K → 66K",
-      "href": "/models/glm-4-5v/"
+      "facts": {},
+      "text": "Opening an OpenAI Office in Canada",
+      "href": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google DeepMind",
+      "name": "Bringing real-time security oversight to AI agents",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "Bringing real-time security oversight to AI agents",
+      "href": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "external": true
     },
     {
       "type": "news",
@@ -108,6 +120,71 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "href": "https://github.com/QwenLM/FlashQLA/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-python · Python client library for Mistral AI platform",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "client-python · Python client library for Mistral AI platform",
+      "href": "https://github.com/mistralai/client-python/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "client-ts ·  TS Client library for Mistral AI platform ",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "client-ts ·  TS Client library for Mistral AI platform ",
+      "href": "https://github.com/mistralai/client-ts/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "mistral",
       "vendorName": "Mistral AI",
       "name": "llm-d-router-public · Inference scheduler for llm-d",
@@ -117,42 +194,6 @@
       "href": "https://github.com/mistralai/llm-d-router-public/releases",
       "source": "Mistral AI",
       "external": true
-    },
-    {
-      "type": "new",
-      "key": "anthropic/Claude Opus 5.6",
-      "vendor": "anthropic",
-      "vendorName": "Anthropic",
-      "name": "Claude Opus 5.6",
-      "date": "2026-12-21",
-      "facts": {
-        "ctx": 1000000,
-        "in": 4,
-        "outCost": 20,
-        "open": false,
-        "reasoning": true
-      },
-      "text": "Claude Opus 5.6 · 闭源 · 1M 上下文 · 输入 $4/M · 支持推理",
-      "href": "/models/claude-opus-5-6/",
-      "shared": 14
-    },
-    {
-      "type": "new",
-      "key": "anthropic/Claude Sonnet 5.6",
-      "vendor": "anthropic",
-      "vendorName": "Anthropic",
-      "name": "Claude Sonnet 5.6",
-      "date": "2026-12-21",
-      "facts": {
-        "ctx": 1000000,
-        "in": 2,
-        "outCost": 10,
-        "open": false,
-        "reasoning": true
-      },
-      "text": "Claude Sonnet 5.6 · 闭源 · 1M 上下文 · 输入 $2/M · 支持推理",
-      "href": "/models/claude-sonnet-5-6/",
-      "shared": 14
     },
     {
       "type": "news",
@@ -198,11 +239,11 @@
       "key": null,
       "vendor": "openai",
       "vendorName": "OpenAI",
-      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "name": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "date": "2026-12-21",
       "facts": {},
-      "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "href": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "href": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
       "external": true
     },
@@ -211,11 +252,11 @@
       "key": null,
       "vendor": "openai",
       "vendorName": "OpenAI",
-      "name": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "date": "2026-12-21",
       "facts": {},
-      "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "href": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "href": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
       "external": true
     },
@@ -250,77 +291,12 @@
       "key": null,
       "vendor": "mistral",
       "vendorName": "Mistral AI",
-      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-python · Python client library for Mistral AI platform",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "client-python · Python client library for Mistral AI platform",
-      "href": "https://github.com/mistralai/client-python/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
       "name": "cli · 仓库更新",
       "date": "2026-12-21",
       "facts": {},
       "text": "cli · 仓库更新",
       "href": "https://github.com/mistralai/cli/releases",
       "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-ts ·  TS Client library for Mistral AI platform ",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "client-ts ·  TS Client library for Mistral AI platform ",
-      "href": "https://github.com/mistralai/client-ts/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "zhipu",
-      "vendorName": "智谱 AI",
-      "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
-      "href": "https://github.com/zai-org/zcode-plugins/releases",
-      "source": "智谱 AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "zhipu",
-      "vendorName": "智谱 AI",
-      "name": "SCAIL-2 · SCAIL-2: Unifying Controlled Character Animation with End-to-end In-Context Conditioning (AAAI 2027)",
-      "date": "2026-12-20",
-      "facts": {},
-      "text": "SCAIL-2 · SCAIL-2: Unifying Controlled Character Animation with End-to-end In-Context Conditioning (AAAI 2027)",
-      "href": "https://github.com/zai-org/SCAIL-2/releases",
-      "source": "智谱 AI",
       "external": true
     }
   ]

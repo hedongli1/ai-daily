@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
   "honesty": "Task 列对同一模型为常量，无法据此算出综合排名。本站只展示运行次数与域内均分，不提供智力排名。",
-  "count": 253,
+  "count": 254,
   "models": [
     {
       "model": "GPT-5.2",
@@ -127,6 +127,18 @@
       }
     },
     {
+      "model": "Claude Opus 4.5",
+      "release": "2025-11-24",
+      "nRuns": 25,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 25,
+          "avg": 0.3477,
+          "best": 0.8611
+        }
+      }
+    },
+    {
       "model": "o3",
       "release": "2025-04-16",
       "nRuns": 25,
@@ -135,18 +147,6 @@
           "n": 25,
           "avg": 0.3964,
           "best": 0.9777
-        }
-      }
-    },
-    {
-      "model": "Claude Opus 4.5",
-      "release": "2025-11-24",
-      "nRuns": 24,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 24,
-          "avg": 0.3543,
-          "best": 0.8611
         }
       }
     },
@@ -247,6 +247,18 @@
       }
     },
     {
+      "model": "Claude Fable 5.2",
+      "release": "2026-11-09",
+      "nRuns": 21,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 21,
+          "avg": 0.5908,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Claude Opus 4.7",
       "release": "2026-04-16",
       "nRuns": 21,
@@ -290,18 +302,6 @@
         "Language,Multimodal,Vision,Audio,Video": {
           "n": 20,
           "avg": 0.6464,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Claude Fable 5.2",
-      "release": "2026-11-09",
-      "nRuns": 20,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 20,
-          "avg": 0.6194,
           "best": 1
         }
       }
@@ -939,6 +939,18 @@
           "n": 10,
           "avg": 0.3901,
           "best": 0.8918
+        }
+      }
+    },
+    {
+      "model": "Gemini Helium",
+      "release": "2026-12-18",
+      "nRuns": 9,
+      "domains": {
+        "(未标注)": {
+          "n": 9,
+          "avg": 0.7803,
+          "best": 1
         }
       }
     },

@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "mode": "diff",
-  "baselineDate": "2026-12-21",
+  "baselineDate": "2026-12-22",
   "counts": {
-    "new": 2,
+    "new": 0,
     "retired": 0,
     "price": 0,
-    "context": 1,
-    "news": 15,
-    "facts": 3,
+    "context": 0,
+    "news": 17,
+    "facts": 0,
     "newsAttached": 0
   },
   "degraded": [
@@ -55,13 +55,13 @@
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "id": "meta-llama",
       "label": "Meta Llama",
-      "status": "ok",
-      "count": 1
+      "status": "empty",
+      "count": 0
     },
     {
       "id": "mistralai",
@@ -73,13 +73,13 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 2
+      "count": 1
     }
   ],
   "totals": {
     "originVendors": 32,
-    "originModels": 681,
+    "originModels": 683,
     "channels": 291,
-    "allEntries": 10714
+    "allEntries": 10743
   }
 }
