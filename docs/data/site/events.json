@@ -4,6 +4,72 @@
   "baselineDate": "2026-12-22",
   "events": [
     {
+      "type": "price",
+      "key": "google/Gemini 3.5 Flash",
+      "vendor": "google",
+      "vendorName": "谷歌",
+      "name": "Gemini 3.5 Flash",
+      "date": "2026-12-23",
+      "facts": {
+        "before": {
+          "in": 1.5,
+          "outCost": 9
+        },
+        "after": {
+          "in": 1.5,
+          "outCost": 7.5
+        }
+      },
+      "text": "输出 $9 → $7.5",
+      "href": "/models/gemini-3-5-flash/",
+      "evidence": [
+        {
+          "title": "Bringing real-time security oversight to AI agents",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "source": "Google DeepMind"
+        }
+      ]
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "href": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "An update on OpenAI’s approach to safety cases",
+      "date": "2026-12-22",
+      "facts": {},
+      "text": "An update on OpenAI’s approach to safety cases",
+      "href": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
       "type": "news",
       "key": null,
       "vendor": "openai",
@@ -27,19 +93,6 @@
       "text": "Bringing real-time security oversight to AI agents",
       "href": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "source": "Google DeepMind",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
       "external": true
     },
     {

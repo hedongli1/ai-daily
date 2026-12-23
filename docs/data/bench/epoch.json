@@ -1471,6 +1471,30 @@
       }
     },
     {
+      "model": "Mistral 5 Nano Preview",
+      "release": "2026-12-17",
+      "nRuns": 6,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 6,
+          "avg": 0.59,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "release": "2026-12-21",
+      "nRuns": 6,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 6,
+          "avg": 0.8335,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Qwen 3.8 27B",
       "release": "2026-08-14",
       "nRuns": 6,
@@ -1627,18 +1651,6 @@
       }
     },
     {
-      "model": "Claude Opus 5.6",
-      "release": "2026-12-21",
-      "nRuns": 5,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 5,
-          "avg": 0.9225,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Claude Sonnet 5.6",
       "release": "2026-12-21",
       "nRuns": 5,
@@ -1646,18 +1658,6 @@
         "Language,Multimodal,Vision": {
           "n": 5,
           "avg": 0.8058,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Mistral 5 Nano Preview",
-      "release": "2026-12-17",
-      "nRuns": 5,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 5,
-          "avg": 0.6153,
           "best": 1
         }
       }
