@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "board": {
     "latest": [
       {
@@ -69,32 +69,32 @@
     {
       "tag": "Language",
       "models": 104,
-      "n": "claude-opus-5-6",
-      "name": "Claude Opus 5.6",
-      "vn": "Anthropic",
-      "avg": 0.8335,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vn": "OpenAI",
+      "avg": 0.8068,
       "best": 1,
-      "runs": 6
+      "runs": 15
     },
     {
       "tag": "Multimodal",
       "models": 65,
-      "n": "claude-opus-5-6",
-      "name": "Claude Opus 5.6",
-      "vn": "Anthropic",
-      "avg": 0.8335,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vn": "OpenAI",
+      "avg": 0.8068,
       "best": 1,
-      "runs": 6
+      "runs": 15
     },
     {
       "tag": "Vision",
       "models": 63,
-      "n": "claude-opus-5-6",
-      "name": "Claude Opus 5.6",
-      "vn": "Anthropic",
-      "avg": 0.8335,
+      "n": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "vn": "OpenAI",
+      "avg": 0.8068,
       "best": 1,
-      "runs": 6
+      "runs": 15
     },
     {
       "tag": "Video",

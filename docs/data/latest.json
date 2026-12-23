@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "mode": "diff",
-  "baselineDate": "2026-12-22",
+  "baselineDate": "2026-12-23",
   "counts": {
     "new": 0,
     "retired": 0,
-    "price": 1,
+    "price": 0,
     "context": 0,
-    "news": 19,
-    "facts": 1,
+    "news": 16,
+    "facts": 0,
     "newsAttached": 0
   },
   "degraded": [
@@ -61,8 +61,8 @@
     {
       "id": "meta-llama",
       "label": "Meta Llama",
-      "status": "empty",
-      "count": 0
+      "status": "ok",
+      "count": 1
     },
     {
       "id": "mistralai",
@@ -74,36 +74,35 @@
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 1
+      "count": 2
     }
   ],
   "events": [
     {
-      "type": "price",
-      "key": "google/Gemini 3.5 Flash",
-      "vendor": "google",
-      "vendorName": "谷歌",
-      "name": "Gemini 3.5 Flash",
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
       "date": "2026-12-23",
-      "facts": {
-        "before": {
-          "in": 1.5,
-          "outCost": 9
-        },
-        "after": {
-          "in": 1.5,
-          "outCost": 7.5
-        }
-      },
-      "text": "输出 $9 → $7.5",
-      "href": "/models/gemini-3-5-flash/",
-      "evidence": [
-        {
-          "title": "Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "source": "Google DeepMind"
-        }
-      ]
+      "facts": {},
+      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
+      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
+      "source": "DeepSeek",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "href": "https://github.com/deepseek-ai/3FS/releases",
+      "source": "DeepSeek",
+      "external": true
     },
     {
       "type": "news",
@@ -116,6 +115,84 @@
       "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
       "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "meta",
+      "vendorName": "Meta Llama",
+      "name": "PurpleLlama · Set of tools to assess and improve LLM security.",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "PurpleLlama · Set of tools to assess and improve LLM security.",
+      "href": "https://github.com/meta-llama/PurpleLlama/releases",
+      "source": "Meta Llama",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
+      "href": "https://github.com/mistralai/mistral-vibe/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
+      "href": "https://github.com/mistralai/mistral-common/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "cli · 仓库更新",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "cli · 仓库更新",
+      "href": "https://github.com/mistralai/cli/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "zhipu",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
+      "href": "https://github.com/zai-org/GLM-5/releases",
+      "source": "智谱 AI",
       "external": true
     },
     {
@@ -175,38 +252,12 @@
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
-      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "name": "qwen-code-action · A GitHub Action that integrates Qwen Code into your development workflow.",
       "date": "2026-12-22",
       "facts": {},
-      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
-      "href": "https://github.com/QwenLM/FlashQLA/releases",
+      "text": "qwen-code-action · A GitHub Action that integrates Qwen Code into your development workflow.",
+      "href": "https://github.com/QwenLM/qwen-code-action/releases",
       "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
-      "href": "https://github.com/mistralai/mistral-vibe/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
       "external": true
     },
     {
@@ -232,123 +283,6 @@
       "facts": {},
       "text": "client-ts ·  TS Client library for Mistral AI platform ",
       "href": "https://github.com/mistralai/client-ts/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "llm-d-router-public · Inference scheduler for llm-d",
-      "href": "https://github.com/mistralai/llm-d-router-public/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Introducing OpenAI Voyager",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "Introducing OpenAI Voyager",
-      "href": "https://openai.com/index/voyager",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "GPT-Ada helps physicists make progress on decades-old problems",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "GPT-Ada helps physicists make progress on decades-old problems",
-      "href": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "The next generation of game development",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "The next generation of game development",
-      "href": "https://openai.com/index/next-generation-game-development",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "href": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "href": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "70 of our most helpful tips and prompts of 2026",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "70 of our most helpful tips and prompts of 2026",
-      "href": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "href": "https://github.com/deepseek-ai/3FS/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "cli · 仓库更新",
-      "date": "2026-12-21",
-      "facts": {},
-      "text": "cli · 仓库更新",
-      "href": "https://github.com/mistralai/cli/releases",
       "source": "Mistral AI",
       "external": true
     }

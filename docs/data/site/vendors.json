@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "vendors": [
     {
       "id": "databricks",
@@ -106,14 +106,6 @@
       "country": "intl"
     },
     {
-      "id": "xai",
-      "name": "xAI",
-      "n": 10,
-      "cheapest": 1.25,
-      "latest": "2026-10-01",
-      "country": "intl"
-    },
-    {
       "id": "stepfun",
       "name": "阶跃星辰",
       "n": 11,
@@ -128,6 +120,14 @@
       "cheapest": 0.1494,
       "latest": "2026-12-14",
       "country": "cn"
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "n": 10,
+      "cheapest": 1.25,
+      "latest": "2026-10-01",
+      "country": "intl"
     },
     {
       "id": "arcee",
@@ -186,6 +186,14 @@
       "country": "cn"
     },
     {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "n": 4,
+      "cheapest": 1,
+      "latest": "2025-02-01",
+      "country": "intl"
+    },
+    {
       "id": "inception",
       "name": "Inception",
       "n": 4,
@@ -202,19 +210,11 @@
       "country": "cn"
     },
     {
-      "id": "perplexity",
-      "name": "Perplexity",
-      "n": 4,
-      "cheapest": 1,
-      "latest": "2025-02-01",
-      "country": "intl"
-    },
-    {
-      "id": "upstage",
-      "name": "Upstage",
+      "id": "vispark",
+      "name": "Vispark",
       "n": 3,
-      "cheapest": 0.03,
-      "latest": "2026-12-03",
+      "cheapest": 1.05,
+      "latest": "2024-05-15",
       "country": "intl"
     },
     {
@@ -226,20 +226,12 @@
       "country": "intl"
     },
     {
-      "id": "xiaomi",
-      "name": "小米",
+      "id": "longcat",
+      "name": "美团 LongCat",
       "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
+      "cheapest": 0.3,
+      "latest": "2026-12-18",
       "country": "cn"
-    },
-    {
-      "id": "vispark",
-      "name": "Vispark",
-      "n": 3,
-      "cheapest": 1.05,
-      "latest": "2024-05-15",
-      "country": "intl"
     },
     {
       "id": "poolside",
@@ -250,12 +242,20 @@
       "country": "intl"
     },
     {
-      "id": "longcat",
-      "name": "美团 LongCat",
+      "id": "xiaomi",
+      "name": "小米",
       "n": 3,
-      "cheapest": 0.3,
-      "latest": "2026-12-18",
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
       "country": "cn"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
+      "country": "intl"
     }
   ]
 }

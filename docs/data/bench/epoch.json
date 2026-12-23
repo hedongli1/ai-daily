@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -943,6 +943,18 @@
       }
     },
     {
+      "model": "Claude Opus 5.6",
+      "release": "2026-12-21",
+      "nRuns": 9,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 9,
+          "avg": 0.8001,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Gemini Helium",
       "release": "2026-12-18",
       "nRuns": 9,
@@ -1071,6 +1083,18 @@
           "n": 9,
           "avg": 0.4482,
           "best": 0.9111
+        }
+      }
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "release": "2026-12-21",
+      "nRuns": 8,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 8,
+          "avg": 0.6819,
+          "best": 1
         }
       }
     },
@@ -1483,18 +1507,6 @@
       }
     },
     {
-      "model": "Claude Opus 5.6",
-      "release": "2026-12-21",
-      "nRuns": 6,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 6,
-          "avg": 0.8335,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Qwen 3.8 27B",
       "release": "2026-08-14",
       "nRuns": 6,
@@ -1647,18 +1659,6 @@
           "n": 6,
           "avg": 0.4068,
           "best": 0.7039
-        }
-      }
-    },
-    {
-      "model": "Claude Sonnet 5.6",
-      "release": "2026-12-21",
-      "nRuns": 5,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 5,
-          "avg": 0.8058,
-          "best": 1
         }
       }
     },

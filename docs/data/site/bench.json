@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -463,11 +463,11 @@
       "name": "Claude Opus 5.5"
     },
     "claude-opus-5-6": {
-      "runs": 6,
+      "runs": 9,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 6,
-          "avg": 0.8335,
+          "n": 9,
+          "avg": 0.8001,
           "best": 1
         }
       },
@@ -511,11 +511,11 @@
       "name": "Claude Sonnet 5.5"
     },
     "claude-sonnet-5-6": {
-      "runs": 5,
+      "runs": 8,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 5,
-          "avg": 0.8058,
+          "n": 8,
+          "avg": 0.6819,
           "best": 1
         }
       },
