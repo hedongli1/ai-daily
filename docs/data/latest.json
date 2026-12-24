@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "mode": "diff",
-  "baselineDate": "2026-12-23",
+  "baselineDate": "2026-12-24",
   "counts": {
     "new": 0,
     "retired": 0,
     "price": 0,
     "context": 0,
-    "news": 17,
+    "news": 12,
     "facts": 0,
     "newsAttached": 0
   },
@@ -50,13 +50,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 4
+      "count": 3
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 7
+      "count": 5
     },
     {
       "id": "meta-llama",
@@ -94,6 +94,45 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "date": "2026-12-24",
+      "facts": {},
+      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "href": "https://github.com/QwenLM/FlashQLA/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "mistral",
+      "vendorName": "Mistral AI",
+      "name": "llm-d-router-public · Inference scheduler for llm-d",
+      "date": "2026-12-24",
+      "facts": {},
+      "text": "llm-d-router-public · Inference scheduler for llm-d",
+      "href": "https://github.com/mistralai/llm-d-router-public/releases",
+      "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "zhipu",
+      "vendorName": "智谱 AI",
+      "name": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
+      "date": "2026-12-24",
+      "facts": {},
+      "text": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
+      "href": "https://github.com/zai-org/GLM-5/releases",
+      "source": "智谱 AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "openai",
       "vendorName": "OpenAI",
       "name": "Animating worlds",
@@ -101,6 +140,19 @@
       "facts": {},
       "text": "Animating worlds",
       "href": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "A Sonnet for Another Machine",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "A Sonnet for Another Machine",
+      "href": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI",
       "external": true
     },
@@ -179,123 +231,6 @@
       "facts": {},
       "text": "cli · 仓库更新",
       "href": "https://github.com/mistralai/cli/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "llm-d-router-public · Inference scheduler for llm-d",
-      "href": "https://github.com/mistralai/llm-d-router-public/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "zhipu",
-      "vendorName": "智谱 AI",
-      "name": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
-      "href": "https://github.com/zai-org/GLM-5/releases",
-      "source": "智谱 AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "href": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "An update on OpenAI’s approach to safety cases",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "An update on OpenAI’s approach to safety cases",
-      "href": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Opening an OpenAI Office in Canada",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "Opening an OpenAI Office in Canada",
-      "href": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "google",
-      "vendorName": "Google DeepMind",
-      "name": "Bringing real-time security oversight to AI agents",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "Bringing real-time security oversight to AI agents",
-      "href": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code-action · A GitHub Action that integrates Qwen Code into your development workflow.",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "qwen-code-action · A GitHub Action that integrates Qwen Code into your development workflow.",
-      "href": "https://github.com/QwenLM/qwen-code-action/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-python · Python client library for Mistral AI platform",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "client-python · Python client library for Mistral AI platform",
-      "href": "https://github.com/mistralai/client-python/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "client-ts ·  TS Client library for Mistral AI platform ",
-      "date": "2026-12-22",
-      "facts": {},
-      "text": "client-ts ·  TS Client library for Mistral AI platform ",
-      "href": "https://github.com/mistralai/client-ts/releases",
       "source": "Mistral AI",
       "external": true
     }
