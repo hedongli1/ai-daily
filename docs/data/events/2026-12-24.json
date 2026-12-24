@@ -8,7 +8,7 @@
     "retired": 0,
     "price": 0,
     "context": 0,
-    "news": 16,
+    "news": 17,
     "facts": 0,
     "newsAttached": 0
   },
@@ -81,6 +81,32 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "date": "2026-12-24",
+      "facts": {},
+      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "openai",
+      "vendorName": "OpenAI",
+      "name": "Animating worlds",
+      "date": "2026-12-23",
+      "facts": {},
+      "text": "Animating worlds",
+      "href": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "deepseek",
       "vendorName": "DeepSeek",
       "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
@@ -102,19 +128,6 @@
       "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "href": "https://github.com/deepseek-ai/3FS/releases",
       "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
       "external": true
     },
     {

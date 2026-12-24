@@ -114,20 +114,20 @@
       "country": "cn"
     },
     {
-      "id": "minimax",
-      "name": "MiniMax",
-      "n": 10,
-      "cheapest": 0.1494,
-      "latest": "2026-12-14",
-      "country": "cn"
-    },
-    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
       "country": "intl"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "n": 10,
+      "cheapest": 0.1494,
+      "latest": "2026-12-14",
+      "country": "cn"
     },
     {
       "id": "arcee",
@@ -154,14 +154,6 @@
       "country": "cn"
     },
     {
-      "id": "moonshotai",
-      "name": "月之暗面",
-      "n": 6,
-      "cheapest": 0.9711,
-      "latest": "2026-10-23",
-      "country": "cn"
-    },
-    {
       "id": "meta",
       "name": "Meta",
       "n": 6,
@@ -176,6 +168,14 @@
       "cheapest": 0.95,
       "latest": "2026-12-15",
       "country": "intl"
+    },
+    {
+      "id": "moonshotai",
+      "name": "月之暗面",
+      "n": 6,
+      "cheapest": 0.9711,
+      "latest": "2026-10-23",
+      "country": "cn"
     },
     {
       "id": "bailing",
@@ -210,19 +210,27 @@
       "country": "cn"
     },
     {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
+      "country": "intl"
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
+      "country": "cn"
+    },
+    {
       "id": "vispark",
       "name": "Vispark",
       "n": 3,
       "cheapest": 1.05,
       "latest": "2024-05-15",
-      "country": "intl"
-    },
-    {
-      "id": "cerebras",
-      "name": "Cerebras",
-      "n": 2,
-      "cheapest": 0.35,
-      "latest": "2026-08-14",
       "country": "intl"
     },
     {
@@ -242,19 +250,11 @@
       "country": "intl"
     },
     {
-      "id": "xiaomi",
-      "name": "小米",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
-      "country": "cn"
-    },
-    {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 3,
-      "cheapest": 0.03,
-      "latest": "2026-12-03",
+      "id": "cerebras",
+      "name": "Cerebras",
+      "n": 2,
+      "cheapest": 0.35,
+      "latest": "2026-08-14",
       "country": "intl"
     }
   ]
