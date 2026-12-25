@@ -1,18 +1,54 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "mode": "diff",
-  "baselineDate": "2026-12-24",
+  "baselineDate": "2026-12-25",
   "events": [
     {
-      "type": "retired",
-      "key": "tencent-token-plan/Hy4 flash",
-      "vendor": "tencent-tokenhub",
-      "vendorName": "腾讯混元",
-      "name": "Hy4 flash",
+      "type": "price",
+      "key": "morph/GLM-5.4",
+      "vendor": "morph",
+      "vendorName": "Morph",
+      "name": "GLM-5.4",
+      "date": "2026-12-26",
+      "facts": {
+        "before": {
+          "in": 1.19516,
+          "outCost": 4.18306
+        },
+        "after": {
+          "in": 1.4,
+          "outCost": 4.4
+        }
+      },
+      "text": "输入 $1.2 → $1.4 · 输出 $4.18 → $4.4",
+      "href": "/models/glm-5-4/"
+    },
+    {
+      "type": "context",
+      "key": "morph/GLM-5.4",
+      "vendor": "morph",
+      "vendorName": "Morph",
+      "name": "GLM-5.4",
+      "date": "2026-12-26",
+      "facts": {
+        "before": 1000000,
+        "after": 1048576
+      },
+      "text": "上下文 1M → 1.05M",
+      "href": "/models/glm-5-4/"
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "date": "2026-12-25",
       "facts": {},
-      "text": "已从 腾讯混元 下架",
-      "href": "/vendors/tencent-tokenhub/"
+      "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "href": "https://github.com/deepseek-ai/3FS/releases",
+      "source": "DeepSeek",
+      "external": true
     },
     {
       "type": "news",
@@ -28,22 +64,17 @@
       "external": true
     },
     {
-      "type": "new",
-      "key": "tencent-token-plan/Hy4.1 flash",
-      "vendor": "tencent-tokenhub",
-      "vendorName": "腾讯混元",
-      "name": "Hy4.1 flash",
-      "date": "2026-12-24",
-      "facts": {
-        "ctx": 1048576,
-        "in": 0.074858,
-        "outCost": 0.299433,
-        "open": true,
-        "reasoning": true
-      },
-      "text": "Hy4.1 flash · 开源 · 1M 上下文 · 输入 $0.07/M · 支持推理",
-      "href": "/models/hy4-1-flash/",
-      "shared": 9
+      "type": "news",
+      "key": null,
+      "vendor": "meta",
+      "vendorName": "Meta Llama",
+      "name": "llama-models · Utilities intended for use with Llama models.",
+      "date": "2026-12-25",
+      "facts": {},
+      "text": "llama-models · Utilities intended for use with Llama models.",
+      "href": "https://github.com/meta-llama/llama-models/releases",
+      "source": "Meta Llama",
+      "external": true
     },
     {
       "type": "news",
@@ -51,11 +82,24 @@
       "vendor": "mistral",
       "vendorName": "Mistral AI",
       "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "facts": {},
       "text": "llm-d-router-public · Inference scheduler for llm-d",
       "href": "https://github.com/mistralai/llm-d-router-public/releases",
       "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "Qwen-Live-Delivery-Plugin · 仓库更新",
+      "date": "2026-12-24",
+      "facts": {},
+      "text": "Qwen-Live-Delivery-Plugin · 仓库更新",
+      "href": "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin/releases",
+      "source": "Qwen",
       "external": true
     },
     {
@@ -69,110 +113,6 @@
       "text": "GLM-5 · GLM-5: From Vibe Coding to Agentic Engineering",
       "href": "https://github.com/zai-org/GLM-5/releases",
       "source": "智谱 AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "Animating worlds",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "Animating worlds",
-      "href": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "openai",
-      "vendorName": "OpenAI",
-      "name": "A Sonnet for Another Machine",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "A Sonnet for Another Machine",
-      "href": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "deepseek-harness · DeepSeek Harness: Everything is a Plugin.",
-      "href": "https://github.com/deepseek-ai/deepseek-harness/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "href": "https://github.com/deepseek-ai/3FS/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "meta",
-      "vendorName": "Meta Llama",
-      "name": "PurpleLlama · Set of tools to assess and improve LLM security.",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "PurpleLlama · Set of tools to assess and improve LLM security.",
-      "href": "https://github.com/meta-llama/PurpleLlama/releases",
-      "source": "Meta Llama",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-vibe · Minimal CLI coding agent by Mistral",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "mistral-vibe · Minimal CLI coding agent by Mistral",
-      "href": "https://github.com/mistralai/mistral-vibe/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "mistral-common · Official inference library for pre-processing of Mistral models",
-      "href": "https://github.com/mistralai/mistral-common/releases",
-      "source": "Mistral AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "mistral",
-      "vendorName": "Mistral AI",
-      "name": "cli · 仓库更新",
-      "date": "2026-12-23",
-      "facts": {},
-      "text": "cli · 仓库更新",
-      "href": "https://github.com/mistralai/cli/releases",
-      "source": "Mistral AI",
       "external": true
     }
   ]
