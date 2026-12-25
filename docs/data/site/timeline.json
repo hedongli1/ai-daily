@@ -2,6 +2,15 @@
   "date": "2026-12-25",
   "timeline": [
     {
+      "n": "hy4-1-flash",
+      "name": "Hy4.1 flash",
+      "vn": "腾讯混元",
+      "rel": "2026-12-24",
+      "ctx": 1048576,
+      "in": 0.074858,
+      "open": 1
+    },
+    {
       "n": "claude-sonnet-5-6",
       "name": "Claude Sonnet 5.6",
       "vn": "Anthropic",
@@ -152,6 +161,15 @@
       "rel": "2026-12-14",
       "ctx": 1048576,
       "in": 0.15,
+      "open": 1
+    },
+    {
+      "n": "deepseek-v4-1-flash",
+      "name": "DeepSeek V4.1 Flash",
+      "vn": "阿里云",
+      "rel": "2026-12-14",
+      "ctx": 1000000,
+      "in": 0.29754,
       "open": 1
     },
     {
@@ -369,15 +387,6 @@
       "ctx": 1050000,
       "in": 8,
       "open": 0
-    },
-    {
-      "n": "hy4-flash",
-      "name": "Hy4 flash",
-      "vn": "腾讯混元",
-      "rel": "2026-11-16",
-      "ctx": 1048576,
-      "in": 0.074858,
-      "open": 1
     },
     {
       "n": "qwen4-max",
@@ -827,15 +836,6 @@
       "rel": "2026-09-10",
       "ctx": 262144,
       "in": 0.075,
-      "open": 1
-    },
-    {
-      "n": "deepseek-v4-1-flash",
-      "name": "DeepSeek V4.1 Flash",
-      "vn": "阿里云",
-      "rel": "2026-09-10",
-      "ctx": 1000000,
-      "in": 0.29754,
       "open": 1
     },
     {

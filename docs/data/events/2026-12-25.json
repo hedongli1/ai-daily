@@ -4,12 +4,12 @@
   "mode": "diff",
   "baselineDate": "2026-12-24",
   "counts": {
-    "new": 0,
-    "retired": 0,
+    "new": 1,
+    "retired": 1,
     "price": 0,
     "context": 0,
-    "news": 12,
-    "facts": 0,
+    "news": 11,
+    "facts": 2,
     "newsAttached": 0
   },
   "degraded": [
@@ -50,13 +50,13 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     {
       "id": "QwenLM",
       "label": "Qwen",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "id": "meta-llama",
@@ -79,12 +79,23 @@
   ],
   "events": [
     {
+      "type": "retired",
+      "key": "tencent-token-plan/Hy4 flash",
+      "vendor": "tencent-tokenhub",
+      "vendorName": "腾讯混元",
+      "name": "Hy4 flash",
+      "date": "2026-12-25",
+      "facts": {},
+      "text": "已从 腾讯混元 下架",
+      "href": "/vendors/tencent-tokenhub/"
+    },
+    {
       "type": "news",
       "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
       "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "facts": {},
       "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
@@ -92,17 +103,22 @@
       "external": true
     },
     {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "FlashQLA · high-performance linear attention kernel library built on TileLang",
+      "type": "new",
+      "key": "tencent-token-plan/Hy4.1 flash",
+      "vendor": "tencent-tokenhub",
+      "vendorName": "腾讯混元",
+      "name": "Hy4.1 flash",
       "date": "2026-12-24",
-      "facts": {},
-      "text": "FlashQLA · high-performance linear attention kernel library built on TileLang",
-      "href": "https://github.com/QwenLM/FlashQLA/releases",
-      "source": "Qwen",
-      "external": true
+      "facts": {
+        "ctx": 1048576,
+        "in": 0.074858,
+        "outCost": 0.299433,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "Hy4.1 flash · 开源 · 1M 上下文 · 输入 $0.07/M · 支持推理",
+      "href": "/models/hy4-1-flash/",
+      "shared": 9
     },
     {
       "type": "news",
