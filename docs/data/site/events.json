@@ -40,6 +40,19 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "date": "2026-12-26",
+      "facts": {},
+      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "deepseek",
       "vendorName": "DeepSeek",
       "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
@@ -48,19 +61,6 @@
       "text": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
       "href": "https://github.com/deepseek-ai/3FS/releases",
       "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-25",
-      "facts": {},
-      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
       "external": true
     },
     {
@@ -114,6 +114,42 @@
       "href": "https://github.com/zai-org/GLM-5/releases",
       "source": "智谱 AI",
       "external": true
+    },
+    {
+      "type": "new",
+      "key": "alibaba/Macaron V1.1 Venti Max",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "Macaron V1.1 Venti Max",
+      "date": "2026-09-22",
+      "facts": {
+        "ctx": 1048576,
+        "in": 4,
+        "outCost": 20,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "Macaron V1.1 Venti Max · 开源 · 1M 上下文 · 输入 $4/M · 支持推理",
+      "href": "/models/macaron-v1-1-venti-max/",
+      "shared": 1
+    },
+    {
+      "type": "new",
+      "key": "alibaba/Macaron V1.1 Venti Ultra",
+      "vendor": "alibaba",
+      "vendorName": "阿里云",
+      "name": "Macaron V1.1 Venti Ultra",
+      "date": "2026-09-22",
+      "facts": {
+        "ctx": 1048576,
+        "in": 4,
+        "outCost": 20,
+        "open": true,
+        "reasoning": true
+      },
+      "text": "Macaron V1.1 Venti Ultra · 开源 · 1M 上下文 · 输入 $4/M · 支持推理",
+      "href": "/models/macaron-v1-1-venti-ultra/",
+      "shared": 1
     }
   ]
 }
