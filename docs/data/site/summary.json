@@ -7,7 +7,7 @@
     "retired": 0,
     "price": 1,
     "context": 1,
-    "news": 6,
+    "news": 9,
     "facts": 4,
     "newsAttached": 0
   },
@@ -67,19 +67,19 @@
       "id": "mistralai",
       "label": "Mistral AI",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "id": "zai-org",
       "label": "智谱 AI",
       "status": "ok",
-      "count": 2
+      "count": 3
     }
   ],
   "totals": {
     "originVendors": 32,
     "originModels": 689,
     "channels": 291,
-    "allEntries": 10839
+    "allEntries": 10849
   }
 }
