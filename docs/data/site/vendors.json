@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "vendors": [
     {
       "id": "databricks",
@@ -114,20 +114,20 @@
       "country": "cn"
     },
     {
-      "id": "minimax",
-      "name": "MiniMax",
-      "n": 10,
-      "cheapest": 0.1494,
-      "latest": "2026-12-14",
-      "country": "cn"
-    },
-    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
       "country": "intl"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "n": 10,
+      "cheapest": 0.1494,
+      "latest": "2026-12-14",
+      "country": "cn"
     },
     {
       "id": "arcee",
@@ -154,12 +154,12 @@
       "country": "cn"
     },
     {
-      "id": "moonshotai",
-      "name": "月之暗面",
-      "n": 6,
-      "cheapest": 0.9711,
-      "latest": "2026-10-23",
-      "country": "cn"
+      "id": "sakana",
+      "name": "Sakana AI",
+      "n": 4,
+      "cheapest": 0.95,
+      "latest": "2026-12-15",
+      "country": "intl"
     },
     {
       "id": "meta",
@@ -170,12 +170,12 @@
       "country": "intl"
     },
     {
-      "id": "sakana",
-      "name": "Sakana AI",
-      "n": 4,
-      "cheapest": 0.95,
-      "latest": "2026-12-15",
-      "country": "intl"
+      "id": "moonshotai",
+      "name": "月之暗面",
+      "n": 6,
+      "cheapest": 0.9711,
+      "latest": "2026-10-23",
+      "country": "cn"
     },
     {
       "id": "bailing",
@@ -226,22 +226,6 @@
       "country": "intl"
     },
     {
-      "id": "longcat",
-      "name": "美团 LongCat",
-      "n": 3,
-      "cheapest": 0.3,
-      "latest": "2026-12-18",
-      "country": "cn"
-    },
-    {
-      "id": "upstage",
-      "name": "Upstage",
-      "n": 3,
-      "cheapest": 0.03,
-      "latest": "2026-12-03",
-      "country": "intl"
-    },
-    {
       "id": "cerebras",
       "name": "Cerebras",
       "n": 2,
@@ -256,6 +240,22 @@
       "cheapest": 1.05,
       "latest": "2024-05-15",
       "country": "intl"
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "n": 3,
+      "cheapest": 0.03,
+      "latest": "2026-12-03",
+      "country": "intl"
+    },
+    {
+      "id": "longcat",
+      "name": "美团 LongCat",
+      "n": 3,
+      "cheapest": 0.3,
+      "latest": "2026-12-18",
+      "country": "cn"
     }
   ]
 }
