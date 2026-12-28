@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -359,7 +359,7 @@
       "domains": {
         "Language,Multimodal,Vision": {
           "n": 21,
-          "avg": 0.5908,
+          "avg": 0.5896,
           "best": 1
         }
       },
@@ -463,11 +463,11 @@
       "name": "Claude Opus 5.5"
     },
     "claude-opus-5-6": {
-      "runs": 9,
+      "runs": 11,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 9,
-          "avg": 0.8001,
+          "n": 11,
+          "avg": 0.7113,
           "best": 1
         }
       },
@@ -511,11 +511,11 @@
       "name": "Claude Sonnet 5.5"
     },
     "claude-sonnet-5-6": {
-      "runs": 8,
+      "runs": 11,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 8,
-          "avg": 0.6819,
+          "n": 11,
+          "avg": 0.5138,
           "best": 1
         }
       },
@@ -907,11 +907,11 @@
       "name": "Gemini 4 Neon"
     },
     "gemini-helium": {
-      "runs": 9,
+      "runs": 12,
       "domains": {
         "(未标注)": {
-          "n": 9,
-          "avg": 0.7803,
+          "n": 12,
+          "avg": 0.6252,
           "best": 1
         }
       },
@@ -943,11 +943,11 @@
       "name": "GPT-6.2 Sol"
     },
     "gpt-6-3-astra": {
-      "runs": 15,
+      "runs": 18,
       "domains": {
         "Language,Multimodal,Vision,Audio": {
-          "n": 15,
-          "avg": 0.8068,
+          "n": 18,
+          "avg": 0.7723,
           "best": 1
         }
       },

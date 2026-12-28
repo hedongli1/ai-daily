@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -253,7 +253,7 @@
       "domains": {
         "Language,Multimodal,Vision": {
           "n": 21,
-          "avg": 0.5908,
+          "avg": 0.5896,
           "best": 1
         }
       }
@@ -351,6 +351,18 @@
           "n": 20,
           "avg": 0.4999,
           "best": 0.8737
+        }
+      }
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "release": "2026-12-11",
+      "nRuns": 18,
+      "domains": {
+        "Language,Multimodal,Vision,Audio": {
+          "n": 18,
+          "avg": 0.7723,
+          "best": 1
         }
       }
     },
@@ -583,18 +595,6 @@
       }
     },
     {
-      "model": "GPT-6.3 Astra",
-      "release": "2026-12-11",
-      "nRuns": 15,
-      "domains": {
-        "Language,Multimodal,Vision,Audio": {
-          "n": 15,
-          "avg": 0.8068,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Gemini 4 Carbon",
       "release": "2026-11-10",
       "nRuns": 15,
@@ -751,6 +751,18 @@
       }
     },
     {
+      "model": "Gemini Helium",
+      "release": "2026-12-18",
+      "nRuns": 12,
+      "domains": {
+        "(未标注)": {
+          "n": 12,
+          "avg": 0.6252,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Muse Ember",
       "release": "2026-11-09",
       "nRuns": 12,
@@ -783,6 +795,30 @@
           "n": 12,
           "avg": 0.389,
           "best": 0.9333
+        }
+      }
+    },
+    {
+      "model": "Claude Sonnet 5.6",
+      "release": "2026-12-21",
+      "nRuns": 11,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 11,
+          "avg": 0.5138,
+          "best": 1
+        }
+      }
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "release": "2026-12-21",
+      "nRuns": 11,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 11,
+          "avg": 0.7113,
+          "best": 1
         }
       }
     },
@@ -943,30 +979,6 @@
       }
     },
     {
-      "model": "Claude Opus 5.6",
-      "release": "2026-12-21",
-      "nRuns": 9,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 9,
-          "avg": 0.8001,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "Gemini Helium",
-      "release": "2026-12-18",
-      "nRuns": 9,
-      "domains": {
-        "(未标注)": {
-          "n": 9,
-          "avg": 0.7803,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Muse Glimmer 1.5",
       "release": "2026-12-18",
       "nRuns": 9,
@@ -1083,18 +1095,6 @@
           "n": 9,
           "avg": 0.4482,
           "best": 0.9111
-        }
-      }
-    },
-    {
-      "model": "Claude Sonnet 5.6",
-      "release": "2026-12-21",
-      "nRuns": 8,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 8,
-          "avg": 0.6819,
-          "best": 1
         }
       }
     },
