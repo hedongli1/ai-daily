@@ -1,147 +1,287 @@
 {
  "query": "大模型评测",
  "order": "pubdate",
- "fetchedAt": "2026-12-26T23:54:00.374Z",
+ "fetchedAt": "2026-12-28T00:08:30.084Z",
  "rows": [
+  {
+   "title": "上海AI实验室开源Sage Evolve！黑盒动态观测驱动的大模型递归自进化框架，彻底解决自适应过拟合与评测污染难题 【大模型自进化】【LLM后训练】【开源框架",
+   "up": "",
+   "play": 1,
+   "pub": "2026/12/28",
+   "bvid": "BV1Fs2HzbEEz"
+  },
+  {
+   "title": "首个全双工音视对话交互动力学基准发布！2×2×2 taxonomoy覆盖9大任务，实测13款现有系统暴露性能短板 【多模态交互】【AI基准评测】【全双工对话】",
+   "up": "",
+   "play": 3,
+   "pub": "2026/12/27",
+   "bvid": "BV1Co2HziEuy"
+  },
+  {
+   "title": "Kimi K3.2 Flash象棋首秀！67步鏖战小鲸鱼DeepSeek谁能封王？ | AI中国象棋季后挑战赛",
+   "up": "",
+   "play": 45,
+   "pub": "2026/12/27",
+   "bvid": "BV1Sz2JzgE5i"
+  },
+  {
+   "title": "混元4.1 Flash象棋首秀！国产Flash正面对决小鲸鱼DeepSeek | AI中国象棋季后挑战赛",
+   "up": "",
+   "play": 38,
+   "pub": "2026/12/27",
+   "bvid": "BV1Sz2JzgEUz"
+  },
+  {
+   "title": "Kimi K3.2 Flash五子棋首秀！48手拉锯单挑小海螺MiniMax M4，谁能连五收官？ | AI五子棋挑战赛",
+   "up": "",
+   "play": 37,
+   "pub": "2026/12/27",
+   "bvid": "BV1S62JzzEEh"
+  },
+  {
+   "title": "突破传统机器中心安全局限！21.6万样本具身AI以人为中心安全基准全新发布 【具身智能】【AI安全】【基准评测】",
+   "up": "",
+   "play": 6,
+   "pub": "2026/12/27",
+   "bvid": "BV1mm2HzkE4U"
+  },
+  {
+   "title": "前沿大模型能自主搞定计算机视觉全流程任务吗？全新AutoCV-Bench基准深度解读 【计算机视觉】【大模型基准评测】",
+   "up": "",
+   "play": 1,
+   "pub": "2026/12/27",
+   "bvid": "BV1d42JzEE28"
+  },
+  {
+   "title": "首个面向智能体实验室的全场景评测基准FEAL发布！覆盖9大科学领域，实测12款大模型实验室实操能力 【AI智能体】【科研自动化】【大模型评测】",
+   "up": "",
+   "play": 5,
+   "pub": "2026/12/27",
+   "bvid": "BV1ds2JzSEkw"
+  },
+  {
+   "title": "打破世界生成评测壁垒！首个覆盖全范式的万级规模统一基准WorldAtlas发布，44款主流模型实测暴露当前世界智能核心短板 【世界生成基准解读】【AI前沿研究】",
+   "up": "",
+   "play": 5,
+   "pub": "2026/12/27",
+   "bvid": "BV1fn2JzpETe"
+  },
+  {
+   "title": "怎么做质量体系建设",
+   "up": "",
+   "play": 52,
+   "pub": "2026/12/27",
+   "bvid": "BV16s2GzqEGW"
+  },
+  {
+   "title": "开源榜排名第三的模型 NemoChonk-Nano-95B-A7B。GPT 6.3、DeepSeek 1214、千问 4 同场测试",
+   "up": "",
+   "play": 611,
+   "pub": "2026/12/27",
+   "bvid": "BV1Gu2jzNEdj"
+  },
+  {
+   "title": "混元4.1 Flash五子棋首秀！国产轻骑兵单挑豆包2.2 Turbo，全程零失误谁能连五？ | AI五子棋挑战赛",
+   "up": "",
+   "play": 322,
+   "pub": "2026/12/27",
+   "bvid": "BV1bL2jzFEYA"
+  },
+  {
+   "title": "GPT-Ada 和 Fable 5.2 实测：做电影特效、搭游戏关卡，再用 MP4 重建 AE 工程",
+   "up": "",
+   "play": 189,
+   "pub": "2026/12/27",
+   "bvid": "BV17z2jzCEiu"
+  },
+  {
+   "title": "马斯克晒Grok 4.8内部跑分：1.8T飙到56.8分冲进前六，500B小模型快到离谱",
+   "up": "",
+   "play": 614,
+   "pub": "2026/12/27",
+   "bvid": "BV1xp2jzsEsG"
+  },
+  {
+   "title": "【拆解】2.38万星 Magnitude：拿固态硬盘当显存流式跑大模型？12G显卡实测与三大短板",
+   "up": "",
+   "play": 143,
+   "pub": "2026/12/27",
+   "bvid": "BV1Hb2jznExa"
+  },
+  {
+   "title": "HIT Webinar [朱心远 蚂蚁健康] 面向普惠医疗的 AI 评测：InclusionMed 的设计与实践",
+   "up": "",
+   "play": 22,
+   "pub": "2026/12/27",
+   "bvid": "BV1BoSwz1Ey9"
+  },
+  {
+   "title": "飞机机动性分析：Astra VS 军事专家",
+   "up": "",
+   "play": 366,
+   "pub": "2026/12/27",
+   "bvid": "BV1KXSJzVEc7"
+  },
+  {
+   "title": "我让9个AI写代码，打糖豆人派对大乱斗！谁是最强模型？",
+   "up": "",
+   "play": 1099,
+   "pub": "2026/12/27",
+   "bvid": "BV1e827zzE3m"
+  },
+  {
+   "title": "【2027最硬核公开课】斯坦福把AI Agent讲透了！19讲拆到骨头：原理、记忆、多智能体、评测、安全，从AutoGPT到主动型Agent，一门课吃透",
+   "up": "",
+   "play": 304,
+   "pub": "2026/12/27",
+   "bvid": "BV1c327zQEwQ"
+  },
+  {
+   "title": "54 - 卷王 vs 快枪手！混元4.1 Flash 690.8分包揽性价比前二，Kimi K3.2 Flash 14.8分钟创全榜最快纪录 | 大模型高考排行",
+   "up": "",
+   "play": 561,
+   "pub": "2026/12/27",
+   "bvid": "BV1jq25zTEYJ"
+  },
+  {
+   "title": "【2027最新】AI产品经理面试必看教程！一篇带你学透模型选型+微调数据+评测体系+Agent系统，全程干货讲解！存下吧！真的很难找全的！AI/大模型/AI应用",
+   "up": "",
+   "play": 1016,
+   "pub": "2026/12/27",
+   "bvid": "BV1vhS7zUESS"
+  },
+  {
+   "title": "RTX 5060 Ti 16G 跑本地大模型，能平替付费模型吗？三个模型手搓 3D 海岛实测",
+   "up": "",
+   "play": 352,
+   "pub": "2026/12/27",
+   "bvid": "BV11k2LzQE3G"
+  },
+  {
+   "title": "【中配】Intellect-4 实测：原生递归模型如何通过 Python 内核“思考”",
+   "up": "",
+   "play": 9,
+   "pub": "2026/12/27",
+   "bvid": "BV1ay2Gz9ELk"
+  },
+  {
+   "title": "【中配】看完就能搞懂递归语言模型RLM如何自主派生子代理",
+   "up": "",
+   "play": 8,
+   "pub": "2026/12/27",
+   "bvid": "BV1RE2Vz8Evi"
+  },
+  {
+   "title": "别一个人摸黑玩 AI 了｜聊聊模型、提示词与自动化的综合交流群",
+   "up": "",
+   "play": 10,
+   "pub": "2026/12/27",
+   "bvid": "BV18x2VzdE1C"
+  },
+  {
+   "title": "8GB显存本地部署，测评YuE2和Ace Music V1 Flash两个前沿音乐大模型表现",
+   "up": "",
+   "play": 120,
+   "pub": "2026/12/27",
+   "bvid": "BV1YF2Gz9Epn"
+  },
   {
    "title": "【中配】INTELLECT-4：模型在特定框架下训练，性能竟能提升这么多",
    "up": "",
-   "play": 6,
+   "play": 26,
    "pub": "2026/12/26",
    "bvid": "BV1ew25zcERw"
   },
   {
    "title": "识破 5 道输给识破 3 道",
    "up": "",
-   "play": 0,
+   "play": 60,
    "pub": "2026/12/26",
    "bvid": "BV1SCS7z6EGZ"
   },
   {
    "title": "[快学]让 12 个 AI 替我干活，我才知道谁在摸鱼",
    "up": "",
-   "play": 10,
+   "play": 193,
    "pub": "2026/12/26",
    "bvid": "BV1GfSEzJEUL"
   },
   {
+   "title": "Gemini的蒙面猜身份挑战",
+   "up": "",
+   "play": 136,
+   "pub": "2026/12/26",
+   "bvid": "BV15dSEzHEdy"
+  },
+  {
    "title": "蚂蚁百灵 3.3 Flash 开源，对比 DeepSeek V4.1 Flash 1214：综合只差 1 分，20 项评测差在哪？",
    "up": "",
-   "play": 116,
+   "play": 172,
    "pub": "2026/12/26",
    "bvid": "BV1T3SJz3EjV"
   },
   {
    "title": "替代刷爆的AI高考！让DeepSeek V4.1 Flash打《缺氧》无尽人口压力测试，能活几周期？| 缺氧大模型排行榜01",
    "up": "",
-   "play": 213,
+   "play": 2856,
    "pub": "2026/12/26",
    "bvid": "BV1hrSJzSEcV"
   },
   {
    "title": "Seedance 2.5/2.6 微表情对比实测：同一版提示词，只换模型差距有多大",
    "up": "",
-   "play": 109,
+   "play": 414,
    "pub": "2026/12/26",
    "bvid": "BV1aBSJzQEsa"
   },
   {
    "title": "大模型怎么个个都排第一？我做了个能查回原表的网站",
    "up": "",
-   "play": 661,
+   "play": 4040,
    "pub": "2026/12/26",
    "bvid": "BV1hCSJzEErV"
   },
   {
    "title": "【拆解】14.1万星 llama.cpp：50MB 纯C++断网跑大模型，32并发为何快近8倍？",
    "up": "",
-   "play": 143,
+   "play": 167,
    "pub": "2026/12/26",
    "bvid": "BV1WfSJzMEXw"
   },
   {
    "title": "Glimmer 1.5 vs Qwen4：写代码各赢一局，核查长文耗时竟是对方的3倍！",
    "up": "",
-   "play": 661,
+   "play": 1063,
    "pub": "2026/12/26",
    "bvid": "BV1n7S7zbEaq"
   },
   {
    "title": "【斯坦福CS336 2025】EP12｜大模型评测体系 Evaluation 深度剖析（中英精校）",
    "up": "",
-   "play": 1,
+   "play": 4,
    "pub": "2026/12/26",
    "bvid": "BV1hzS7zVEDH"
   },
   {
    "title": "2026年，AI 加速了生成，谁来完成交付？",
    "up": "",
-   "play": 74,
+   "play": 100,
    "pub": "2026/12/26",
    "bvid": "BV1DkS7z3EgS"
   },
   {
    "title": "才过去几个月，中美AI的差距怎么这么大了？【深度拆解】",
    "up": "",
-   "play": 10843,
+   "play": 53486,
    "pub": "2026/12/26",
    "bvid": "BV1ePS5z6EDN"
   },
   {
    "title": "逃婚新娘拉开车门撞见逃婚新郎！Meta Muse 2 双人30秒一镜到底压测：男女声零串音，用19.5秒台词法治好嘴瓢",
    "up": "",
-   "play": 105,
+   "play": 134,
    "pub": "2026/12/26",
    "bvid": "BV1oKSEzREDF"
-  },
-  {
-   "title": "国产三大Flash模型同桌斗地主！DeepSeek×混元4.1×Kimi3.2谁封神？",
-   "up": "",
-   "play": 315,
-   "pub": "2026/12/26",
-   "bvid": "BV1WQS7zNEUJ"
-  },
-  {
-   "title": "【一镜到底4K原声大片】FMS航模双50涵道S-3A维京：推荐新手进阶练习五边航线/垂尾转向/倒飞特技，侧飞困难，四位滚和慢滚压力大，4S动力弱筋斗需要全油门…",
-   "up": "",
-   "play": 533,
-   "pub": "2026/12/26",
-   "bvid": "BV1WdS7zYEsn"
-  },
-  {
-   "title": "AI测试岗JD看着像老岗位换名：Cursor、Claude Code进加分项，验收校验、去重、评测集、同口径回归怎么补",
-   "up": "",
-   "play": 41,
-   "pub": "2026/12/26",
-   "bvid": "BV18BSLzKEPq"
-  },
-  {
-   "title": "5大AI工具盲测：Qwen4与Mistral5Nano构建钓鱼游戏",
-   "up": "",
-   "play": 66,
-   "pub": "2026/12/26",
-   "bvid": "BV1HUSVzDEC4"
-  },
-  {
-   "title": "【AI前端实测】Claude Opus 5.6 最强前端",
-   "up": "",
-   "play": 447,
-   "pub": "2026/12/26",
-   "bvid": "BV1e4SLzCE3g"
-  },
-  {
-   "title": "【AI十项全能不限时】国模第一！Kimi K3.2 Flash MAX雷霆思考，但有用？",
-   "up": "",
-   "play": 4798,
-   "pub": "2026/12/26",
-   "bvid": "BV1tES5zcEHM"
-  },
-  {
-   "title": "评测超越GPT-6.2 Astra！上海交大发布生物信息学大模型FX-Bio-1215",
-   "up": "",
-   "play": 13,
-   "pub": "2026/12/26",
-   "bvid": "BV1WbS5zWE2d"
   }
  ]
 }
