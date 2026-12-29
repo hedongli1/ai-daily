@@ -8,7 +8,7 @@
     "retired": 0,
     "price": 1,
     "context": 0,
-    "news": 7,
+    "news": 6,
     "facts": 2,
     "newsAttached": 0
   },
@@ -50,7 +50,7 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 5
+      "count": 3
     },
     {
       "id": "QwenLM",
@@ -108,36 +108,10 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "google",
-      "vendorName": "Google Blog · AI",
-      "name": "6 ways to stick to your 2027 resolutions with Search",
-      "date": "2026-12-28",
-      "facts": {},
-      "text": "6 ways to stick to your 2027 resolutions with Search",
-      "href": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google Blog · AI",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
-      "vendor": "deepseek",
-      "vendorName": "DeepSeek",
-      "name": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
-      "date": "2026-12-28",
-      "facts": {},
-      "text": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
-      "href": "https://github.com/deepseek-ai/DeepJIT/releases",
-      "source": "DeepSeek",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
       "vendor": "alibaba",
       "vendorName": "Qwen",
       "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "facts": {},
       "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
       "href": "https://github.com/QwenLM/qwen-code/releases",
@@ -150,11 +124,24 @@
       "vendor": "mistral",
       "vendorName": "Mistral AI",
       "name": "llm-d-router-public · Inference scheduler for llm-d",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "facts": {},
       "text": "llm-d-router-public · Inference scheduler for llm-d",
       "href": "https://github.com/mistralai/llm-d-router-public/releases",
       "source": "Mistral AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "google",
+      "vendorName": "Google Blog · AI",
+      "name": "6 ways to stick to your 2027 resolutions with Search",
+      "date": "2026-12-28",
+      "facts": {},
+      "text": "6 ways to stick to your 2027 resolutions with Search",
+      "href": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google Blog · AI",
       "external": true
     },
     {
