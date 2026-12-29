@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "board": {
     "latest": [
       {
@@ -57,10 +57,10 @@
     ],
     "mostChannels": [
       {
-        "n": "glm-5-3-flash",
-        "name": "GLM-5.3-Flash",
+        "n": "glm-5-3",
+        "name": "GLM-5.3",
         "vn": "智谱 AI",
-        "val": 142,
+        "val": 141,
         "metric": "渠道数"
       }
     ]
@@ -68,7 +68,7 @@
   "domainLeaders": [
     {
       "tag": "Language",
-      "models": 104,
+      "models": 105,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
@@ -78,7 +78,7 @@
     },
     {
       "tag": "Multimodal",
-      "models": 65,
+      "models": 66,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
@@ -88,7 +88,7 @@
     },
     {
       "tag": "Vision",
-      "models": 63,
+      "models": 64,
       "n": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "vn": "OpenAI",
@@ -98,7 +98,7 @@
     },
     {
       "tag": "Video",
-      "models": 18,
+      "models": 19,
       "n": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vn": "谷歌",

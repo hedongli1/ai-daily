@@ -1,287 +1,147 @@
 {
  "query": "AI新模型",
  "order": "pubdate",
- "fetchedAt": "2026-12-28T20:27:47.922Z",
+ "fetchedAt": "2026-12-29T17:38:10.803Z",
  "rows": [
   {
-   "title": "AI一天，人间一年 | GPT Ada 和 Claude Opus 5.6 在 GDPx 上只差 0.1 个百分点，谁比上一代进步更大？",
+   "title": "【医学影像AI】视觉新霸主Vision Transformer(ViT)原理解析：为何小样本硬训必崩？Nature RETFound拆解",
+   "up": "",
+   "play": 0,
+   "pub": "2026/12/29",
+   "bvid": "BV1xX2gz6EMy"
+  },
+  {
+   "title": "DSH 0.4.0-rc.2 预发布！DeepSeek 新模型大概率就在这两天？",
+   "up": "",
+   "play": 1278,
+   "pub": "2026/12/29",
+   "bvid": "BV1wZ2gzTEen"
+  },
+  {
+   "title": "AI 新世界的参差，大睡理论是否正确｜用 Astra 模型遵守工作流",
+   "up": "",
+   "play": 10,
+   "pub": "2026/12/29",
+   "bvid": "BV1t22gzyEjX"
+  },
+  {
+   "title": "DeepSeek 要发新模型了？Harness 连发五版、API 又崩了，先看证据",
+   "up": "",
+   "play": 834,
+   "pub": "2026/12/29",
+   "bvid": "BV1bZ2TzzERy"
+  },
+  {
+   "title": "平民本地模型新神：agent venus超越qwen3.8 flash next",
+   "up": "",
+   "play": 289,
+   "pub": "2026/12/29",
+   "bvid": "BV1En2Mz9En3"
+  },
+  {
+   "title": "80美元买纸书切书脊，扫完直接销毁？Meta密档曝光：买空全球扫描仪狂扫2000万册，AI真没数据喂了！",
+   "up": "",
+   "play": 128,
+   "pub": "2026/12/29",
+   "bvid": "BV1wk2FzqE7k"
+  },
+  {
+   "title": "威猛推出新一代 MES 系统 TEMI Next：数据抓准抓全，AI 才真正可用。一套统一模型，覆盖注塑、装配、灌装、包装全流程。",
    "up": "",
    "play": 1,
-   "pub": "2026/12/28",
-   "bvid": "BV1yj2czVEUE"
+   "pub": "2026/12/29",
+   "bvid": "BV1EE2Kz7EfE"
   },
   {
-   "title": "MAGI-2 开源了！开源王炸新模型，看到配置我傻了",
+   "title": "2026年的AI大模型新风口与新机会有到底都有哪些？红利在哪，为什么现在人人都想学？",
    "up": "",
-   "play": 167,
-   "pub": "2026/12/28",
-   "bvid": "BV12V2czLEQ1"
+   "play": 83,
+   "pub": "2026/12/29",
+   "bvid": "BV15s2KzVERr"
   },
   {
-   "title": "通义千问开源新一代图像生成大模型！单模型统一文生图/多图编辑/透明图生成，速度性能双碾压开源SOTA 【文生图大模型】【开源AI模型解读】",
-   "up": "",
-   "play": 11,
-   "pub": "2026/12/28",
-   "bvid": "BV14Q2czJEP5"
-  },
-  {
-   "title": "一年40场发布会、82%的词元跑在3个月内新模型上：2026年终盘点，2027拼什么？",
-   "up": "",
-   "play": 1,
-   "pub": "2026/12/28",
-   "bvid": "BV1xU1fzCEYL"
-  },
-  {
-   "title": "Ming-Image-0.2-Design图像模型登顶新王，游戏/插画/海报AI绘画开源模型测评对比",
-   "up": "",
-   "play": 313,
-   "pub": "2026/12/28",
-   "bvid": "BV1XB1fznEpw"
-  },
-  {
-   "title": "【远古时代装机猿】弹幕：越学习新技能越焦虑，我们到底在未来Ai扮演什么样的角色？",
-   "up": "",
-   "play": 1523,
-   "pub": "2026/12/28",
-   "bvid": "BV1Yv1fzpE45"
-  },
-  {
-   "title": "AI可以生成毛发了？一个新玩具AI毛发来了 虚幻引擎UE5.9+Rodin",
-   "up": "",
-   "play": 2064,
-   "pub": "2026/12/28",
-   "bvid": "BV1d32FzZErk"
-  },
-  {
-   "title": "面试官问：2000万日单老客服上AI怕搞崩？新老并行4档灰度源码实测",
-   "up": "",
-   "play": 48,
-   "pub": "2026/12/28",
-   "bvid": "BV1Fy2FzKEz7"
-  },
-  {
-   "title": "程序员挖海外AI漏洞单笔给四万三？实测白帽挑冷门新池与避重全流程",
-   "up": "",
-   "play": 97,
-   "pub": "2026/12/28",
-   "bvid": "BV1Zs2HztEoM"
-  },
-  {
-   "title": "【中文配音】吴恩达团队新课《AI 编程工作流：从云端到本地》Claude Code→OpenCode→本地模型实战",
-   "up": "",
-   "play": 52,
-   "pub": "2026/12/28",
-   "bvid": "BV1fk1ZzZEkg"
-  },
-  {
-   "title": "Human 1.0 首发实测",
-   "up": "",
-   "play": 31,
-   "pub": "2026/12/28",
-   "bvid": "BV1Qc2czWEvk"
-  },
-  {
-   "title": "[中配]Gemini新SOTA模型将逆天！Claude发现氢弹？！GPT-6.3 Luna与Grok 4.8！AI新闻 [WorldofAI]",
-   "up": "",
-   "play": 675,
-   "pub": "2026/12/28",
-   "bvid": "BV1ZD2FzcEz3"
-  },
-  {
-   "title": "你每天用AI，这个地方真的选对了吗？",
-   "up": "",
-   "play": 8,
-   "pub": "2026/12/28",
-   "bvid": "BV1UT2czJEkd"
-  },
-  {
-   "title": "新Grok明天发布，AA评分60？ | AI晚报 2026-12-28",
-   "up": "",
-   "play": 630,
-   "pub": "2026/12/28",
-   "bvid": "BV1Ld2FzZEju"
-  },
-  {
-   "title": "AI圈大地震！SpaceXSI 明示将发 Grok 新模型，马斯克炼化 Souper Intelligence，爆料 AA 60分直逼 Astra！",
-   "up": "",
-   "play": 49718,
-   "pub": "2026/12/28",
-   "bvid": "BV1RR2FztE8z"
-  },
-  {
-   "title": "同样是Opus 5.6，为什么你的模型这么糙？二次元3D角色建模全流程",
-   "up": "",
-   "play": 1092,
-   "pub": "2026/12/28",
-   "bvid": "BV1LT1ZzXEh3"
-  },
-  {
-   "title": "近400家具身公司撞上大模型！出发得早不丢人！｜2026具身年终复盘",
-   "up": "",
-   "play": 951,
-   "pub": "2026/12/28",
-   "bvid": "BV19V1ZzUEkj"
-  },
-  {
-   "title": "实测GPT6.3建BIM模型全流程！结构|电气|给排水|暖通，BIM新时代来了！",
-   "up": "",
-   "play": 733,
-   "pub": "2026/12/28",
-   "bvid": "BV1ro1oz8EB5"
-  },
-  {
-   "title": "AI坦克不是真打？拆解联汇端侧新模型",
-   "up": "",
-   "play": 60,
-   "pub": "2026/12/28",
-   "bvid": "BV1iP1ZzRE22"
-  },
-  {
-   "title": "95B开源新模型！Mistral 5 Nano九项硬核实测：能打赢Qwen吗？",
-   "up": "",
-   "play": 146,
-   "pub": "2026/12/28",
-   "bvid": "BV1EMSnzwEN7"
-  },
-  {
-   "title": "GPT-Ada 两周做了两款游戏：模型做了什么，人又做了什么？",
-   "up": "",
-   "play": 295,
-   "pub": "2026/12/28",
-   "bvid": "BV1RpUDzgEMH"
-  },
-  {
-   "title": "【2027年全网首发】小鹿线AI训练师就业课，零基础入门AI训练师",
-   "up": "",
-   "play": 44,
-   "pub": "2026/12/28",
-   "bvid": "BV1X91ZznEd3"
-  },
-  {
-   "title": "全网炸锅！！12月28日九小时连发三版？alpha.2到alpha.3再到rc.1全是预发布候选框架，官方模型仍两款在架，连发的是智能体外壳不是新模型！",
-   "up": "",
-   "play": 469,
-   "pub": "2026/12/28",
-   "bvid": "BV1RQ1ZzQEoK"
-  },
-  {
-   "title": "先补能力栈，再追新模型：跟随清华教授，系统学习AI算法",
-   "up": "",
-   "play": 75,
-   "pub": "2026/12/28",
-   "bvid": "BV1HC2pzNEPC"
-  },
-  {
-   "title": "从一团噪声到一段视频_文生视频模型的原理_原声精绘版",
-   "up": "",
-   "play": 40,
-   "pub": "2026/12/28",
-   "bvid": "BV1QA2WzHEUc"
-  },
-  {
-   "title": "测测 Muse Glimmer1.5-30B 新模型",
-   "up": "",
-   "play": 890,
-   "pub": "2026/12/28",
-   "bvid": "BV1eHS3zhEvD"
-  },
-  {
-   "title": "大模型入场，具身人的奥德赛时期，该怎么度过？｜「新声」视频播客",
-   "up": "",
-   "play": 228,
-   "pub": "2026/12/28",
-   "bvid": "BV19B2Wz4EVk"
-  },
-  {
-   "title": "新“焚书”来了？美国 AI 巨头的语料战争，底层逻辑到底是什么",
-   "up": "",
-   "play": 181,
-   "pub": "2026/12/28",
-   "bvid": "BV1gm2GzQEiw"
-  },
-  {
-   "title": "大的要来了？deepseek 今天或将发布新模型",
-   "up": "",
-   "play": 4985,
-   "pub": "2026/12/28",
-   "bvid": "BV1PZ2WzyE4b"
-  },
-  {
-   "title": "全网炸锅！！12月28日网传DeepSeek周一发rc.2随后出新模型？官方日志仅两款模型在架，预测无模型卡无仓库无价格，候选版不等于新模型！",
-   "up": "",
-   "play": 4591,
-   "pub": "2026/12/28",
-   "bvid": "BV19r2WzsEPh"
-  },
-  {
-   "title": "你的 AI 看过这张照片，说没问题。其实它在等一句暗号",
-   "up": "",
-   "play": 151,
-   "pub": "2026/12/28",
-   "bvid": "BV1Dm2WznEhX"
-  },
-  {
-   "title": "悄悄外发！！12月28日Harness新候选版被实测外发标题：换别家主模型仍留着官方密钥，第一句就发往官方接口，加一项配置能改回，正式版用户不受影响",
-   "up": "",
-   "play": 1612,
-   "pub": "2026/12/28",
-   "bvid": "BV1uN2HzGEyb"
-  },
-  {
-   "title": "【AI早报 12.28】Gemini新安全限制、智谱Flash双倍额度延期｜小铃号 第005班",
-   "up": "",
-   "play": 26,
-   "pub": "2026/12/28",
-   "bvid": "BV1Rh2HzWEXB"
-  },
-  {
-   "title": "通用机器人数据新范式！动作条件视频世界模型Echo-RoboWorld实现98万+高质量合成机器人轨迹生成 【机器人学】【世界模型】【AI论文解读】",
-   "up": "",
-   "play": 17,
-   "pub": "2026/12/27",
-   "bvid": "BV1y92HzBENY"
-  },
-  {
-   "title": "新一代硅基大模型，大肥鱼1.0正式发布",
-   "up": "",
-   "play": 709,
-   "pub": "2026/12/27",
-   "bvid": "BV1Cd2HzTE47"
-  },
-  {
-   "title": "大模型多轮交互新痛点曝光！4万+真实对话数据揭示注意力错位问题，让AI精准抓用户当下关注点【人机交互大模型研究】",
+   "title": "国产 GPU 又放大招！ 摩尔线程推出新一代GPU #摩尔线程 #国产GPU #AI芯片 #大模型 #智算中心 #国产算力",
    "up": "",
    "play": 135,
-   "pub": "2026/12/27",
-   "bvid": "BV1hL2nz1EDr"
+   "pub": "2026/12/29",
+   "bvid": "BV1nL2KzJEjE"
   },
   {
-   "title": "Google Cloud 新客户 300 美元额度、GitHub 学生包、智谱 Flash 免费模型：7 份官方额度拆清给什么、谁能拿、去哪拿",
+   "title": "Kimi K3.2 Flash 已在 Kimi API 上线；Sand.ai 开源 MAGI-2；爆料称新 Grok 模型将发布，官方未确认｜12月29日",
    "up": "",
-   "play": 484,
-   "pub": "2026/12/27",
-   "bvid": "BV1hE2nzCECY"
+   "play": 105,
+   "pub": "2026/12/29",
+   "bvid": "BV1Wm2KztEEw"
   },
   {
-   "title": "GPT6.3竟是过时模型的过时模型？【碳硅论事01】",
+   "title": "2027 求职新方向：Java 后端+AI大模型工程化面试合集｜全套考点解析，帮你拿下后端、AI 应用开发岗位 offer！",
+   "up": "",
+   "play": 86,
+   "pub": "2026/12/29",
+   "bvid": "BV1wQ2KzRETW"
+  },
+  {
+   "title": "OpenAI新模型GPT-ATA破解宇宙膨胀难题，物理学家却看不懂 @Pursuing AI",
+   "up": "",
+   "play": 353,
+   "pub": "2026/12/29",
+   "bvid": "BV1gv2KziEpP"
+  },
+  {
+   "title": "【2027版】b站最新Milvus3.0+高性能RAG实战，解析新特性分层存储、驱逐与预热，并构建高并发的RAG智能问答系统，允许白嫖，建议收藏！AI大模型",
    "up": "",
    "play": 208,
-   "pub": "2026/12/27",
-   "bvid": "BV1442nzME2x"
+   "pub": "2026/12/29",
+   "bvid": "BV1Vg2TzkEVb"
   },
   {
-   "title": "【AI见闻|GPT-Ada】两周两款游戏 OpenAI文章《新世代的游戏开发》文章讲解",
+   "title": "AI，算一整天差在哪？OpenAI，新模型悄悄加班，背后代价揭露。",
    "up": "",
-   "play": 124,
-   "pub": "2026/12/27",
-   "bvid": "BV1442nzMELX"
+   "play": 4,
+   "pub": "2026/12/29",
+   "bvid": "BV1BK2pz8Eag"
   },
   {
-   "title": "每天刷 AI 新工具越学越焦虑？那是你没有看懂这张AI全景图，一次性讲透 AI 全部核心概念｜模型 / RAG/Agent/ 工作流，附分人群学习路线，1 份",
+   "title": "MAGI-2正式开源！本地部署ComfyUi工作流开源首日即加速！新一代音视频生成模型MAGI-2！",
    "up": "",
-   "play": 99,
-   "pub": "2026/12/27",
-   "bvid": "BV1Sv27zNEXA"
+   "play": 890,
+   "pub": "2026/12/29",
+   "bvid": "BV1fo2KznEAX"
+  },
+  {
+   "title": "不同的镜头用不同模型制作，我的返工次数竟然降低了一半！",
+   "up": "",
+   "play": 10,
+   "pub": "2026/12/29",
+   "bvid": "BV16i2Tz9E6W"
+  },
+  {
+   "title": "桌面大肥鱼双版发布！肥鱼助手上岗，支持自制mod，开源免费，还提供4B本地部署小模型，支持mac和Linux",
+   "up": "",
+   "play": 3557,
+   "pub": "2026/12/29",
+   "bvid": "BV1Nr2Pz9E7p"
+  },
+  {
+   "title": "明哥智训工坊：新数据进、新模型出，智能体自助训练工作台（PRD 讲解 + 真实演示）",
+   "up": "",
+   "play": 57,
+   "pub": "2026/12/29",
+   "bvid": "BV16S2PzEE6J"
+  },
+  {
+   "title": "Riverflow V2.7 Pro 生图模型测评！中文字新王驾到！",
+   "up": "",
+   "play": 2590,
+   "pub": "2026/12/29",
+   "bvid": "BV1uh2PzhELf"
+  },
+  {
+   "title": "“停招放射科医生”预言十年后：AI读70份真实CT，最强模型为何只过关13份？",
+   "up": "",
+   "play": 129,
+   "pub": "2026/12/29",
+   "bvid": "BV1uY2PzFERU"
   }
  ]
 }
