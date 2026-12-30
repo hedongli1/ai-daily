@@ -943,11 +943,11 @@
       "name": "GPT-6.2 Sol"
     },
     "gpt-6-3-astra": {
-      "runs": 18,
+      "runs": 19,
       "domains": {
         "Language,Multimodal,Vision,Audio": {
-          "n": 18,
-          "avg": 0.7723,
+          "n": 19,
+          "avg": 0.7517,
           "best": 1
         }
       },

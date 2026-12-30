@@ -357,11 +357,11 @@
     {
       "model": "GPT-6.3 Astra",
       "release": "2026-12-11",
-      "nRuns": 18,
+      "nRuns": 19,
       "domains": {
         "Language,Multimodal,Vision,Audio": {
-          "n": 18,
-          "avg": 0.7723,
+          "n": 19,
+          "avg": 0.7517,
           "best": 1
         }
       }
