@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -253,7 +253,7 @@
       "domains": {
         "Language,Multimodal,Vision": {
           "n": 21,
-          "avg": 0.5896,
+          "avg": 0.5915,
           "best": 1
         }
       }
@@ -631,6 +631,18 @@
       }
     },
     {
+      "model": "Claude Opus 5.6",
+      "release": "2026-12-21",
+      "nRuns": 14,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 14,
+          "avg": 0.629,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Claude Sonnet 5.6",
       "release": "2026-12-21",
       "nRuns": 14,
@@ -807,18 +819,6 @@
           "n": 12,
           "avg": 0.389,
           "best": 0.9333
-        }
-      }
-    },
-    {
-      "model": "Claude Opus 5.6",
-      "release": "2026-12-21",
-      "nRuns": 11,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 11,
-          "avg": 0.7113,
-          "best": 1
         }
       }
     },
