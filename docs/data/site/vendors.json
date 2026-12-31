@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "vendors": [
     {
       "id": "databricks",
@@ -74,20 +74,20 @@
       "country": "intl"
     },
     {
-      "id": "cohere",
-      "name": "Cohere",
-      "n": 16,
-      "cheapest": 0,
-      "latest": "2026-09-09",
-      "country": "intl"
-    },
-    {
       "id": "zhipuai",
       "name": "智谱 AI",
       "n": 21,
       "cheapest": 0,
       "latest": "2026-11-23",
       "country": "cn"
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "n": 16,
+      "cheapest": 0,
+      "latest": "2026-09-09",
+      "country": "intl"
     },
     {
       "id": "anthropic",
@@ -114,20 +114,20 @@
       "country": "cn"
     },
     {
-      "id": "minimax",
-      "name": "MiniMax",
-      "n": 10,
-      "cheapest": 0.1494,
-      "latest": "2026-12-14",
-      "country": "cn"
-    },
-    {
       "id": "xai",
       "name": "xAI",
       "n": 10,
       "cheapest": 1.25,
       "latest": "2026-10-01",
       "country": "intl"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "n": 10,
+      "cheapest": 0.1494,
+      "latest": "2026-12-14",
+      "country": "cn"
     },
     {
       "id": "arcee",
@@ -144,14 +144,6 @@
       "cheapest": 0.10638298,
       "latest": "2026-10-17",
       "country": "intl"
-    },
-    {
-      "id": "moonshotai",
-      "name": "月之暗面",
-      "n": 7,
-      "cheapest": 0.2991,
-      "latest": "2026-12-22",
-      "country": "cn"
     },
     {
       "id": "sensenova",
@@ -194,6 +186,14 @@
       "country": "cn"
     },
     {
+      "id": "inception",
+      "name": "Inception",
+      "n": 4,
+      "cheapest": 0.1,
+      "latest": "2026-10-16",
+      "country": "intl"
+    },
+    {
       "id": "perplexity",
       "name": "Perplexity",
       "n": 4,
@@ -202,12 +202,20 @@
       "country": "intl"
     },
     {
-      "id": "inception",
-      "name": "Inception",
-      "n": 4,
-      "cheapest": 0.1,
-      "latest": "2026-10-16",
-      "country": "intl"
+      "id": "moonshotai",
+      "name": "月之暗面",
+      "n": 7,
+      "cheapest": 0.2991,
+      "latest": "2026-12-22",
+      "country": "cn"
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米",
+      "n": 3,
+      "cheapest": 0.14,
+      "latest": "2026-09-22",
+      "country": "cn"
     },
     {
       "id": "upstage",
@@ -232,14 +240,6 @@
       "cheapest": 0,
       "latest": "2026-07-21",
       "country": "intl"
-    },
-    {
-      "id": "xiaomi",
-      "name": "小米",
-      "n": 3,
-      "cheapest": 0.14,
-      "latest": "2026-09-22",
-      "country": "cn"
     },
     {
       "id": "longcat",

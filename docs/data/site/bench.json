@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -43,11 +43,11 @@
       "name": "GLM-5.3-Flash"
     },
     "glm-5-4": {
-      "runs": 9,
+      "runs": 10,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 9,
-          "avg": 0.495,
+          "n": 10,
+          "avg": 0.5019,
           "best": 0.9722
         }
       },
@@ -115,11 +115,11 @@
       "name": "GLM-5.1"
     },
     "glm-5-2": {
-      "runs": 21,
+      "runs": 22,
       "domains": {
         "Language": {
-          "n": 21,
-          "avg": 0.436,
+          "n": 22,
+          "avg": 0.4399,
           "best": 0.9186
         }
       },
@@ -163,11 +163,11 @@
       "name": "Kimi K3"
     },
     "kimi-k3-1-pro": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 15,
-          "avg": 0.4462,
+          "n": 16,
+          "avg": 0.4537,
           "best": 1
         }
       },
@@ -295,11 +295,11 @@
       "name": "Qwen4-35B-A3B"
     },
     "qwen4-max": {
-      "runs": 15,
+      "runs": 16,
       "domains": {
         "Language,Multimodal,Vision,Video": {
-          "n": 15,
-          "avg": 0.4051,
+          "n": 16,
+          "avg": 0.4151,
           "best": 1
         }
       },
@@ -331,11 +331,11 @@
       "name": "DeepSeek V4 Pro 0813"
     },
     "claude-fable-5": {
-      "runs": 23,
+      "runs": 24,
       "domains": {
         "Language,Multimodal": {
-          "n": 23,
-          "avg": 0.6734,
+          "n": 24,
+          "avg": 0.6677,
           "best": 1
         }
       },
@@ -403,11 +403,11 @@
       "name": "Claude Opus 4.5"
     },
     "claude-opus-4-6": {
-      "runs": 32,
+      "runs": 33,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 32,
-          "avg": 0.4627,
+          "n": 33,
+          "avg": 0.4644,
           "best": 0.9444
         }
       },
@@ -427,11 +427,11 @@
       "name": "Claude Opus 4.7"
     },
     "claude-opus-4-8": {
-      "runs": 23,
+      "runs": 24,
       "domains": {
         "Language": {
-          "n": 23,
-          "avg": 0.5324,
+          "n": 24,
+          "avg": 0.5326,
           "best": 0.9833
         }
       },
@@ -655,11 +655,11 @@
       "name": "GPT-5.1"
     },
     "gpt-5-2": {
-      "runs": 44,
+      "runs": 45,
       "domains": {
         "(未标注)": {
-          "n": 44,
-          "avg": 0.4219,
+          "n": 45,
+          "avg": 0.4263,
           "best": 0.9611
         }
       },
@@ -715,11 +715,11 @@
       "name": "GPT-5.4 Nano"
     },
     "gpt-5-5": {
-      "runs": 28,
+      "runs": 29,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 28,
-          "avg": 0.4893,
+          "n": 29,
+          "avg": 0.4913,
           "best": 1
         }
       },
@@ -739,11 +739,11 @@
       "name": "GPT-5.5 Pro"
     },
     "gpt-5-6-luna": {
-      "runs": 20,
+      "runs": 21,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 20,
-          "avg": 0.4522,
+          "n": 21,
+          "avg": 0.4546,
           "best": 0.9833
         }
       },
@@ -751,11 +751,11 @@
       "name": "GPT-5.6 Luna"
     },
     "gpt-5-6-sol": {
-      "runs": 25,
+      "runs": 26,
       "domains": {
         "Multimodal,Language,Vision": {
-          "n": 25,
-          "avg": 0.5609,
+          "n": 26,
+          "avg": 0.5637,
           "best": 1
         }
       },
@@ -859,11 +859,11 @@
       "name": "Grok 4.6"
     },
     "grok-4-7": {
-      "runs": 11,
+      "runs": 12,
       "domains": {
         "Language": {
-          "n": 11,
-          "avg": 0.4264,
+          "n": 12,
+          "avg": 0.4393,
           "best": 0.9806
         }
       },
@@ -1075,11 +1075,11 @@
       "name": "Muse Wonder"
     },
     "mistral-large-4": {
-      "runs": 17,
+      "runs": 18,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 17,
-          "avg": 0.4309,
+          "n": 18,
+          "avg": 0.4361,
           "best": 0.9944
         }
       },
