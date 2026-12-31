@@ -103,6 +103,18 @@
       }
     },
     {
+      "model": "Claude Opus 4.5",
+      "release": "2025-11-24",
+      "nRuns": 26,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 26,
+          "avg": 0.3545,
+          "best": 0.8611
+        }
+      }
+    },
+    {
       "model": "Claude Sonnet 4.5",
       "release": "2025-09-29",
       "nRuns": 26,
@@ -123,18 +135,6 @@
           "n": 25,
           "avg": 0.5609,
           "best": 1
-        }
-      }
-    },
-    {
-      "model": "Claude Opus 4.5",
-      "release": "2025-11-24",
-      "nRuns": 25,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 25,
-          "avg": 0.3477,
-          "best": 0.8611
         }
       }
     },
@@ -403,6 +403,18 @@
       }
     },
     {
+      "model": "Grok 4.6",
+      "release": "2026-08-12",
+      "nRuns": 17,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 17,
+          "avg": 0.5191,
+          "best": 0.9917
+        }
+      }
+    },
+    {
       "model": "Kimi K3",
       "release": "2026-07-16",
       "nRuns": 17,
@@ -499,18 +511,6 @@
       }
     },
     {
-      "model": "Grok 4.6",
-      "release": "2026-08-12",
-      "nRuns": 16,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 16,
-          "avg": 0.5155,
-          "best": 0.9917
-        }
-      }
-    },
-    {
       "model": "GPT-6.1 Sol",
       "release": "2026-09-29",
       "nRuns": 16,
@@ -555,6 +555,18 @@
           "n": 16,
           "avg": 0.4889,
           "best": 0.9556
+        }
+      }
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "release": "2026-10-07",
+      "nRuns": 15,
+      "domains": {
+        "Language,Vision": {
+          "n": 15,
+          "avg": 0.5448,
+          "best": 0.9889
         }
       }
     },
@@ -631,6 +643,18 @@
       }
     },
     {
+      "model": "Claude Haiku 4.5",
+      "release": "2025-10-15",
+      "nRuns": 14,
+      "domains": {
+        "Language": {
+          "n": 14,
+          "avg": 0.3661,
+          "best": 0.9636
+        }
+      }
+    },
+    {
       "model": "Claude Opus 5.6",
       "release": "2026-12-21",
       "nRuns": 14,
@@ -651,18 +675,6 @@
           "n": 14,
           "avg": 0.4258,
           "best": 1
-        }
-      }
-    },
-    {
-      "model": "Claude Haiku 5.5",
-      "release": "2026-10-07",
-      "nRuns": 14,
-      "domains": {
-        "Language,Vision": {
-          "n": 14,
-          "avg": 0.545,
-          "best": 0.9889
         }
       }
     },
@@ -763,18 +775,6 @@
       }
     },
     {
-      "model": "Claude Haiku 4.5",
-      "release": "2025-10-15",
-      "nRuns": 13,
-      "domains": {
-        "Language": {
-          "n": 13,
-          "avg": 0.3501,
-          "best": 0.9636
-        }
-      }
-    },
-    {
       "model": "Gemini 3.5 Flash-Lite",
       "release": "2026-07-21",
       "nRuns": 13,
@@ -819,6 +819,18 @@
           "n": 12,
           "avg": 0.389,
           "best": 0.9333
+        }
+      }
+    },
+    {
+      "model": "Gemini 3.8 Flash",
+      "release": "2026-09-02",
+      "nRuns": 11,
+      "domains": {
+        "Language,Multimodal,Image generation,Video,Audio": {
+          "n": 11,
+          "avg": 0.5273,
+          "best": 0.9889
         }
       }
     },
@@ -919,6 +931,30 @@
       }
     },
     {
+      "model": "GPT-4.1 mini",
+      "release": "2025-04-14",
+      "nRuns": 10,
+      "domains": {
+        "Multimodal,Language,Vision,Video": {
+          "n": 10,
+          "avg": 0.2397,
+          "best": 0.8729
+        }
+      }
+    },
+    {
+      "model": "Muse Wonder",
+      "release": "2026-10-12",
+      "nRuns": 10,
+      "domains": {
+        "Language,Vision,Video,Multimodal": {
+          "n": 10,
+          "avg": 0.5654,
+          "best": 0.9944
+        }
+      }
+    },
+    {
       "model": "DeepSeek V4.1 Flash",
       "release": "2026-09-09",
       "nRuns": 10,
@@ -951,18 +987,6 @@
           "n": 10,
           "avg": 0.5,
           "best": 0.9917
-        }
-      }
-    },
-    {
-      "model": "Gemini 3.8 Flash",
-      "release": "2026-09-02",
-      "nRuns": 10,
-      "domains": {
-        "Language,Multimodal,Image generation,Video,Audio": {
-          "n": 10,
-          "avg": 0.5299,
-          "best": 0.9889
         }
       }
     },
@@ -1027,18 +1051,6 @@
       }
     },
     {
-      "model": "Muse Wonder",
-      "release": "2026-10-12",
-      "nRuns": 9,
-      "domains": {
-        "Language,Vision,Video,Multimodal": {
-          "n": 9,
-          "avg": 0.5691,
-          "best": 0.9944
-        }
-      }
-    },
-    {
       "model": "GPT-5.5 Pro",
       "release": "2026-04-23",
       "nRuns": 9,
@@ -1047,18 +1059,6 @@
           "n": 9,
           "avg": 0.6714,
           "best": 1
-        }
-      }
-    },
-    {
-      "model": "GPT-4.1 mini",
-      "release": "2025-04-14",
-      "nRuns": 9,
-      "domains": {
-        "Multimodal,Language,Vision,Video": {
-          "n": 9,
-          "avg": 0.2663,
-          "best": 0.8729
         }
       }
     },
@@ -1263,6 +1263,18 @@
           "n": 8,
           "avg": 0.2651,
           "best": 0.5133
+        }
+      }
+    },
+    {
+      "model": "Grok 4.20",
+      "release": "2026-02-17",
+      "nRuns": 7,
+      "domains": {
+        "Language": {
+          "n": 7,
+          "avg": 0.5075,
+          "best": 0.9222
         }
       }
     },
@@ -1551,18 +1563,6 @@
           "n": 6,
           "avg": 0.4765,
           "best": 0.9389
-        }
-      }
-    },
-    {
-      "model": "Grok 4.20",
-      "release": "2026-02-17",
-      "nRuns": 6,
-      "domains": {
-        "Language": {
-          "n": 6,
-          "avg": 0.5046,
-          "best": 0.9222
         }
       }
     },

@@ -367,11 +367,11 @@
       "name": "Claude Fable 5.2"
     },
     "claude-haiku-4-5": {
-      "runs": 13,
+      "runs": 14,
       "domains": {
         "Language": {
-          "n": 13,
-          "avg": 0.3501,
+          "n": 14,
+          "avg": 0.3661,
           "best": 0.9636
         }
       },
@@ -379,11 +379,11 @@
       "name": "Claude Haiku 4.5"
     },
     "claude-haiku-5-5": {
-      "runs": 14,
+      "runs": 15,
       "domains": {
         "Language,Vision": {
-          "n": 14,
-          "avg": 0.545,
+          "n": 15,
+          "avg": 0.5448,
           "best": 0.9889
         }
       },
@@ -391,11 +391,11 @@
       "name": "Claude Haiku 5.5"
     },
     "claude-opus-4-5": {
-      "runs": 25,
+      "runs": 26,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 25,
-          "avg": 0.3477,
+          "n": 26,
+          "avg": 0.3545,
           "best": 0.8611
         }
       },
@@ -619,11 +619,11 @@
       "name": "Gemini 3.7 Flash"
     },
     "gemini-3-8-flash": {
-      "runs": 10,
+      "runs": 11,
       "domains": {
         "Language,Multimodal,Image generation,Video,Audio": {
-          "n": 10,
-          "avg": 0.5299,
+          "n": 11,
+          "avg": 0.5273,
           "best": 0.9889
         }
       },
@@ -847,11 +847,11 @@
       "name": "gpt-oss-20b"
     },
     "grok-4-6": {
-      "runs": 16,
+      "runs": 17,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 16,
-          "avg": 0.5155,
+          "n": 17,
+          "avg": 0.5191,
           "best": 0.9917
         }
       },
@@ -1063,11 +1063,11 @@
       "name": "Muse Spark 1.3"
     },
     "muse-wonder": {
-      "runs": 9,
+      "runs": 10,
       "domains": {
         "Language,Vision,Video,Multimodal": {
-          "n": 9,
-          "avg": 0.5691,
+          "n": 10,
+          "avg": 0.5654,
           "best": 0.9944
         }
       },
@@ -1147,11 +1147,11 @@
       "name": "GPT-4.1"
     },
     "gpt-4-1-mini": {
-      "runs": 9,
+      "runs": 10,
       "domains": {
         "Multimodal,Language,Vision,Video": {
-          "n": 9,
-          "avg": 0.2663,
+          "n": 10,
+          "avg": 0.2397,
           "best": 0.8729
         }
       },
@@ -1243,11 +1243,11 @@
       "name": "Inkling-Small"
     },
     "grok-4-20": {
-      "runs": 6,
+      "runs": 7,
       "domains": {
         "Language": {
-          "n": 6,
-          "avg": 0.5046,
+          "n": 7,
+          "avg": 0.5075,
           "best": 0.9222
         }
       },
