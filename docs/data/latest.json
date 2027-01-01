@@ -8,7 +8,7 @@
     "retired": 0,
     "price": 4,
     "context": 0,
-    "news": 5,
+    "news": 6,
     "facts": 4,
     "newsAttached": 0
   },
@@ -50,7 +50,7 @@
       "id": "deepseek-ai",
       "label": "DeepSeek",
       "status": "ok",
-      "count": 2
+      "count": 3
     },
     {
       "id": "QwenLM",
@@ -161,6 +161,19 @@
     {
       "type": "news",
       "key": null,
+      "vendor": "alibaba",
+      "vendorName": "Qwen",
+      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "date": "2027-01-01",
+      "facts": {},
+      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "href": "https://github.com/QwenLM/qwen-code/releases",
+      "source": "Qwen",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
       "vendor": "deepseek",
       "vendorName": "DeepSeek",
       "name": "3FS ·  A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
@@ -174,19 +187,6 @@
     {
       "type": "news",
       "key": null,
-      "vendor": "alibaba",
-      "vendorName": "Qwen",
-      "name": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "date": "2026-12-31",
-      "facts": {},
-      "text": "qwen-code · Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "href": "https://github.com/QwenLM/qwen-code/releases",
-      "source": "Qwen",
-      "external": true
-    },
-    {
-      "type": "news",
-      "key": null,
       "vendor": "zhipu",
       "vendorName": "智谱 AI",
       "name": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
@@ -195,6 +195,19 @@
       "text": "zcode-plugins · ZCode Plugins Marketplace - official built-in and community plugins for ZCode",
       "href": "https://github.com/zai-org/zcode-plugins/releases",
       "source": "智谱 AI",
+      "external": true
+    },
+    {
+      "type": "news",
+      "key": null,
+      "vendor": "deepseek",
+      "vendorName": "DeepSeek",
+      "name": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
+      "date": "2026-12-30",
+      "facts": {},
+      "text": "DeepJIT · A lightweight library for xPU kernel JIT compilation",
+      "href": "https://github.com/deepseek-ai/DeepJIT/releases",
+      "source": "DeepSeek",
       "external": true
     },
     {
