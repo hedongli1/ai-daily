@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -259,6 +259,30 @@
       }
     },
     {
+      "model": "Claude Sonnet 4.6",
+      "release": "2026-02-17",
+      "nRuns": 21,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 21,
+          "avg": 0.5024,
+          "best": 0.8737
+        }
+      }
+    },
+    {
+      "model": "Gemini 3.1 Pro",
+      "release": "2026-02-19",
+      "nRuns": 21,
+      "domains": {
+        "Multimodal,Language,Vision": {
+          "n": 21,
+          "avg": 0.4881,
+          "best": 0.956
+        }
+      }
+    },
+    {
       "model": "GPT-5.6 Luna",
       "release": "2026-07-09",
       "nRuns": 21,
@@ -295,18 +319,6 @@
       }
     },
     {
-      "model": "Gemini 3.1 Pro",
-      "release": "2026-02-19",
-      "nRuns": 20,
-      "domains": {
-        "Multimodal,Language,Vision": {
-          "n": 20,
-          "avg": 0.4873,
-          "best": 0.956
-        }
-      }
-    },
-    {
       "model": "Gemini 4 Neon",
       "release": "2026-11-18",
       "nRuns": 20,
@@ -339,18 +351,6 @@
           "n": 20,
           "avg": 0.3589,
           "best": 0.8889
-        }
-      }
-    },
-    {
-      "model": "Claude Sonnet 4.6",
-      "release": "2026-02-17",
-      "nRuns": 20,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 20,
-          "avg": 0.4999,
-          "best": 0.8737
         }
       }
     },
@@ -411,6 +411,18 @@
           "n": 18,
           "avg": 0.6592,
           "best": 0.9889
+        }
+      }
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "release": "2026-11-17",
+      "nRuns": 17,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 17,
+          "avg": 0.6302,
+          "best": 1
         }
       }
     },
@@ -554,18 +566,6 @@
         "Language,Multimodal,Vision": {
           "n": 16,
           "avg": 0.6013,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "GPT-6.2 Sol",
-      "release": "2026-11-17",
-      "nRuns": 16,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 16,
-          "avg": 0.628,
           "best": 1
         }
       }
@@ -799,6 +799,18 @@
       }
     },
     {
+      "model": "GLM-5.1",
+      "release": "2026-04-07",
+      "nRuns": 12,
+      "domains": {
+        "Language": {
+          "n": 12,
+          "avg": 0.4465,
+          "best": 0.9333
+        }
+      }
+    },
+    {
       "model": "Muse Ember",
       "release": "2026-11-09",
       "nRuns": 12,
@@ -871,18 +883,6 @@
       }
     },
     {
-      "model": "GLM-5.1",
-      "release": "2026-04-07",
-      "nRuns": 11,
-      "domains": {
-        "Language": {
-          "n": 11,
-          "avg": 0.4537,
-          "best": 0.9333
-        }
-      }
-    },
-    {
       "model": "GPT-4.1",
       "release": "2025-04-14",
       "nRuns": 11,
@@ -927,6 +927,18 @@
           "n": 11,
           "avg": 0.4358,
           "best": 0.9094
+        }
+      }
+    },
+    {
+      "model": "Mistral 5 Flash Preview",
+      "release": "2026-12-17",
+      "nRuns": 10,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 10,
+          "avg": 0.5535,
+          "best": 1
         }
       }
     },
@@ -1015,6 +1027,18 @@
       }
     },
     {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "release": "2026-10-17",
+      "nRuns": 9,
+      "domains": {
+        "Language,Multimodal,Vision": {
+          "n": 9,
+          "avg": 0.5967,
+          "best": 0.9944
+        }
+      }
+    },
+    {
       "model": "Muse Glimmer 1.5",
       "release": "2026-12-18",
       "nRuns": 9,
@@ -1099,18 +1123,6 @@
       }
     },
     {
-      "model": "Mistral 5 Flash Preview",
-      "release": "2026-12-17",
-      "nRuns": 8,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 8,
-          "avg": 0.5623,
-          "best": 1
-        }
-      }
-    },
-    {
       "model": "Muse Glimmer 1.5 INT4",
       "release": "2026-12-18",
       "nRuns": 8,
@@ -1119,18 +1131,6 @@
           "n": 8,
           "avg": 0.4964,
           "best": 0.9917
-        }
-      }
-    },
-    {
-      "model": "DeepSeek V4.1 Flash 1017",
-      "release": "2026-10-17",
-      "nRuns": 8,
-      "domains": {
-        "Language,Multimodal,Vision": {
-          "n": 8,
-          "avg": 0.6024,
-          "best": 0.9944
         }
       }
     },

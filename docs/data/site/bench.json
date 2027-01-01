@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "https://epoch.ai/data/benchmarks.csv",
   "license": "CC-BY 4.0",
   "attribution": "Benchmark data from Epoch AI (epoch.ai), licensed CC-BY 4.0",
@@ -103,11 +103,11 @@
       "name": "GLM-5"
     },
     "glm-5-1": {
-      "runs": 11,
+      "runs": 12,
       "domains": {
         "Language": {
-          "n": 11,
-          "avg": 0.4537,
+          "n": 12,
+          "avg": 0.4465,
           "best": 0.9333
         }
       },
@@ -475,11 +475,11 @@
       "name": "Claude Opus 5.6"
     },
     "claude-sonnet-4-6": {
-      "runs": 20,
+      "runs": 21,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 20,
-          "avg": 0.4999,
+          "n": 21,
+          "avg": 0.5024,
           "best": 0.8737
         }
       },
@@ -523,11 +523,11 @@
       "name": "Claude Sonnet 5.6"
     },
     "deepseek-v4-1-flash-1017": {
-      "runs": 8,
+      "runs": 9,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 8,
-          "avg": 0.6024,
+          "n": 9,
+          "avg": 0.5967,
           "best": 0.9944
         }
       },
@@ -931,11 +931,11 @@
       "name": "GPT-6.2 Astra"
     },
     "gpt-6-2-sol": {
-      "runs": 16,
+      "runs": 17,
       "domains": {
         "Language,Multimodal,Vision": {
-          "n": 16,
-          "avg": 0.628,
+          "n": 17,
+          "avg": 0.6302,
           "best": 1
         }
       },
