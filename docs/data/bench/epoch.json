@@ -259,6 +259,18 @@
       }
     },
     {
+      "model": "GPT-6.2 Astra",
+      "release": "2026-11-17",
+      "nRuns": 21,
+      "domains": {
+        "Language,Vision,Multimodal": {
+          "n": 21,
+          "avg": 0.6528,
+          "best": 1
+        }
+      }
+    },
+    {
       "model": "Claude Sonnet 4.6",
       "release": "2026-02-17",
       "nRuns": 21,
@@ -326,18 +338,6 @@
         "Language,Multimodal,Vision,Audio,Video": {
           "n": 20,
           "avg": 0.6464,
-          "best": 1
-        }
-      }
-    },
-    {
-      "model": "GPT-6.2 Astra",
-      "release": "2026-11-17",
-      "nRuns": 20,
-      "domains": {
-        "Language,Vision,Multimodal": {
-          "n": 20,
-          "avg": 0.65,
           "best": 1
         }
       }
